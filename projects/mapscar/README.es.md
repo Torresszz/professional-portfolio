@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./assets/logo.webp" alt="Logo de MapsCar" width="100"/>
+
 # MapsCar
 
 ### Plataforma Colaborativa de Rendimiento de Combustible y Movilidad Inteligente
@@ -8,6 +10,8 @@
 ![Estado](https://img.shields.io/badge/Estado-Desplegado-2EA44F?style=flat-square)
 ![Tipo](https://img.shields.io/badge/Proyecto-Colaborativo-2563EB?style=flat-square)
 ![Año](https://img.shields.io/badge/Año-2026-64748B?style=flat-square)
+
+[![Demostración](https://img.shields.io/badge/Demostración-Visitar_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
 
 [English](./README.md) | **Español**
 
