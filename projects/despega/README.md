@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./assets/logo.png" alt="Despega Logo" width="220"/>
+
 # Despega
 
 ### AI-Powered Job Interview Simulation & Career Preparation Platform
