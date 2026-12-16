@@ -319,6 +319,22 @@ and collaborative code integration.
 
 </details>
 
+### Academic Project Participation
+
+MapsCar was developed as part of the Digital Innovation
+Project course within the Computer Systems Engineering
+program at Instituto Tecnológico de Colima (TecNM).
+
+The following document contains selected excerpts from
+the original academic project report, including the
+institutional cover page, project abstract, and individual
+development responsibilities.
+
+- [View academic project participation evidence (PDF)](./assets/documentation/mapscar-project-participation.pdf)
+
+The complete academic documentation remains private
+to protect the intellectual property of the development team.
+
 ## Intellectual Property
 
 MapsCar was developed collaboratively.
