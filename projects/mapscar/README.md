@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./assets/logo.webp" alt="MapsCar Logo" width="100"/>
+
 # MapsCar
 
 ### Collaborative Fuel Performance & Smart Mobility Platform
@@ -8,6 +10,8 @@
 ![Status](https://img.shields.io/badge/Status-Deployed-2EA44F?style=flat-square)
 ![Type](https://img.shields.io/badge/Project-Collaborative-2563EB?style=flat-square)
 ![Year](https://img.shields.io/badge/Year-2026-64748B?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
 
 **English** | [Español](./README.es.md)
 
