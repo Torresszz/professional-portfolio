@@ -157,6 +157,33 @@ At the end of each interview, the platform generates:
 - Visual representation of interview completion.
 - Brand-aligned interactive components.
 
+## Application Screenshots
+
+The following screenshots showcase the main interfaces
+and functional capabilities of the Despega prototype,
+captured during its local development and testing phase.
+
+### Getting Started & Interview Configuration
+
+| Home Page | Interview Configuration |
+| :---: | :---: |
+| <img src="./assets/screenshots/01-home.png" alt="Home Page" width="450"/> | <img src="./assets/screenshots/02-interview-setup.png" alt="Interview Configuration" width="450"/> |
+
+### AI Interview Simulation & Feedback
+
+| AI-Powered Interview | Personalized Feedback Report |
+| :---: | :---: |
+| <img src="./assets/screenshots/03-interview-simulation.png" alt="AI Interview Simulation" width="450"/> | <img src="./assets/screenshots/04-feedback-report.png" alt="Feedback Report" width="450"/> |
+
+### Answer Evaluation & Progress Tracking
+
+| Detailed Answer Evaluation | Progress Dashboard |
+| :---: | :---: |
+| <img src="./assets/screenshots/05-answer-evaluation.png" alt="Answer Evaluation" width="450"/> | <img src="./assets/screenshots/06-progress-dashboard.png" alt="Progress Dashboard" width="450"/> |
+
+All screenshots correspond to the functional prototype
+executed in a local development environment.
+
 ## Artificial Intelligence Techniques
 
 | Technique | Application |
@@ -444,6 +471,25 @@ The project source code is maintained in the following GitHub repository:
 | [Despega](https://github.com/Torresszz/Despega) | Complete web frontend, Python backend and artificial intelligence integration. |
 
 Repository access is managed by the project owner.
+
+## GitHub Contribution Evidence
+
+The complete software implementation of Despega was developed
+individually by Ramón Torres Barajas.
+
+The following evidence documents the initial source code
+commit to the project's GitHub repository on December 11, 2026.
+
+<details>
+<summary><strong>View GitHub contribution evidence</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-commit-history.png" alt="Despega GitHub Commit History" width="900"/>
+</p>
+
+</details>
 
 ## Academic Participation
 
