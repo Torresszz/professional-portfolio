@@ -33,7 +33,9 @@ El proyecto fue desarrollado como parte de una iniciativa de Innovación Digital
 | Año de desarrollo | 2026 |
 | Estado | Desplegado |
 | Equipo | 3 desarrolladores |
-| Rol principal | Responsable de arquitectura funcional |
+| Rol principal | Desarrollador Full Stack y responsable de arquitectura funcional |
+| Alojamiento frontend | Railway |
+| Alojamiento backend | Railway |
 | Plataformas | Web y empaquetado Android e iOS |
 | Institución | Instituto Tecnológico de Colima |
 | Propiedad del repositorio | Administrado por una integrante del equipo |
@@ -46,21 +48,27 @@ Sin embargo, estos factores no necesariamente proporcionan información suficien
 
 MapsCar busca atender esta problemática mediante la centralización de información generada por los usuarios, considerando las características de sus vehículos, los registros de consumo y las evaluaciones de las estaciones de servicio.
 
+
 ## Mi rol y responsabilidades
 
-**Ramón Torres Barajas — Responsable de Arquitectura Funcional**
+**Ramón Torres Barajas — Desarrollador Full Stack y Responsable de Arquitectura Funcional**
 
-Mi responsabilidad principal consistió en la arquitectura funcional del sistema, procurando la organización de sus componentes y la coherencia entre sus módulos.
+Participé en el diseño, desarrollo, integración, seguridad y despliegue de MapsCar, teniendo como responsabilidad principal la arquitectura funcional del sistema.
 
-Mis responsabilidades asignadas incluyeron:
+### Contribuciones técnicas individuales
 
-- Definición y supervisión de la arquitectura funcional.
-- Organización de la estructura general del sistema.
-- Supervisión de la coherencia entre los módulos.
-- Colaboración con el equipo de desarrollo.
-- Apoyo en la organización e integración de los componentes.
+| Área | Contribuciones |
+| :--- | :--- |
+| Arquitectura de software | Arquitectura funcional, organización de componentes e integración de módulos. |
+| Autenticación | Desarrollo e integración de mecanismos de autenticación y control de acceso. |
+| Seguridad informática | Implementación de mecanismos de seguridad para proteger los servicios y datos de la aplicación. |
+| Base de datos | Desarrollo y gestión de la base de datos relacional e integración con el backend. |
+| Frontend | Desarrollo e integración de interfaces de usuario funcionales. |
+| Despliegue | Configuración y despliegue del frontend y backend mediante Railway. |
 
-Estas responsabilidades se encuentran documentadas en la sección 3.4.3 del reporte académico oficial del proyecto.
+Mis responsabilidades abarcaron diferentes capas de la aplicación, desde la persistencia de datos y la lógica de negocio hasta las interfaces de usuario y el despliegue.
+
+Mi responsabilidad asignada sobre la arquitectura funcional se encuentra documentada en la sección 3.4.3 del reporte académico oficial del proyecto.
 
 ## Funcionalidades principales
 
@@ -199,9 +207,23 @@ La validación con usuarios externos permanece como un área de evaluación futu
 | Gabriela Huezo Vargas | Frontend, backend e integración de interfaces |
 | Liliana Vargas Higareda | Frontend, backend, UI/UX y validación de campos |
 
-## Demostración en producción
 
-URL de despliegue: Pendiente de incorporar al portafolio.
+## Demostración en producción y despliegue
+
+MapsCar se encuentra desplegado y disponible en línea.
+
+[![Demostración](https://img.shields.io/badge/Demostración-Visitar_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
+
+### Infraestructura de despliegue
+
+| Componente | Plataforma de alojamiento |
+| :--- | :--- |
+| Frontend | Railway |
+| API REST del backend | Railway |
+
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+
+**URL de producción:** https://mapscar.up.railway.app/
 
 ## Código fuente
 
