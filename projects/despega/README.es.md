@@ -157,6 +157,33 @@ Al finalizar cada entrevista, la plataforma genera:
 - Representación visual de la finalización de la entrevista.
 - Componentes interactivos alineados con la identidad de marca.
 
+## Capturas de la aplicación
+
+Las siguientes capturas presentan las principales interfaces
+y capacidades funcionales del prototipo de Despega,
+obtenidas durante su etapa de desarrollo y pruebas locales.
+
+### Inicio y configuración de entrevista
+
+| Página principal | Configuración de entrevista |
+| :---: | :---: |
+| <img src="./assets/screenshots/01-home.png" alt="Página principal" width="450"/> | <img src="./assets/screenshots/02-interview-setup.png" alt="Configuración de entrevista" width="450"/> |
+
+### Simulación de entrevistas con IA y retroalimentación
+
+| Entrevista mediante inteligencia artificial | Reporte personalizado |
+| :---: | :---: |
+| <img src="./assets/screenshots/03-interview-simulation.png" alt="Simulación de entrevista" width="450"/> | <img src="./assets/screenshots/04-feedback-report.png" alt="Reporte de retroalimentación" width="450"/> |
+
+### Evaluación de respuestas y seguimiento del progreso
+
+| Evaluación detallada de respuestas | Panel de progreso |
+| :---: | :---: |
+| <img src="./assets/screenshots/05-answer-evaluation.png" alt="Evaluación de respuestas" width="450"/> | <img src="./assets/screenshots/06-progress-dashboard.png" alt="Panel de progreso" width="450"/> |
+
+Todas las capturas corresponden al prototipo funcional
+ejecutado dentro de un entorno de desarrollo local.
+
 ## Técnicas de inteligencia artificial
 
 | Técnica | Aplicación |
@@ -444,6 +471,26 @@ El código fuente del proyecto se mantiene en el siguiente repositorio de GitHub
 | [Despega](https://github.com/Torresszz/Despega) | Frontend web completo, backend en Python e integración de inteligencia artificial. |
 
 El acceso al repositorio es administrado por el propietario del proyecto.
+
+## Evidencia de contribuciones en GitHub
+
+La implementación completa del software de Despega fue
+desarrollada individualmente por Ramón Torres Barajas.
+
+La siguiente evidencia documenta el commit inicial del
+código fuente en el repositorio de GitHub del proyecto,
+realizado el 11 de diciembre de 2026.
+
+<details>
+<summary><strong>Ver evidencia de contribuciones en GitHub</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-commit-history.png" alt="Historial de commits de Despega" width="900"/>
+</p>
+
+</details>
 
 ## Participación académica
 
