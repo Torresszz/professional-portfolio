@@ -297,6 +297,28 @@ The report contains the project definition, assigned team responsibilities, requ
 
 Application screenshots are available in the [Application Screenshots](#application-screenshots) section. Additional authorized technical and documentary evidence will be included in this portfolio.
 
+### GitHub Contribution Evidence
+
+The following evidence documents my individual contributions
+to MapsCar through the project's GitHub commit history.
+
+These contributions include security improvements, mobile
+compatibility, responsive design, deployment adjustments,
+and collaborative code integration.
+
+<details>
+<summary><strong>View GitHub contribution history</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-commit-history.png" width="900"/>
+  <img src="./assets/contributions/02-commit-history.png" width="900"/>
+  <img src="./assets/contributions/03-commit-history.png" width="900"/>
+</p>
+
+</details>
+
 ## Intellectual Property
 
 MapsCar was developed collaboratively.
