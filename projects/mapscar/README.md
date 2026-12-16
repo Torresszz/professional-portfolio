@@ -312,9 +312,9 @@ and collaborative code integration.
 <br>
 
 <p align="center">
-  <img src="./assets/contributions/01-commit-history.png" width="900"/>
-  <img src="./assets/contributions/02-commit-history.png" width="900"/>
-  <img src="./assets/contributions/03-commit-history.png" width="900"/>
+  <img src="./assets/contributions/01-commit-history.webp" width="900"/>
+  <img src="./assets/contributions/02-commit-history.webp" width="900"/>
+  <img src="./assets/contributions/03-commit-history.webp" width="900"/>
 </p>
 
 </details>
