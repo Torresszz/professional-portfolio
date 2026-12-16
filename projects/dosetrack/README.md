@@ -1,7 +1,10 @@
 
 <div align="center">
 
+<img src="./assets/logo.png" alt="DoseTrack Logo" width="350"/>
+
 # DoseTrack
+
 ### Digital Medication Management & Treatment Adherence Platform
 
 ![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)
