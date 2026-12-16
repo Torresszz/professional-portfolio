@@ -114,6 +114,51 @@ My assigned responsibility for the functional architecture is documented in sect
 - Vehicle catalog administration.
 - Administrator-only functionality.
 
+## Application Screenshots
+
+The following screenshots showcase the main interfaces
+and functional capabilities of MapsCar.
+
+### Authentication & User Management
+
+<div align="center">
+
+| Sign In | User Registration |
+| :---: | :---: |
+| <img src="./assets/screenshots/02-login.jpeg" width="220"/> | <img src="./assets/screenshots/03-register.jpeg" width="220"/> |
+
+</div>
+
+### Gas Station Discovery & Community Reviews
+
+<div align="center">
+
+| Interactive Map | Gas Station Details | Community Reviews |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/04-gas-stations-map.jpeg" width="220"/> | <img src="./assets/screenshots/05-gas-station-details.jpeg" width="220"/> | <img src="./assets/screenshots/06-reviews.jpeg" width="220"/> |
+
+</div>
+
+### Vehicle & Fuel Performance Management
+
+<div align="center">
+
+| Vehicle Management | Fuel Efficiency |
+| :---: | :---: |
+| <img src="./assets/screenshots/07-vehicles.jpeg" width="220"/> | <img src="./assets/screenshots/08-fuel-efficiency.jpeg" width="220"/> |
+
+</div>
+
+### Administration & Virtual Assistant
+
+<div align="center">
+
+| Administration Panel | Bot Interface |
+| :---: | :---: |
+| <img src="./assets/screenshots/09-admin-dashboard.jpeg" width="220"/> | <img src="./assets/screenshots/10-bot-interface.jpeg" width="220"/> |
+
+</div>
+
 ## Technical Stack
 
 ### Frontend
@@ -250,7 +295,7 @@ Instituto Tecnológico de Colima.
 
 The report contains the project definition, assigned team responsibilities, requirements, software architecture, implementation, testing and technical results.
 
-Additional authorized evidence and screenshots will be included in this portfolio.
+Application screenshots are available in the [Application Screenshots](#application-screenshots) section. Additional authorized technical and documentary evidence will be included in this portfolio.
 
 ## Intellectual Property
 
