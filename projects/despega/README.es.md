@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./assets/logo.png" alt="Despega Logo" width="220"/>
+
 # Despega
 
 ### Plataforma de simulación de entrevistas laborales y preparación profesional mediante inteligencia artificial
