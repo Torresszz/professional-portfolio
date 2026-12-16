@@ -64,7 +64,7 @@ Me interesa desarrollar soluciones tecnológicas funcionales, escalables y mante
 | [**MapsCar**](./projects/mapscar/README.es.md) | Desarrollador Full Stack y responsable de arquitectura funcional | [Visitar](https://mapscar.up.railway.app/) |
 | [DoseTrack](./projects/dosetrack/README.es.md) | Desarrollador Full Stack y móvil |
 | [Despega](./projects/despega/README.es.md) | Desarrollador Full Stack e integración de IA |
-| **Uver** | Desarrollador del proyecto |
+| [Uver (RouteMate)](./projects/uver/README.es.md) | Desarrollador Full Stack y móvil |
 | **SocialScan** | Desarrollador del proyecto |
 
 ### Proyectos institucionales
