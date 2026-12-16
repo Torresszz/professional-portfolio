@@ -64,7 +64,7 @@ I am interested in building functional, scalable and maintainable software solut
 | [**MapsCar**](./projects/mapscar/README.md) | Functional Architecture Lead & Full Stack Developer | [Visit](https://mapscar.up.railway.app/) |
 | [DoseTrack](./projects/dosetrack/README.md) | Full Stack & Mobile Developer |
 | [Despega](./projects/despega/README.md) | Full Stack & AI Integration Developer |
-| **Uver** | Project Developer |
+| [Uver (RouteMate)](./projects/uver/README.md) | Full Stack & Mobile Developer |
 | **SocialScan** | Project Developer |
 
 ### Institutional Projects
