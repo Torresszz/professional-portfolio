@@ -498,18 +498,26 @@ Despega fue desarrollado como parte de la asignatura de Inteligencia Artificial 
 
 La documentación académica final está fechada el 13 de diciembre de 2026.
 
-Posteriormente se incorporarán extractos seleccionados de la documentación académica como evidencia de participación en este portafolio.
+El siguiente documento contiene extractos seleccionados del informe académico original, incluyendo la portada institucional, la arquitectura del sistema, los resultados de las pruebas funcionales, la evaluación de madurez tecnológica y las conclusiones del proyecto.
+
+- [Consultar evidencia de participación académica (PDF)](./assets/documentation/despega-project-participation.pdf)
+
+La documentación académica completa no se publica en este portafolio para proteger la propiedad intelectual del equipo del proyecto.
 
 ## Documentación y evidencias
 
 Esta sección del portafolio documenta la arquitectura del sistema, las funcionalidades implementadas, las técnicas de inteligencia artificial, las pruebas funcionales y las contribuciones técnicas individuales relacionadas con Despega.
 
-Las evidencias adicionales incluirán:
+### Evidencias disponibles
 
-- Logotipo oficial del proyecto.
-- Capturas de las interfaces de la aplicación.
-- Historial de contribuciones en GitHub.
-- Documentación académica seleccionada.
+- Logotipo oficial e identidad visual de Despega.
+- [Capturas de las interfaces](#capturas-de-la-aplicación).
+- [Evidencias de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
+- [Documentación de participación académica](#participación-académica).
+- [Resultados de pruebas funcionales](#pruebas-y-validación).
+- Diagramas de arquitectura y flujo de funcionamiento.
+- Modelo conceptual de base de datos.
+- Repositorio de código fuente.
 
 ## Propiedad intelectual
 
