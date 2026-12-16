@@ -297,6 +297,29 @@ El reporte contiene la definición del proyecto, responsabilidades del equipo, r
 
 Las capturas de las interfaces se encuentran disponibles en la sección [Capturas de la aplicación](#capturas-de-la-aplicación). Posteriormente se incorporarán evidencias técnicas y documentales adicionales autorizadas.
 
+### Evidencia de contribuciones en GitHub
+
+Las siguientes evidencias documentan mis contribuciones
+individuales a MapsCar mediante el historial de commits
+del repositorio del proyecto.
+
+Estas contribuciones incluyen mejoras de seguridad,
+compatibilidad móvil, diseño adaptable, ajustes de
+despliegue e integración colaborativa de código.
+
+<details>
+<summary><strong>Ver historial de contribuciones en GitHub</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-commit-history.webp" width="900"/>
+  <img src="./assets/contributions/02-commit-history.webp" width="900"/>
+  <img src="./assets/contributions/03-commit-history.webp" width="900"/>
+</p>
+
+</details>
+
 ## Propiedad intelectual
 
 MapsCar fue desarrollado de manera colaborativa.
