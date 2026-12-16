@@ -262,25 +262,82 @@ DoseTrack is organized into three independent repositories.
 
 Repository access is managed by the project developer.
 
+## GitHub Contribution Evidence
+
+The following evidence documents my individual software
+development contributions across the DoseTrack web,
+backend and mobile repositories.
+
+<details>
+<summary><strong>View GitHub contribution history</strong></summary>
+
+<br>
+
+### Web Frontend
+
+<p align="center">
+  <img src="./assets/contributions/01-frontend-commits.png" width="900"/>
+</p>
+
+### Backend REST API
+
+<p align="center">
+  <img src="./assets/contributions/02-backend-commits.png" width="900"/>
+</p>
+
+### Mobile Application
+
+<p align="center">
+  <img src="./assets/contributions/03-mobile-commits.png" width="900"/>
+</p>
+
+The mobile application was originally developed locally
+between February and June 2026 and subsequently uploaded
+to GitHub for source code preservation.
+
+</details>
+
 ## Academic Participation & Recognition
 
 DoseTrack was developed and presented as part of the InnovaTec 2026 academic innovation initiative.
 
 The project received a recognition documenting its academic participation.
 
-Selected documentary evidence will be included in this portfolio.
+<details>
+<summary><strong>View InnovaTec 2026 recognition</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/documentation/innovatec-2026-recognition.jpeg" alt="InnovaTec 2026 Recognition" width="800"/>
+</p>
+
+</details>
+
+[View recognition in full resolution](./assets/documentation/innovatec-2026-recognition.jpeg)
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the software architecture, implemented functionality, technological infrastructure and individual technical contributions associated with DoseTrack.
+This portfolio entry documents the software architecture,
+implemented functionality, technological infrastructure
+and individual technical contributions associated with
+DoseTrack.
 
-Additional project evidence will include:
+### Available Evidence
 
-- Physician portal screenshots.
+- Official DoseTrack logo.
+- [GitHub contribution history](#github-contribution-evidence).
+- [InnovaTec 2026 recognition](#academic-participation--recognition).
+- Software architecture and deployment diagrams.
+- Source code repositories.
+
+### Pending Evidence
+
+- Physician web portal screenshots.
 - Patient mobile application screenshots.
-- DoseTrack and Dosy visual identity.
-- GitHub contribution history.
-- InnovaTec 2026 recognition.
+
+Application screenshots are currently unavailable because
+the original deployment infrastructure is inactive.
 
 ## Intellectual Property
 
