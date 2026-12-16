@@ -1,0 +1,247 @@
+
+<div align="center">
+
+# MapsCar
+
+### Collaborative Fuel Performance & Smart Mobility Platform
+
+![Status](https://img.shields.io/badge/Status-Deployed-2EA44F?style=flat-square)
+![Type](https://img.shields.io/badge/Project-Collaborative-2563EB?style=flat-square)
+![Year](https://img.shields.io/badge/Year-2026-64748B?style=flat-square)
+
+**English** | [Español](./README.es.md)
+
+[Back to Portfolio](../../README.md)
+
+</div>
+
+---
+
+## Project Overview
+
+MapsCar is a collaborative software platform designed to help drivers in Colima, Mexico, make more informed decisions about where to refuel.
+
+The platform combines geographic information, vehicle characteristics, community reviews and fuel consumption records to provide structured information about gas stations and reported fuel performance.
+
+The project was developed as part of a Digital Innovation initiative at the Instituto Tecnológico de Colima, Tecnológico Nacional de México.
+
+## Project Information
+
+| Field | Details |
+| :--- | :--- |
+| Project type | Collaborative academic project |
+| Development year | 2026 |
+| Status | Deployed |
+| Team size | 3 developers |
+| Primary role | Functional Architecture Lead |
+| Platforms | Web, Android and iOS packaging |
+| Institution | Instituto Tecnológico de Colima |
+| Repository ownership | Managed by a team member |
+
+## Problem & Proposed Solution
+
+Drivers frequently select gas stations based on location, advertised fuel prices or informal recommendations.
+
+However, these factors do not necessarily provide enough information about actual fuel performance.
+
+MapsCar addresses this problem by centralizing user-generated information and organizing it according to vehicle characteristics, fuel consumption records and gas station evaluations.
+
+## My Role & Responsibilities
+
+**Ramón Torres Barajas — Functional Architecture Lead**
+
+My primary responsibility was the functional architecture of the system, ensuring the organization of its components and consistency between its modules.
+
+My assigned responsibilities included:
+
+- Defining and supervising the functional architecture.
+- Maintaining the overall structure of the system.
+- Ensuring consistency between software modules.
+- Collaborating with the development team.
+- Supporting the organization and integration of system components.
+
+These responsibilities are documented in section 3.4.3 of the official academic project report.
+
+## Main Features
+
+### Authentication & User Management
+
+- User registration and authentication.
+- Google sign-in.
+- Two-factor authentication.
+- Password recovery.
+- Anti-bot verification.
+- Role-based access control.
+
+### Vehicle Management
+
+- Vehicle registration, editing and deletion.
+- Vehicle type, brand, model and year catalogs.
+- Estimated fuel performance records.
+
+### Gas Station Management
+
+- Interactive geographic map.
+- Gas station search and information.
+- Station ratings and community reviews.
+- Vehicle-associated evaluations.
+
+### Fuel Consumption Management
+
+- Fuel refill records.
+- Monthly fuel expense tracking.
+- Fuel performance analysis.
+- Driver mode.
+- Gas station ranking based on reported cost efficiency.
+
+### Administration
+
+- User management.
+- Gas station management.
+- Review moderation.
+- Vehicle catalog administration.
+- Administrator-only functionality.
+
+## Technical Stack
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+
+### Database & ORM
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+### Security & Development Tools
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## System Architecture
+
+The platform follows a modular client-server architecture with independent presentation, business logic and data persistence layers.
+
+```mermaid
+flowchart TD
+    WEB[Web Application - React]
+    MOBILE[Mobile Application - Capacitor]
+    API[REST API - Node.js and Express]
+    AUTH[Authentication and Authorization]
+    MODULES[Business Logic Modules]
+    ORM[Prisma ORM]
+    DB[(MySQL Database)]
+    MAPS[Leaflet / Map Tiles]
+    SERVICES[Google Identity / SMTP / Turnstile]
+
+    WEB --> API
+    MOBILE --> API
+    WEB --> MAPS
+    MOBILE --> MAPS
+    API --> AUTH
+    API --> MODULES
+    AUTH --> SERVICES
+    MODULES --> ORM
+    AUTH --> ORM
+    ORM --> DB
+```
+
+## Security Implementation
+
+The system incorporates multiple security mechanisms:
+
+- JWT-based authentication.
+- Role-based authorization.
+- Password hashing with bcrypt.
+- Two-factor authentication.
+- AES encryption for selected sensitive data.
+- HMAC-based review integrity verification.
+- HTTP security headers using Helmet.
+- Cross-Origin Resource Sharing restrictions.
+- Rate limiting for sensitive authentication endpoints.
+- Cloudflare Turnstile anti-bot protection.
+- Self-XSS awareness warning.
+
+## Software Testing & Validation
+
+The development process followed an iterative and incremental methodology.
+
+Internal validation included:
+
+- Functional testing.
+- API integration testing.
+- Database schema validation.
+- Authentication and authorization testing.
+- Security regression testing.
+- End-to-end functional workflows.
+- Mobile compatibility testing.
+
+The documented development baseline includes 21 implemented functional requirements and a relational database consisting of 16 tables.
+
+External user validation remains an area for further evaluation.
+
+## Development Team
+
+| Team member | Primary responsibility |
+| :--- | :--- |
+| **Ramón Torres Barajas** | Functional architecture and system organization |
+| Gabriela Huezo Vargas | Frontend, backend and interface integration |
+| Liliana Vargas Higareda | Frontend, backend, UI/UX and field validation |
+
+## Live Demo
+
+Deployment URL: Pending publication in this portfolio.
+
+## Source Code
+
+- [MapsCar — Original Repository](https://github.com/LilianaVH/MapsCar)
+
+The original repository contains the following application components:
+
+- `mapscar-web`: Web and mobile client.
+- `mapscar-api`: Backend REST API.
+
+Repository access is managed by the original project team.
+
+## Project Documentation & Evidence
+
+My participation is documented in the official academic report:
+
+**MapsCar — Proyecto Final (2026)**
+
+Instituto Tecnológico de Colima.
+
+The report contains the project definition, assigned team responsibilities, requirements, software architecture, implementation, testing and technical results.
+
+Additional authorized evidence and screenshots will be included in this portfolio.
+
+## Intellectual Property
+
+MapsCar was developed collaboratively.
+
+This portfolio entry documents my professional and technical participation without claiming exclusive ownership of the project or its source code.
+
+Confidential information and restricted source code are not reproduced in this repository.
+
+---
+
+<div align="center">
+
+**MapsCar · 2026**
+
+Documented by Ramón Torres Barajas
+
+[Professional Portfolio](../../README.md)
+
+</div>
