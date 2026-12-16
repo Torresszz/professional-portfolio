@@ -320,6 +320,23 @@ despliegue e integración colaborativa de código.
 
 </details>
 
+### Evidencia de participación académica
+
+MapsCar fue desarrollado como parte de la asignatura
+Proyecto de Innovación Digital de la carrera de Ingeniería
+en Sistemas Computacionales del Instituto Tecnológico
+de Colima (TecNM).
+
+El siguiente documento contiene extractos seleccionados
+del proyecto académico original, incluyendo la portada
+institucional, el resumen en inglés y las responsabilidades
+individuales dentro del desarrollo.
+
+- [Consultar evidencia de participación académica (PDF)](./assets/documentation/mapscar-project-participation.pdf)
+
+La documentación académica completa se mantiene privada
+para proteger la propiedad intelectual del equipo de desarrollo.
+
 ## Propiedad intelectual
 
 MapsCar fue desarrollado de manera colaborativa.
