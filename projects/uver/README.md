@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="./assets/logo.png" alt="Uver RouteMate Logo" width="220"/>
+
 # Uver (RouteMate)
 
 ### Shared Mobility & Ride-Sharing Platform
