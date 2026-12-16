@@ -33,7 +33,9 @@ The project was developed as part of a Digital Innovation initiative at the Inst
 | Development year | 2026 |
 | Status | Deployed |
 | Team size | 3 developers |
-| Primary role | Functional Architecture Lead |
+| Primary role | Full Stack Developer & Functional Architecture Lead |
+| Frontend hosting | Railway |
+| Backend hosting | Railway |
 | Platforms | Web, Android and iOS packaging |
 | Institution | Instituto Tecnológico de Colima |
 | Repository ownership | Managed by a team member |
@@ -46,21 +48,27 @@ However, these factors do not necessarily provide enough information about actua
 
 MapsCar addresses this problem by centralizing user-generated information and organizing it according to vehicle characteristics, fuel consumption records and gas station evaluations.
 
+
 ## My Role & Responsibilities
 
-**Ramón Torres Barajas — Functional Architecture Lead**
+**Ramón Torres Barajas — Full Stack Developer & Functional Architecture Lead**
 
-My primary responsibility was the functional architecture of the system, ensuring the organization of its components and consistency between its modules.
+I contributed to the design, development, integration, security and deployment of MapsCar, with primary responsibility for the functional architecture of the system.
 
-My assigned responsibilities included:
+### Individual Technical Contributions
 
-- Defining and supervising the functional architecture.
-- Maintaining the overall structure of the system.
-- Ensuring consistency between software modules.
-- Collaborating with the development team.
-- Supporting the organization and integration of system components.
+| Area | Contributions |
+| :--- | :--- |
+| Software Architecture | Functional architecture, component organization and module integration. |
+| Authentication | Development and integration of user authentication and access control mechanisms. |
+| Software Security | Implementation of security mechanisms to protect application services and data. |
+| Database | Development and management of the relational database and its integration with the backend. |
+| Frontend | Development and integration of functional user interfaces. |
+| Deployment | Configuration and deployment of the frontend and backend on Railway. |
 
-These responsibilities are documented in section 3.4.3 of the official academic project report.
+My responsibilities involved multiple layers of the application, from data persistence and business logic to user interfaces and deployment.
+
+My assigned responsibility for the functional architecture is documented in section 3.4.3 of the official academic project report.
 
 ## Main Features
 
@@ -199,9 +207,23 @@ External user validation remains an area for further evaluation.
 | Gabriela Huezo Vargas | Frontend, backend and interface integration |
 | Liliana Vargas Higareda | Frontend, backend, UI/UX and field validation |
 
-## Live Demo
 
-Deployment URL: Pending publication in this portfolio.
+## Live Demo & Deployment
+
+MapsCar is deployed and accessible online.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
+
+### Deployment Infrastructure
+
+| Component | Hosting Platform |
+| :--- | :--- |
+| Frontend | Railway |
+| Backend REST API | Railway |
+
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+
+**Production URL:** https://mapscar.up.railway.app/
 
 ## Source Code
 
