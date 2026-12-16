@@ -114,6 +114,51 @@ Mi responsabilidad asignada sobre la arquitectura funcional se encuentra documen
 - Administración de catálogos vehiculares.
 - Funcionalidades exclusivas para administradores.
 
+## Capturas de la aplicación
+
+Las siguientes capturas presentan las principales interfaces
+y capacidades funcionales de MapsCar.
+
+### Autenticación y gestión de usuarios
+
+<div align="center">
+
+| Inicio de sesión | Registro de usuarios |
+| :---: | :---: |
+| <img src="./assets/screenshots/02-login.jpeg" width="220"/> | <img src="./assets/screenshots/03-register.jpeg" width="220"/> |
+
+</div>
+
+### Exploración de gasolineras y reseñas
+
+<div align="center">
+
+| Mapa interactivo | Detalles de gasolineras | Reseñas de usuarios |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/04-gas-stations-map.jpeg" width="220"/> | <img src="./assets/screenshots/05-gas-station-details.jpeg" width="220"/> | <img src="./assets/screenshots/06-reviews.jpeg" width="220"/> |
+
+</div>
+
+### Gestión vehicular y rendimiento de combustible
+
+<div align="center">
+
+| Gestión de vehículos | Rendimiento de combustible |
+| :---: | :---: |
+| <img src="./assets/screenshots/07-vehicles.jpeg" width="220"/> | <img src="./assets/screenshots/08-fuel-efficiency.jpeg" width="220"/> |
+
+</div>
+
+### Administración y asistente virtual
+
+<div align="center">
+
+| Panel de administración | Interfaz del bot |
+| :---: | :---: |
+| <img src="./assets/screenshots/09-admin-dashboard.jpeg" width="220"/> | <img src="./assets/screenshots/10-bot-interface.jpeg" width="220"/> |
+
+</div>
+
 ## Tecnologías utilizadas
 
 ### Frontend
@@ -250,7 +295,7 @@ Instituto Tecnológico de Colima.
 
 El reporte contiene la definición del proyecto, responsabilidades del equipo, requisitos, arquitectura, implementación, pruebas y resultados técnicos.
 
-Se incorporarán capturas y evidencias adicionales autorizadas dentro del portafolio.
+Las capturas de las interfaces se encuentran disponibles en la sección [Capturas de la aplicación](#capturas-de-la-aplicación). Posteriormente se incorporarán evidencias técnicas y documentales adicionales autorizadas.
 
 ## Propiedad intelectual
 
