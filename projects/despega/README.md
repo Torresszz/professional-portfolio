@@ -497,18 +497,26 @@ Despega was developed as part of the Artificial Intelligence course within the C
 
 The final academic documentation was dated December 13, 2026.
 
-Selected academic documentation will be incorporated into this portfolio as participation evidence.
+The following document contains selected excerpts from the original academic project report, including the institutional cover page, system architecture, functional testing results, technology readiness assessment and project conclusions.
+
+- [View academic project participation evidence (PDF)](./assets/documentation/despega-project-participation.pdf)
+
+The complete academic documentation remains unpublished in this portfolio to protect the intellectual property of the project team.
 
 ## Project Documentation & Evidence
 
 This portfolio entry documents the system architecture, implemented functionality, artificial intelligence techniques, functional testing and individual technical contributions associated with Despega.
 
-Additional evidence will include:
+### Available Evidence
 
-- Official project logo.
-- Application screenshots.
-- GitHub contribution history.
-- Selected academic documentation.
+- Official Despega logo and visual identity.
+- [Application screenshots](#application-screenshots).
+- [GitHub contribution evidence](#github-contribution-evidence).
+- [Academic participation documentation](#academic-participation).
+- [Functional testing results](#testing--validation).
+- System architecture and application workflow diagrams.
+- Conceptual database model.
+- Source code repository.
 
 ## Intellectual Property
 
