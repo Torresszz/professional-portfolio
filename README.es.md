@@ -79,7 +79,7 @@ Me interesa desarrollar soluciones tecnológicas funcionales, escalables y mante
 | Proyecto | Participación |
 | :--- | :--- |
 | **Gestión de Demandas TAE** | Residencia profesional |
-| **Remodelación Página Ayuntamiento de Comala** | Servicio social |
+| [Página Web del H. Ayuntamiento de Comala](./projects/institutional/ayuntamiento-comala/README.es.md) | Desarrollador Full Stack Web |
 
 ---
 

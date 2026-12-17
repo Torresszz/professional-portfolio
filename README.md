@@ -79,7 +79,7 @@ I am interested in building functional, scalable and maintainable software solut
 | Project | Participation |
 | :--- | :--- |
 | **Gestión de Demandas TAE** | Professional Internship |
-| **Comala Municipal Government Website Redesign** | Social Service |
+| [Comala Municipal Government Website](./projects/institutional/ayuntamiento-comala/README.md) | Full Stack Web Developer |
 
 ---
 
