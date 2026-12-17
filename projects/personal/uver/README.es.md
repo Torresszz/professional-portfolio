@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/logo.png" alt="Uver RouteMate Logo" width="220"/>
+<img src="./assets/logo.png" alt="Logotipo de Uver RouteMate" width="220"/>
 
 # Uver (RouteMate)
 
@@ -9,9 +9,9 @@
 
 ![Estado](https://img.shields.io/badge/Estado-Funcional-2EA44F?style=flat-square)
 ![Tipo](https://img.shields.io/badge/Proyecto-Individual-2563EB?style=flat-square)
-![Año](https://img.shields.io/badge/Año-2026-64748B?style=flat-square)
-![Categoría](https://img.shields.io/badge/Categoría-MobilityTech-0891B2?style=flat-square)
-![Despliegue](https://img.shields.io/badge/Despliegue-Actualmente_inactivo-64748B?style=flat-square)
+![Año](https://img.shields.io/badge/A%C3%B1o-2026-64748B?style=flat-square)
+![Categoría](https://img.shields.io/badge/Categor%C3%ADa-MobilityTech-0891B2?style=flat-square)
+![Despliegue](https://img.shields.io/badge/Despliegue-Actualmente_Inactivo-64748B?style=flat-square)
 
 [English](./README.md) | **Español**
 
@@ -23,15 +23,11 @@
 
 ## Descripción general del proyecto
 
-Uver (RouteMate) es una plataforma de movilidad compartida diseñada para conectar conductores que cuentan con espacios disponibles en sus vehículos con pasajeros que necesitan trasladarse hacia destinos similares.
+Uver (RouteMate) es una plataforma de movilidad compartida diseñada para conectar a conductores que disponen de asientos libres en sus vehículos con pasajeros que viajan hacia destinos similares.
 
-La aplicación fue desarrollada para atender las problemáticas de movilidad en el estado de Colima, México, proporcionando una alternativa a los servicios tradicionales de transporte mediante la coordinación de viajes compartidos.
+La aplicación aborda los desafíos de movilidad en el estado de Colima, México, mediante viajes compartidos coordinados como alternativa a los servicios de transporte tradicionales.
 
-La plataforma integra geolocalización, mapas interactivos, publicación de viajes, solicitudes de pasajeros, gestión de reservas de asientos y un panel administrativo.
-
-El proyecto combina conceptos de plataformas de viajes compartidos y servicios de transporte orientados a conductores dentro de un ecosistema digital unificado.
-
-Uver fue desarrollado entre mayo y junio de 2026 como proyecto académico de desarrollo de software. La interfaz de la aplicación utiliza la marca RouteMate, mientras que el repositorio de código fuente conserva el nombre original del proyecto, Uver.
+La plataforma integra geolocalización, mapas interactivos, publicación de viajes, solicitudes de pasajeros, gestión de reservaciones de asientos y un panel administrativo.
 
 ## Información del proyecto
 
@@ -40,9 +36,8 @@ Uver fue desarrollado entre mayo y junio de 2026 como proyecto académico de des
 | Nombre del proyecto | Uver (RouteMate) |
 | Tipo de proyecto | Proyecto académico individual |
 | Categoría | MobilityTech / Movilidad compartida |
-| Periodo de desarrollo | Mayo – Junio de 2026 |
+| Periodo de desarrollo | Mayo – junio de 2026 |
 | Rol principal | Desarrollador Full Stack y móvil |
-| Desarrollo de software | Individual |
 | Estado del desarrollo | Aplicación funcional |
 | Estado del despliegue | Anteriormente desplegado, actualmente inactivo |
 | Región objetivo | Colima, México |
@@ -55,53 +50,47 @@ Uver fue desarrollado entre mayo y junio de 2026 como proyecto académico de des
 
 ## Problemática y solución propuesta
 
-Muchas personas que cuentan con vehículos particulares realizan trayectos diarios con espacios disponibles para pasajeros, mientras que otras necesitan trasladarse hacia destinos similares y enfrentan costos elevados de transporte o alternativas de movilidad limitadas.
+Muchas personas que poseen vehículos particulares viajan diariamente con asientos disponibles, mientras que otras necesitan trasladarse a destinos similares y enfrentan costos elevados de transporte o alternativas de movilidad limitadas.
 
-Estas circunstancias representan una oportunidad para mejorar el aprovechamiento de la capacidad vehicular y facilitar la coordinación de los traslados.
+Uver aborda estos desafíos mediante una plataforma de movilidad compartida diseñada para:
 
-Uver aborda esta problemática mediante una plataforma digital que permite a los conductores publicar viajes disponibles y a los pasajeros encontrar oportunidades de transporte de acuerdo con sus necesidades de traslado.
-
-La solución propuesta busca:
-
-- Conectar conductores y pasajeros con destinos similares.
+- Conectar a conductores y pasajeros con destinos similares.
 - Facilitar la búsqueda de viajes mediante geolocalización y mapas interactivos.
-- Permitir la distribución de los gastos de transporte.
+- Permitir compartir los gastos de transporte.
 - Mejorar el aprovechamiento de la capacidad disponible de los vehículos.
 - Simplificar la coordinación entre conductores y pasajeros.
-- Proporcionar herramientas administrativas para gestionar la plataforma.
+- Proporcionar herramientas administrativas para la gestión de la plataforma.
 
-La plataforma fue concebida como una alternativa de movilidad compartida, en lugar de un servicio convencional de taxi bajo demanda.
+La plataforma fue concebida como una alternativa de movilidad compartida y no como un servicio convencional de taxi bajo demanda.
 
-La reducción de los costos de transporte, el tráfico y el impacto ambiental representa beneficios esperados de la solución propuesta, los cuales no fueron medidos de manera independiente.
+Las posibles reducciones en costos de transporte, tráfico e impacto ambiental representan beneficios esperados de la solución propuesta y no se midieron de manera independiente.
 
 ## Mi rol y responsabilidades
 
 **Ramón Torres Barajas — Desarrollador Full Stack y móvil**
 
-Fui responsable del desarrollo completo del software de Uver, incluyendo la arquitectura de la aplicación, desarrollo frontend, implementación del backend, persistencia de datos, integración de geolocalización, funcionalidades administrativas y despliegue en la nube.
+Fui responsable del ciclo de vida completo del desarrollo de software de Uver, desde el diseño inicial del sistema hasta su despliegue en la nube.
 
 ### Contribuciones técnicas individuales
 
 | Área | Contribuciones |
 | :--- | :--- |
-| Arquitectura de software | Diseño y organización de la aplicación y sus servicios complementarios. |
-| Desarrollo móvil | Desarrollo de la aplicación Flutter mediante Dart. |
+| Arquitectura de software | Diseño y organización de la aplicación y sus servicios de soporte. |
+| Desarrollo móvil | Desarrollo de la aplicación Flutter utilizando Dart. |
 | Desarrollo web | Implementación del panel administrativo web. |
-| Desarrollo backend | Desarrollo e integración de servicios de API mediante Node.js. |
+| Desarrollo backend | Desarrollo e integración de servicios API con Node.js. |
 | Persistencia de datos | Integración de almacenamiento clave-valor basado en Redis. |
-| Gestión de usuarios | Implementación del registro y administración de cuentas de conductores y pasajeros. |
-| Autenticación | Desarrollo de las funcionalidades de inicio de sesión y gestión de sesiones. |
+| Gestión de usuarios | Implementación del registro y gestión de cuentas de conductores y pasajeros. |
+| Autenticación | Desarrollo de funcionalidades de inicio de sesión y gestión de sesiones de usuario. |
 | Funcionalidades basadas en roles | Implementación de flujos diferenciados para conductores, pasajeros y administradores. |
 | Geolocalización | Integración de posicionamiento geográfico y gestión de coordenadas. |
-| Integración de mapas | Implementación de la exploración de viajes mediante mapas interactivos. |
-| Gestión de viajes | Desarrollo de funcionalidades de publicación, búsqueda y administración de viajes. |
-| Flujo de reservas | Implementación de solicitudes de pasajeros y procesos de aceptación o rechazo por parte del conductor. |
-| Gestión documental | Implementación de interfaces para la entrega de documentación durante el registro de cuentas. |
-| Administración | Desarrollo de la gestión de usuarios, conductores, pasajeros y monitoreo de viajes activos. |
+| Integración de mapas | Implementación de exploración de viajes mediante mapas interactivos. |
+| Gestión de viajes | Desarrollo de funcionalidades de publicación, búsqueda y gestión de viajes. |
+| Flujo de reservación | Implementación de solicitudes de pasajeros y flujos de aceptación o rechazo por parte del conductor. |
+| Gestión de documentos | Implementación de interfaces de envío de documentos para el registro de cuentas. |
+| Administración | Desarrollo de la gestión de usuarios, conductores y pasajeros, así como del monitoreo de viajes activos. |
 | Despliegue en la nube | Configuración y despliegue de la aplicación mediante Vercel y sus servicios de datos asociados. |
 | Control de versiones | Gestión del código fuente mediante Git y GitHub. |
-
-Todo el desarrollo de software fue realizado individualmente.
 
 ## Funcionalidades principales
 
@@ -109,118 +98,101 @@ Todo el desarrollo de software fue realizado individualmente.
 
 - Registro e inicio de sesión de usuarios.
 - Registro de cuentas de conductores y pasajeros.
-- Selección de rol durante el registro.
 - Gestión de información personal.
 - Gestión de sesiones.
-- Navegación hacia el perfil de usuario.
+- Navegación por el perfil de usuario.
 - Inicio de sesión administrativo.
 
-### Aplicación para pasajeros
+### Aplicación del pasajero
 
-La interfaz del pasajero permite descubrir oportunidades de transporte disponibles y solicitar asientos en los viajes publicados.
-
-Sus principales capacidades incluyen:
-
-- Consulta de viajes disponibles.
+- Búsqueda de viajes disponibles.
 - Filtrado de viajes por origen y destino.
-- Exploración mediante mapas interactivos.
-- Visualización de información de los viajes.
+- Exploración de mapas interactivos.
+- Visualización de información de viajes.
 - Consulta de horarios de salida.
 - Consulta de asientos disponibles.
 - Visualización de la duración estimada del viaje.
 - Consulta del costo de transporte.
-- Solicitudes de reserva de asientos.
-- Gestión de solicitudes del pasajero.
+- Solicitudes de reservación de asientos.
+- Gestión de solicitudes de pasajeros.
 
-### Aplicación para conductores
-
-La interfaz del conductor permite a los propietarios de vehículos publicar viajes y gestionar las solicitudes de pasajeros.
-
-Sus principales capacidades incluyen:
+### Aplicación del conductor
 
 - Registro de cuentas de conductores.
-- Entrega de documentación requerida.
+- Envío de documentos requeridos.
 - Publicación de viajes.
-- Selección del lugar de origen.
-- Selección del punto de encuentro mediante mapas.
+- Selección del lugar de salida.
+- Selección del punto de recogida mediante el mapa.
 - Configuración del destino.
 - Configuración del horario de salida.
 - Configuración de la duración estimada del viaje.
-- Configuración de la cuota de transporte.
-- Configuración de la capacidad vehicular.
+- Configuración de la aportación económica para el transporte.
+- Configuración de la capacidad del vehículo.
 - Gestión de viajes publicados.
 - Consulta de solicitudes de pasajeros.
-- Aceptación o rechazo de solicitudes.
+- Aceptación o rechazo de solicitudes de pasajeros.
 - Seguimiento de pasajeros confirmados.
 
-### Flujo de reserva de viajes
+### Flujo de reservación de viajes
 
-La plataforma proporciona un proceso coordinado de reservas entre pasajeros y conductores.
+La plataforma proporciona un proceso coordinado de reservación entre pasajeros y conductores.
 
-1. El conductor publica un viaje con su destino, horario de salida, costo y asientos disponibles.
-2. El pasajero encuentra el viaje mediante el listado de viajes disponibles o el mapa interactivo.
-3. El pasajero envía una solicitud de reserva de asiento.
+1. Un conductor publica un viaje con su destino, horario de salida, costo y asientos disponibles.
+2. Un pasajero encuentra el viaje mediante la lista de viajes disponibles o el mapa interactivo.
+3. El pasajero envía una solicitud de reservación de asiento.
 4. El conductor revisa la solicitud pendiente.
 5. El conductor acepta o rechaza la solicitud.
-6. El estado de la reserva se actualiza.
-7. Los pasajeros confirmados se reflejan en la interfaz de gestión de viajes del conductor.
+6. Se actualiza el estado de la reservación.
+7. Los pasajeros confirmados se muestran en la interfaz de gestión de viajes del conductor.
 
-El flujo de reservas no incluye un sistema integrado de procesamiento de pagos electrónicos en la versión documentada.
+El flujo de reservación no incluye un sistema integrado de procesamiento de pagos electrónicos en la versión documentada.
 
 ### Geolocalización y mapas interactivos
 
-- Gestión de ubicaciones geográficas.
+- Gestión de ubicación geográfica.
 - Visualización de mapas interactivos.
 - Manejo de coordenadas geográficas.
 - Exploración de viajes mediante mapas.
-- Selección de lugares de origen y puntos de encuentro.
+- Selección de lugares de salida y puntos de encuentro.
 - Visualización de información de viajes mediante marcadores en el mapa.
 
 ### Documentación de registro
 
-La aplicación incluye interfaces para la entrega de documentación de acuerdo con el rol seleccionado por el usuario.
+La aplicación incluye interfaces de envío de documentos de acuerdo con el rol de usuario seleccionado.
 
 | Documento | Pasajero | Conductor |
 | :--- | :---: | :---: |
-| Identificación oficial (INE) | Requerido | Requerido |
-| Tarjeta de circulación o documentación vehicular | — | Requerido |
+| Documento de identificación (INE) | Requerido | Requerido |
+| Documentación de registro vehicular | — | Requerido |
 | Licencia de conducir | — | Requerido |
 
-Estas interfaces permiten recopilar la documentación requerida durante el registro.
-
-Las funcionalidades documentadas no constituyen una verificación independiente de identidad, validación automatizada de documentos ni certificación regulatoria.
+La funcionalidad documentada no acredita una verificación independiente de identidad, una validación automatizada de documentos ni una certificación normativa.
 
 ### Panel administrativo
 
-El panel administrativo proporciona acceso centralizado a las funcionalidades de gestión de la plataforma.
-
-Sus principales capacidades incluyen:
-
 - Autenticación administrativa.
-- Resumen general de la plataforma.
+- Vista general de la plataforma.
 - Estadísticas de conductores registrados.
 - Estadísticas de pasajeros registrados.
 - Consulta de usuarios registrados.
 - Gestión de conductores.
 - Gestión de pasajeros.
-- Acceso a documentación entregada.
+- Acceso a la documentación enviada.
 - Controles de eliminación de usuarios.
 - Monitoreo de viajes activos.
 - Visualización del origen, destino y capacidad de los viajes.
 
-## Roles y responsabilidades de usuario
+## Roles y responsabilidades de los usuarios
 
 | Rol | Capacidades principales |
 | :--- | :--- |
-| Pasajero | Buscar viajes, explorar mapas, enviar solicitudes de reserva y gestionar información personal. |
-| Conductor | Publicar viajes, configurar detalles de transporte, gestionar pasajeros y procesar solicitudes de reserva. |
+| Pasajero | Buscar viajes, explorar mapas, enviar solicitudes de reservación y gestionar información personal. |
+| Conductor | Publicar viajes, configurar detalles del transporte, gestionar pasajeros y procesar solicitudes de reservación. |
 | Administrador | Gestionar usuarios registrados, consultar documentación y monitorear viajes activos. |
-
-La plataforma proporciona interfaces y flujos de funcionamiento diferenciados de acuerdo con las responsabilidades asociadas a cada rol.
 
 ## Capturas de la aplicación
 
-Las siguientes capturas presentan las interfaces originales
+Las siguientes capturas muestran las interfaces originales
 y las funcionalidades implementadas de Uver (RouteMate)
 durante su desarrollo académico.
 
@@ -232,11 +204,11 @@ durante su desarrollo académico.
 
 ### Aplicación del pasajero
 
-| Pantalla principal | Viajes disponibles | Búsqueda de viajes |
+| Pantalla de inicio | Viajes disponibles | Búsqueda de viajes |
 | :---: | :---: | :---: |
 | <img src="./assets/screenshots/04-home.png" width="220"/> | <img src="./assets/screenshots/05-available-rides.png" width="220"/> | <img src="./assets/screenshots/06-ride-search.png" width="220"/> |
 
-| Mapa interactivo | Reserva de asiento |
+| Mapa interactivo | Reservación de asiento |
 | :---: | :---: |
 | <img src="./assets/screenshots/07-map-exploration.png" width="220"/> | <img src="./assets/screenshots/08-seat-reservation.png" width="220"/> |
 
@@ -254,7 +226,7 @@ durante su desarrollo académico.
   <img src="./assets/screenshots/11-admin-login.png" width="800"/>
 </p>
 
-#### Resumen general de la plataforma
+#### Vista general de la plataforma
 
 <p align="center">
   <img src="./assets/screenshots/12-admin-dashboard.png" width="800"/>
@@ -278,9 +250,9 @@ durante su desarrollo académico.
   <img src="./assets/screenshots/15-active-rides.png" width="800"/>
 </p>
 
-Las capturas fueron extraídas de la presentación académica
-original del proyecto. La información personal visible
-ha sido ocultada para proteger la privacidad de los usuarios.
+Las capturas se extrajeron de la presentación académica
+original del proyecto. La información personal visible se
+ocultó para proteger la privacidad de los usuarios.
 
 ## Tecnologías utilizadas
 
@@ -307,17 +279,17 @@ ha sido ocultada para proteger la privacidad de los usuarios.
 ![Geolocator](https://img.shields.io/badge/Geolocator-0891B2?style=flat-square)
 ![LatLong2](https://img.shields.io/badge/LatLong2-0891B2?style=flat-square)
 
-### Librerías complementarias
+### Bibliotecas complementarias
 
-| Librería | Propósito |
+| Biblioteca | Propósito |
 | :--- | :--- |
-| HTTP | Comunicación con los servicios del backend. |
+| HTTP | Comunicación con servicios backend. |
 | Shared Preferences | Persistencia local de datos de la aplicación. |
 | Flutter Map | Visualización de mapas geográficos interactivos. |
-| Geolocator | Funcionalidades de geolocalización del dispositivo. |
+| Geolocator | Funcionalidad de geolocalización del dispositivo. |
 | LatLong2 | Representación y procesamiento de coordenadas geográficas. |
-| Image Picker | Selección de imágenes para las interfaces de entrega de documentación. |
-| URL Launcher | Apertura de enlaces externos y servicios compatibles. |
+| Image Picker | Selección de imágenes para interfaces de envío de documentos. |
+| URL Launcher | Apertura de URL externas y servicios compatibles. |
 
 ### Infraestructura en la nube y herramientas de desarrollo
 
@@ -327,11 +299,9 @@ ha sido ocultada para proteger la privacidad de los usuarios.
 
 ## Arquitectura del sistema
 
-Uver sigue una arquitectura cliente-servidor que separa las interfaces de la aplicación, los servicios del backend y la persistencia de datos en la nube.
+Uver sigue una arquitectura cliente-servidor que conecta las interfaces de pasajeros, conductores y administradores con servicios backend compartidos y persistencia de datos en la nube.
 
-La plataforma proporciona interfaces diferenciadas para pasajeros, conductores y administradores, integrando funcionalidades compartidas mediante el backend.
-
-El siguiente diagrama representa la arquitectura conceptual del sistema desplegado.
+El siguiente diagrama representa la arquitectura conceptual del sistema desplegado anteriormente.
 
 ```mermaid
 flowchart TD
@@ -339,12 +309,12 @@ flowchart TD
     DRIVER[Conductor]
     ADMIN[Administrador]
 
-    PAPP["Interfaz de pasajero - Flutter"]
-    DAPP["Interfaz de conductor - Flutter"]
+    PAPP["Interfaz del pasajero - Flutter"]
+    DAPP["Interfaz del conductor - Flutter"]
     DASHBOARD["Panel administrativo web"]
 
-    MAPS["Mapas interactivos y geolocalizacion"]
-    API["Servicios API - Node.js"]
+    MAPS["Mapas interactivos y geolocalización"]
+    API["Servicios API de Node.js"]
     STORAGE[("Redis / Vercel KV")]
 
     PASSENGER --> PAPP
@@ -361,31 +331,31 @@ flowchart TD
     API <--> STORAGE
 ```
 
-## Flujo de funcionamiento
+## Flujo de funcionamiento de la aplicación
 
-La aplicación coordina tres flujos complementarios: publicación de viajes, reserva de viajes y supervisión administrativa.
+La aplicación coordina tres flujos complementarios: publicación de viajes, reservación de viajes y supervisión administrativa.
 
 ```mermaid
 flowchart TD
-    START["Registro e inicio de sesion"]
-    ROLE{"Rol del usuario"}
+    START[Registro e inicio de sesión de usuario]
+    ROLE{Rol de usuario}
 
-    DRIVER["Interfaz del conductor"]
-    PASSENGER["Interfaz del pasajero"]
-    ADMIN["Interfaz administrativa"]
+    DRIVER[Interfaz del conductor]
+    PASSENGER[Interfaz del pasajero]
+    ADMIN[Interfaz administrativa]
 
-    PUBLISH["Publicar viaje"]
-    AVAILABLE["Viajes disponibles"]
-    SEARCH["Buscar y explorar viajes"]
-    REQUEST["Solicitar asiento"]
+    PUBLISH[Publicar viaje]
+    AVAILABLE[Viajes disponibles]
+    SEARCH[Buscar y explorar viajes]
+    REQUEST[Solicitar asiento]
 
-    REVIEW["Conductor revisa solicitud"]
-    DECISION{"Aceptar solicitud?"}
+    REVIEW[El conductor revisa la solicitud]
+    DECISION{¿Aceptar solicitud?}
 
-    CONFIRMED["Reserva confirmada"]
-    REJECTED["Reserva rechazada"]
+    CONFIRMED[Reservación confirmada]
+    REJECTED[Reservación rechazada]
 
-    MANAGE["Gestionar usuarios y monitorear viajes"]
+    MANAGE[Gestionar usuarios y monitorear viajes]
 
     START --> ROLE
 
@@ -403,7 +373,7 @@ flowchart TD
     REQUEST --> REVIEW
     REVIEW --> DECISION
 
-    DECISION -->|Si| CONFIRMED
+    DECISION -->|Sí| CONFIRMED
     DECISION -->|No| REJECTED
 
     ADMIN --> MANAGE
@@ -411,28 +381,26 @@ flowchart TD
 
 ## Modelo conceptual de datos
 
-La aplicación gestiona usuarios, viajes publicados, solicitudes de reserva y documentación de registro.
+La aplicación gestiona usuarios, viajes publicados, solicitudes de reservación y documentación de registro.
 
-El siguiente diagrama ilustra las relaciones conceptuales entre las principales entidades del negocio.
+El siguiente diagrama ilustra las relaciones conceptuales entre las principales entidades del dominio.
 
 ```mermaid
 erDiagram
     USER ||--o{ RIDE : publica
     USER ||--o{ RESERVATION : solicita
     RIDE ||--o{ RESERVATION : recibe
-    USER ||--o{ DOCUMENT : entrega
+    USER ||--o{ DOCUMENT : envía
 ```
 
 | Entidad | Información principal |
 | :--- | :--- |
 | Usuario | Información de cuenta, datos de contacto y rol asignado. |
 | Viaje | Conductor, origen, destino, horario de salida, duración, costo y capacidad disponible. |
-| Reserva | Pasajero, viaje asociado y estado de la solicitud. |
-| Documento | Documentación de registro entregada y asociada a un usuario. |
+| Reservación | Pasajero, viaje asociado y estado de la solicitud. |
+| Documento | Documentación de registro enviada y asociada a un usuario. |
 
-Este modelo representa las relaciones lógicas del negocio, en lugar de un esquema físico de base de datos relacional.
-
-La aplicación utiliza persistencia clave-valor basada en Redis.
+Este modelo representa las relaciones lógicas del dominio de la aplicación, que utiliza persistencia clave-valor basada en Redis en lugar de un esquema físico de base de datos relacional.
 
 ## Infraestructura de despliegue
 
@@ -440,20 +408,20 @@ Uver fue desplegado anteriormente mediante Vercel, utilizando servicios asociado
 
 | Componente | Tecnología | Entorno |
 | :--- | :--- | :--- |
-| Interfaces de aplicación | Flutter | Móvil y web |
+| Interfaces de la aplicación | Flutter | Móvil y web |
 | Panel administrativo | Interfaz web | Despliegue en Vercel |
 | Servicios backend | Node.js | Vercel |
 | Persistencia de datos | Redis / Vercel KV | Almacenamiento en la nube |
-| Funcionalidades geográficas | Flutter Map y Geolocator | Integración con la aplicación |
+| Funcionalidad geográfica | Flutter Map y Geolocator | Integración en la aplicación |
 
 ```mermaid
 flowchart TD
-    MOBILE["Aplicacion Flutter"]
+    MOBILE["Aplicación Flutter"]
     ADMIN["Panel administrativo web"]
 
     subgraph CLOUD["Infraestructura en la nube de Vercel"]
-        HOSTING["Alojamiento de aplicacion web"]
-        FUNCTIONS["Servicios API - Node.js"]
+        HOSTING["Alojamiento de la aplicación web"]
+        FUNCTIONS["Servicios API de Node.js"]
     end
 
     KV[("Almacenamiento clave-valor Redis")]
@@ -467,37 +435,31 @@ flowchart TD
 
 **Estado del despliegue:** Anteriormente desplegado — Actualmente inactivo.
 
-El despliegue original en internet se encuentra actualmente inactivo. El código fuente de la aplicación permanece respaldado en su repositorio de GitHub.
+El código fuente de la aplicación se conserva en su repositorio de GitHub.
 
 ## Créditos de desarrollo y del proyecto
 
 | Colaborador | Responsabilidad |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Desarrollo completo del software, arquitectura del sistema, aplicación móvil, administración web, servicios backend, integración de geolocalización, persistencia de datos y despliegue en la nube. |
-
-La implementación del software fue desarrollada individualmente como parte de un proyecto académico.
+| **Ramón Torres Barajas** | Desarrollo completo del software y autoría técnica. |
 
 ## Validación del proyecto
 
-Las funcionalidades de la aplicación fueron demostradas mediante sus interfaces móviles y administrativas durante su desarrollo académico.
-
-La presentación disponible del proyecto documenta los siguientes flujos de funcionamiento:
+La presentación académica original del proyecto documenta demostraciones de los siguientes flujos móviles y administrativos:
 
 - Registro de conductores y pasajeros.
 - Autenticación de usuarios.
 - Consulta de viajes disponibles.
 - Filtrado de viajes y exploración de mapas.
 - Publicación de viajes.
-- Solicitudes de reserva de asientos.
-- Aceptación de solicitudes por parte del conductor.
+- Solicitudes de reservación de asientos.
+- Aceptación de solicitudes de pasajeros por parte del conductor.
 - Visualización de pasajeros confirmados.
 - Autenticación administrativa.
 - Gestión de conductores y pasajeros.
 - Consulta de viajes activos.
 
-Estas demostraciones proporcionan evidencia de los flujos de funcionamiento implementados en la aplicación.
-
-En este portafolio no se afirman resultados de pruebas formales de rendimiento, auditorías independientes de seguridad ni pruebas a escala de producción.
+En este portafolio no se afirma la realización de pruebas formales de rendimiento, auditorías independientes de seguridad ni pruebas a escala de producción.
 
 ## Limitaciones actuales y desarrollo futuro
 
@@ -506,17 +468,17 @@ Uver representa una implementación académica de una plataforma de movilidad co
 Las posibles áreas de desarrollo futuro incluyen:
 
 - Reactivación del despliegue en producción.
-- Mejoras en la verificación de identidad y documentación.
-- Fortalecimiento de los controles de privacidad y protección de datos personales.
-- Algoritmos avanzados de coincidencia de viajes.
+- Mejora de la verificación de identidad y documentación.
+- Mejora de los controles de privacidad y protección de datos personales.
+- Algoritmos avanzados de emparejamiento de viajes.
 - Optimización de rutas.
 - Procesamiento integrado de pagos.
-- Sistemas de calificación de pasajeros y conductores.
-- Ampliación de las pruebas de escalabilidad y confiabilidad.
+- Sistemas de valoración de pasajeros y conductores.
+- Ampliación de pruebas de escalabilidad y confiabilidad.
 - Validación con usuarios externos.
-- Mecanismos adicionales de seguridad y cumplimiento de la normativa de transporte.
+- Mecanismos adicionales de seguridad y cumplimiento normativo en materia de transporte.
 
-Estas funcionalidades representan posibles mejoras futuras y no se presentan como capacidades implementadas.
+Estas características representan posibles mejoras futuras y no se presentan como funcionalidades implementadas.
 
 ## Código fuente
 
@@ -524,18 +486,14 @@ El código fuente de Uver se mantiene en el siguiente repositorio público de Gi
 
 | Repositorio | Descripción |
 | :--- | :--- |
-| [Uver (RouteMate)](https://github.com/Torresszz/uver) | Aplicación Flutter, servicios API del backend y configuración de despliegue. |
+| [Uver (RouteMate)](https://github.com/Torresszz/uver) | Aplicación Flutter, servicios API backend y configuración de despliegue. |
 
-El repositorio conserva el nombre original del proyecto, Uver, mientras que las interfaces de la aplicación utilizan la marca RouteMate.
+El repositorio conserva el nombre original del proyecto Uver, mientras que las interfaces de la aplicación utilizan la marca RouteMate.
 
 ## Evidencia de contribuciones en GitHub
 
-La implementación completa del software de Uver (RouteMate)
-fue desarrollada individualmente por Ramón Torres Barajas.
-
-Las siguientes evidencias documentan mis contribuciones
-individuales mediante el historial de commits del
-repositorio de GitHub del proyecto.
+La siguiente evidencia documenta mis contribuciones individuales
+mediante el historial de commits del proyecto en GitHub.
 
 <details>
 <summary><strong>Ver historial de contribuciones en GitHub</strong></summary>
@@ -550,57 +508,49 @@ repositorio de GitHub del proyecto.
 
 </details>
 
-El repositorio original se encuentra disponible públicamente
-para consultar el código fuente y el historial de contribuciones.
-
-- [Consultar repositorio de código fuente](https://github.com/Torresszz/uver)
-- [Consultar historial de commits individuales](https://github.com/Torresszz/uver/commits/main/?author=Torresszz)
+- [Consultar historial individual de commits](https://github.com/Torresszz/uver/commits/main/?author=Torresszz)
 
 ## Participación académica
 
-Uver fue desarrollado entre mayo y junio de 2026 como proyecto académico de desarrollo de software enfocado en las problemáticas de movilidad de Colima, México.
+Uver fue desarrollado entre mayo y junio de 2026 como un proyecto académico de desarrollo de software enfocado en los desafíos de movilidad en Colima, México.
 
-El proyecto integra desarrollo móvil, geolocalización, infraestructura en la nube y gestión administrativa dentro de una aplicación funcional de movilidad compartida.
+La presentación académica original documenta la solución propuesta y las interfaces implementadas, constituyendo la base de las evidencias visuales y funcionales presentadas en este portafolio.
 
-Los materiales disponibles de la presentación académica documentan la solución propuesta y las interfaces implementadas.
 
-## Documentación y evidencias
+## Documentación y evidencias del proyecto
 
-Esta sección del portafolio documenta la arquitectura
-de la aplicación, las funcionalidades implementadas,
-la infraestructura tecnológica y las contribuciones
-técnicas individuales relacionadas con Uver (RouteMate).
+La siguiente documentación respalda el desarrollo técnico
+y la participación académica de Uver (RouteMate).
 
 ### Evidencias disponibles
 
 - Identidad visual del proyecto.
 - [Capturas de la aplicación](#capturas-de-la-aplicación).
 - [Evidencia de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
+- [Participación académica](#participación-académica).
 - [Validación del proyecto](#validación-del-proyecto).
-- Diagramas de arquitectura y flujo de funcionamiento.
-- Modelo conceptual de datos.
-- Arquitectura de despliegue en la nube.
-- Repositorio público de código fuente.
+- [Arquitectura del sistema](#arquitectura-del-sistema).
+- [Flujo de funcionamiento de la aplicación](#flujo-de-funcionamiento-de-la-aplicación).
+- [Modelo conceptual de datos](#modelo-conceptual-de-datos).
+- [Infraestructura de despliegue](#infraestructura-de-despliegue).
+- [Repositorio público de código fuente](#código-fuente).
 
 ### Nota sobre la identidad visual
 
-El logotipo presentado en este portafolio fue creado
-con asistencia de inteligencia artificial después del
-periodo original de desarrollo, como una nueva propuesta
-de identidad visual para Uver (RouteMate).
+El logotipo presentado en este portafolio fue creado con
+asistencia de inteligencia artificial después del periodo original
+de desarrollo, como una nueva propuesta de identidad visual para Uver (RouteMate).
 
 Las capturas de la aplicación conservan el diseño
-original de sus interfaces.
+original de las interfaces.
 
 ## Propiedad intelectual y privacidad
 
-Uver fue desarrollado mediante trabajo individual de ingeniería de software como parte de un proyecto académico.
+Uver es un proyecto académico de software desarrollado individualmente.
 
-Esta sección del portafolio documenta mis contribuciones técnicas y las funcionalidades implementadas en la aplicación.
+Los documentos de identificación personal, la información privada de los usuarios, las credenciales y los datos sensibles de registro no se reproducen en este portafolio.
 
-Los documentos de identificación personal, información privada de usuarios, credenciales y datos sensibles de registro no se reproducen en este portafolio.
-
-La aplicación se presenta como una solución académica de movilidad compartida y no como un servicio de transporte certificado o comercialmente operado.
+La aplicación se presenta como una solución académica de movilidad compartida y no como un servicio de transporte certificado o de operación comercial.
 
 ---
 

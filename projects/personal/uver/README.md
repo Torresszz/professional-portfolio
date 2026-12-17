@@ -25,13 +25,9 @@
 
 Uver (RouteMate) is a shared mobility platform designed to connect drivers who have available seats in their vehicles with passengers traveling to similar destinations.
 
-The application was developed to address mobility challenges in the Mexican state of Colima by providing an alternative approach to traditional transportation services through coordinated shared rides.
+The application addresses mobility challenges in the Mexican state of Colima through coordinated shared rides as an alternative to traditional transportation services.
 
 The platform integrates geolocation, interactive maps, ride publication, passenger requests, seat reservation management and an administrative dashboard.
-
-The project combines concepts from ride-sharing platforms and driver-oriented transportation services within a unified digital ecosystem.
-
-Uver was developed between May and June 2026 as an academic software development project. Its application interface uses the RouteMate brand, while the source code repository retains the original Uver project name.
 
 ## Project Information
 
@@ -42,7 +38,6 @@ Uver was developed between May and June 2026 as an academic software development
 | Category | MobilityTech / Ride-Sharing |
 | Development period | May – June 2026 |
 | Primary role | Full Stack & Mobile Developer |
-| Software development | Individual |
 | Development status | Functional application |
 | Deployment status | Previously deployed, currently offline |
 | Target region | Colima, Mexico |
@@ -57,11 +52,7 @@ Uver was developed between May and June 2026 as an academic software development
 
 Many individuals who own private vehicles travel daily with available passenger seats, while other people need transportation to similar destinations and face high transportation costs or limited mobility alternatives.
 
-These circumstances create an opportunity to improve vehicle occupancy and facilitate transportation coordination.
-
-Uver addresses this problem through a digital platform that enables drivers to publish available rides and passengers to discover transportation opportunities based on their travel needs.
-
-The proposed solution aims to:
+Uver addresses these challenges through a shared mobility platform designed to:
 
 - Connect drivers and passengers with similar travel destinations.
 - Facilitate ride discovery through geolocation and interactive maps.
@@ -78,7 +69,7 @@ Potential reductions in transportation costs, traffic and environmental impact r
 
 **Ramón Torres Barajas — Full Stack & Mobile Developer**
 
-I was responsible for the complete software development of Uver, including application architecture, frontend development, backend implementation, data persistence, geolocation integration, administrative functionality and cloud deployment.
+I was responsible for the complete software development lifecycle of Uver, from initial system design to cloud deployment.
 
 ### Individual Technical Contributions
 
@@ -101,25 +92,18 @@ I was responsible for the complete software development of Uver, including appli
 | Cloud Deployment | Configuration and deployment of the application through Vercel and its associated data services. |
 | Version Control | Source code management using Git and GitHub. |
 
-All software development was completed individually.
-
 ## Main Features
 
 ### Authentication & Account Management
 
 - User registration and login.
 - Driver and passenger account registration.
-- Role selection during registration.
 - Personal information management.
 - Session management.
 - User profile navigation.
 - Administrative login.
 
 ### Passenger Application
-
-The passenger interface allows users to discover available transportation opportunities and request seats in published rides.
-
-Main capabilities include:
 
 - Available ride discovery.
 - Ride filtering by departure location and destination.
@@ -133,10 +117,6 @@ Main capabilities include:
 - Passenger request management.
 
 ### Driver Application
-
-The driver interface enables vehicle owners to publish rides and manage passenger requests.
-
-Main capabilities include:
 
 - Driver account registration.
 - Required document submission.
@@ -186,15 +166,9 @@ The application includes document submission interfaces according to the selecte
 | Vehicle registration documentation | — | Required |
 | Driver's license | — | Required |
 
-These interfaces support the collection of registration documentation.
-
 The documented functionality does not establish independent identity verification, automated document validation or regulatory certification.
 
 ### Administrative Dashboard
-
-The administrative dashboard provides centralized access to platform management functionality.
-
-Main capabilities include:
 
 - Administrative authentication.
 - Platform overview.
@@ -215,9 +189,6 @@ Main capabilities include:
 | Passenger | Discover rides, explore maps, submit reservation requests and manage personal information. |
 | Driver | Publish rides, configure transportation details, manage passengers and process reservation requests. |
 | Administrator | Manage registered users, consult documentation and monitor active rides. |
-
-The platform provides differentiated interfaces and workflows according to the responsibilities associated with each user role.
-
 
 ## Application Screenshots
 
@@ -328,11 +299,9 @@ been redacted to protect user privacy.
 
 ## System Architecture
 
-Uver follows a client-server architecture that separates application interfaces, backend services and cloud-based data persistence.
+Uver follows a client-server architecture that connects passenger, driver and administrative interfaces to shared backend services and cloud-based data persistence.
 
-The platform provides differentiated interfaces for passengers, drivers and administrators while integrating shared backend functionality.
-
-The following diagram represents the conceptual architecture of the deployed system.
+The following diagram represents the conceptual architecture of the previously deployed system.
 
 ```mermaid
 flowchart TD
@@ -431,9 +400,7 @@ erDiagram
 | Reservation | Passenger, associated ride and request status. |
 | Document | Submitted registration documentation associated with a user. |
 
-This model represents the logical business relationships of the application rather than a physical relational database schema.
-
-The application uses Redis-based key-value persistence.
+This model represents the logical business relationships of the application, which uses Redis-based key-value persistence rather than a physical relational database schema.
 
 ## Deployment Infrastructure
 
@@ -468,21 +435,17 @@ flowchart TD
 
 **Deployment status:** Previously deployed — Currently offline.
 
-The original online deployment is currently inactive. The application source code remains preserved in its GitHub repository.
+The application source code remains preserved in its GitHub repository.
 
 ## Development & Project Credits
 
 | Contributor | Responsibility |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Complete software development, system architecture, mobile application, web administration, backend services, geolocation integration, data persistence and cloud deployment. |
-
-The software implementation was developed individually as part of an academic project.
+| **Ramón Torres Barajas** | Complete software development and technical authorship. |
 
 ## Project Validation
 
-The application functionality was demonstrated through mobile and administrative interfaces during its academic development.
-
-The available project presentation documents the following workflows:
+The original academic project presentation documents demonstrations of the following mobile and administrative workflows:
 
 - Driver and passenger registration.
 - User authentication.
@@ -495,8 +458,6 @@ The available project presentation documents the following workflows:
 - Administrative authentication.
 - Driver and passenger management.
 - Active ride consultation.
-
-These demonstrations provide evidence of the implemented application workflows.
 
 No formal performance benchmarks, independent security audits or production-scale testing results are claimed in this portfolio.
 
@@ -531,9 +492,6 @@ The repository retains the original Uver project name, while the application int
 
 ## GitHub Contribution Evidence
 
-The complete software implementation of Uver (RouteMate)
-was developed individually by Ramón Torres Barajas.
-
 The following evidence documents my individual contributions
 through the GitHub commit history of the project.
 
@@ -550,37 +508,32 @@ through the GitHub commit history of the project.
 
 </details>
 
-The original repository is publicly available for source
-code and contribution history consultation.
-
-- [View source code repository](https://github.com/Torresszz/uver)
 - [View individual commit history](https://github.com/Torresszz/uver/commits/main/?author=Torresszz)
 
 ## Academic Participation
 
 Uver was developed between May and June 2026 as an academic software development project focused on mobility challenges in Colima, Mexico.
 
-The project integrates mobile development, geolocation, cloud infrastructure and administrative management within a functional shared mobility application.
+The original academic presentation documents the proposed solution and implemented interfaces, providing the basis for the visual and functional evidence presented in this portfolio.
 
-Available academic presentation materials document the proposed solution and implemented interfaces.
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the application architecture,
-implemented functionality, technological infrastructure
-and individual technical contributions associated with
-Uver (RouteMate).
+The following documentation supports the technical development
+and academic participation of Uver (RouteMate).
 
 ### Available Evidence
 
 - Project visual identity.
 - [Application screenshots](#application-screenshots).
 - [GitHub contribution evidence](#github-contribution-evidence).
+- [Academic participation](#academic-participation).
 - [Project validation](#project-validation).
-- System architecture and application workflow diagrams.
-- Conceptual data model.
-- Cloud deployment architecture.
-- Public source code repository.
+- [System architecture](#system-architecture).
+- [Application workflow](#application-workflow).
+- [Conceptual data model](#conceptual-data-model).
+- [Deployment infrastructure](#deployment-infrastructure).
+- [Public source code repository](#source-code).
 
 ### Visual Identity Note
 
@@ -593,9 +546,7 @@ interface design.
 
 ## Intellectual Property & Privacy
 
-Uver was developed through individual software engineering work as part of an academic project.
-
-This portfolio entry documents my technical contributions and the implemented functionality of the application.
+Uver is an individually developed academic software project.
 
 Personal identification documents, private user information, credentials and sensitive registration data are not reproduced in this portfolio.
 
