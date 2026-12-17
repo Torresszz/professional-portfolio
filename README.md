@@ -71,7 +71,7 @@ I am interested in building functional, scalable and maintainable software solut
 
 | Project | Participation |
 | :--- | :--- |
-| **Nacional Deportivo TecNM** | Contributor |
+| [Nacional Deportivo TecNM 2026](./projects/institutional/nacional-deportivo-tecnm/README.md) | Full Stack & Geolocation Developer |
 | **Nacional Deportivo TecNM — Medical Incident Management** | Contributor |
 
 ### Professional & Academic Experience

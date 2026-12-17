@@ -71,7 +71,7 @@ Me interesa desarrollar soluciones tecnológicas funcionales, escalables y mante
 
 | Proyecto | Participación |
 | :--- | :--- |
-| **Nacional Deportivo TecNM** | Contribuidor |
+| [Nacional Deportivo TecNM 2026](./projects/institutional/nacional-deportivo-tecnm/README.es.md) | Desarrollador Full Stack y de geolocalización |
 | **Nacional Deportivo TecNM — Gestión de Incidencias Médicas** | Contribuidor |
 
 ### Experiencia profesional y académica
