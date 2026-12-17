@@ -966,6 +966,64 @@ La propiedad de los repositorios y sus permisos de acceso son administrados por 
 
 Este portafolio no reproduce ni redistribuye el código fuente institucional.
 
+## Evidencia de contribuciones en GitHub
+
+Las siguientes evidencias documentan mis contribuciones técnicas
+individuales al desarrollo colaborativo del Sistema de Gestión
+de Incidencias Médicas del Nacional Deportivo TecNM 2026.
+
+### Contribuciones frontend — Next.js
+
+<details>
+<summary><strong>Ver historial de contribuciones frontend</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/03-frontend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[Consultar historial de commits del frontend](https://github.com/tecnm-colima/www-deportivo-salud-front/commits?author=Torresszz)
+
+### Contribuciones backend — NestJS
+
+<details>
+<summary><strong>Ver historial de contribuciones backend</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-backend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-backend-commits.png" width="900"/>
+  <img src="./assets/contributions/03-backend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[Consultar historial de commits del backend](https://github.com/tecnm-colima/www-deportivo-salud-back/commits?author=Torresszz)
+
+### Alcance de las evidencias y acceso institucional
+
+El historial de contribuciones documenta mi participación individual
+en el proceso de desarrollo colaborativo del software.
+
+La plataforma completa fue desarrollada conjuntamente por Ramón
+Torres Barajas y Mariana Alejandra Anguiano Tirado.
+
+Estas contribuciones no implican autoría exclusiva sobre los módulos
+compartidos ni propiedad sobre el software institucional.
+
+El acceso a los repositorios originales está sujeto a los permisos
+institucionales correspondientes.
+
+En esta sección no se reproduce código fuente confidencial,
+expedientes médicos, información personal ni configuraciones
+privadas del sistema.
+
 ## Validación del proyecto y documentación de usuario
 
 Las funcionalidades de la aplicación fueron documentadas mediante manuales de usuario institucionales preparados durante el periodo de desarrollo.
@@ -1017,21 +1075,44 @@ El reconocimiento institucional formal se encuentra pendiente y podrá incorpora
 
 ## Documentación y evidencias
 
-Esta sección del portafolio documenta el alcance general, la arquitectura funcional, las tecnologías utilizadas y el desarrollo colaborativo de la plataforma institucional de gestión de incidencias médicas.
+Esta sección del portafolio documenta el alcance general, la
+arquitectura funcional, las tecnologías utilizadas y el desarrollo
+colaborativo de la plataforma institucional de gestión de
+incidencias médicas.
 
-Las evidencias seleccionadas podrán incluir:
+### Evidencias disponibles
 
-- Historial individual de contribuciones en GitHub.
-- Arquitectura conceptual de alto nivel del sistema.
+- [Evidencia de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
+- Tres capturas del historial de contribuciones frontend.
+- Tres capturas del historial de contribuciones backend.
+- [Arquitectura del sistema](#arquitectura-del-sistema).
+- [Modelo conceptual de datos](#modelo-conceptual-de-datos).
 - Diagramas de flujos de funcionamiento.
-- Referencias a documentación institucional de usuario.
-- Reconocimiento institucional de participación, cuando esté disponible.
+- [Validación del proyecto y documentación de usuario](#validación-del-proyecto-y-documentación-de-usuario).
+- Referencias a los repositorios institucionales originales.
 
-Los manuales de usuario institucionales fueron consultados para preparar la documentación funcional del proyecto.
+### Documentación institucional de usuario
 
-Los manuales originales y las capturas de las interfaces de la aplicación no se reproducen en este portafolio.
+Se consultaron cinco documentos institucionales, que comprenden
+104 páginas, para preparar la descripción funcional del sistema.
 
-Únicamente se considerará la publicación de evidencias autorizadas de participación técnica individual.
+Los manuales de usuario originales y las capturas de las interfaces
+de la aplicación se excluyen intencionalmente de este portafolio
+para respetar la confidencialidad institucional y la coautoría.
+
+### Reconocimiento institucional
+
+El reconocimiento institucional formal se encuentra pendiente
+y podrá incorporarse al portafolio cuando esté disponible.
+
+### Alcance de las evidencias
+
+Las evidencias publicadas del historial de contribuciones en
+GitHub documentan mi participación individual en el desarrollo
+colaborativo de la plataforma.
+
+En este portafolio no se reproduce información institucional
+confidencial ni expedientes médicos.
 
 ## Propiedad intelectual y confidencialidad institucional
 

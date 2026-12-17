@@ -954,6 +954,63 @@ Repository ownership and access permissions are managed by the institution.
 
 This portfolio does not reproduce or redistribute institutional source code.
 
+## GitHub Contribution Evidence
+
+The following evidence documents my individual technical contributions
+to the collaborative development of the Nacional Deportivo TecNM 2026
+Medical Incident Management System.
+
+### Frontend Contributions — Next.js
+
+<details>
+<summary><strong>View frontend contribution history</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/03-frontend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[View frontend commit history](https://github.com/tecnm-colima/www-deportivo-salud-front/commits?author=Torresszz)
+
+### Backend Contributions — NestJS
+
+<details>
+<summary><strong>View backend contribution history</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-backend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-backend-commits.png" width="900"/>
+  <img src="./assets/contributions/03-backend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[View backend commit history](https://github.com/tecnm-colima/www-deportivo-salud-back/commits?author=Torresszz)
+
+### Evidence Scope & Institutional Access
+
+The contribution history documents my individual participation
+in the collaborative software development process.
+
+The complete platform was developed jointly by Ramón Torres Barajas
+and Mariana Alejandra Anguiano Tirado.
+
+These contributions do not imply exclusive authorship of shared
+modules or ownership of the institutional software.
+
+Access to the original repositories is subject to institutional
+permissions.
+
+No confidential source code, medical records, personal information
+or private system configurations are reproduced in this section.
+
 ## Project Validation & User Documentation
 
 The application functionality was documented through institutional user manuals prepared during the development period.
@@ -1005,21 +1062,42 @@ Formal institutional recognition is pending and may be incorporated into the por
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the general scope, functional architecture, technology stack and collaborative development of the institutional medical incident management platform.
+This portfolio entry documents the general scope, functional
+architecture, technology stack and collaborative development of
+the institutional medical incident management platform.
 
-Selected evidence may include:
+### Available Evidence
 
-- Individual GitHub contribution history.
-- High-level conceptual system architecture.
+- [GitHub contribution evidence](#github-contribution-evidence).
+- Three frontend contribution history screenshots.
+- Three backend contribution history screenshots.
+- [System architecture](#system-architecture).
+- [Conceptual data model](#conceptual-data-model).
 - Application workflow diagrams.
-- References to institutional user documentation.
-- Institutional participation recognition, when available.
+- [Project validation and user documentation](#project-validation--user-documentation).
+- Original institutional source code repository references.
 
-The institutional user manuals were consulted to prepare the functional documentation.
+### Institutional User Documentation
 
-The original manuals and application screenshots are not reproduced in this portfolio.
+Five institutional documents comprising 104 pages were consulted
+to prepare the functional description of the system.
 
-Only authorized evidence of individual technical participation will be considered for publication.
+The original user manuals and application screenshots are
+intentionally excluded from this portfolio to respect institutional
+confidentiality and collaborative authorship.
+
+### Institutional Recognition
+
+Formal institutional recognition is pending and may be incorporated
+into this portfolio when available.
+
+### Evidence Scope
+
+The published GitHub contribution evidence documents my individual
+participation in the collaborative development of the platform.
+
+No confidential institutional information or medical records are
+reproduced in this portfolio.
 
 ## Intellectual Property & Institutional Confidentiality
 
