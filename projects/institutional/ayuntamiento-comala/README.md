@@ -11,7 +11,7 @@
 ![Category](https://img.shields.io/badge/Category-GovTech-1B396A?style=flat-square)
 ![Development](https://img.shields.io/badge/Development-From_Scratch-0891B2?style=flat-square)
 ![Institution](https://img.shields.io/badge/Sector-Municipal_Government-475569?style=flat-square)
-![Institutional Recognition](https://img.shields.io/badge/Institutional_Recognition-Certified-2EA44F?style=flat-square)
+![Institutional Recognition](https://img.shields.io/badge/Institutional_Recognition-Received-2EA44F?style=flat-square)
 ![Performance](https://img.shields.io/badge/Performance-Excellent-D4AF37?style=flat-square)
 
 **English** | [Español](./README.es.md)
@@ -29,14 +29,9 @@ web development project focused on the complete redevelopment
 and visual modernization of the official website of the
 H. Ayuntamiento de Comala, located in Colima, Mexico.
 
-The project addressed a previous database failure and the
-need to modernize the municipal website through a new software
-implementation, a MySQL database and a dedicated administrative
-content management interface.
-
-The development team did not receive the previous source code
-as a reference. Consequently, the new platform was developed
-from scratch through collaborative software engineering.
+The platform was developed from scratch through collaborative
+software engineering, incorporating a new MySQL database
+and a dedicated administrative content management interface.
 
 The website integrates public municipal information,
 tourism-related content, historical information, electoral
@@ -46,9 +41,6 @@ events and redirection to external payment services.
 The platform also provides administrative content management,
 dynamic visual customization and application security
 mechanisms.
-
-The project was developed between August 25, 2025,
-and February 25, 2026.
 
 ## Project Information
 
@@ -73,13 +65,11 @@ and February 25, 2026.
 | Additional security | Anti-spam mechanisms and IP-based access attempt detection |
 | Hosting infrastructure | Municipal government server hosted through GoDaddy |
 | Development status | Completed |
-| Deployment status | Previously deployed |
+| Deployment status | Previously deployed, developed version no longer active |
 | Source code | Not publicly distributed |
-| Institutional recognition | Two official recognition documents |
-| Municipal recognition | Issued by the H. Ayuntamiento de Comala |
-| Academic recognition | Issued by my educational institution |
+| Institutional recognition | Municipal and academic recognition |
 | Performance evaluation | Excellent |
-| Evaluation basis | Institutional evaluation of activity reports |
+| Evaluation basis | Institutional assessment of activity reports |
 | Institutional website | [comala.gob.mx](http://www.comala.gob.mx/) |
 
 ## Problem & Proposed Solution
@@ -116,25 +106,15 @@ The proposed solution included:
 - Detection of access attempts associated with IP addresses.
 - Redirection to external municipal payment services.
 
-The source code was developed collaboratively by the
-four members of the development team.
-
-No previous municipal website source code was provided
-or reused as a development reference.
-
 ## My Role & Responsibilities
 
 **Ramón Torres Barajas — Full Stack Web Developer**
 
-I participated in the complete collaborative development
+I participated in the collaborative full-stack development
 of the municipal government website alongside Gabriela
 Huezo Vargas, Liliana Vargas Higareda and Adán Cortés
-Contreras.
-
-The project involved frontend development, backend
-development, relational database integration, administrative
-content management, visual modernization and application
-security functionality.
+Contreras, contributing to the redevelopment and modernization
+of the institutional platform.
 
 ### Collaborative Technical Contributions
 
@@ -154,19 +134,16 @@ security functionality.
 | External Services | Integration of redirection to external payment services. |
 | Institutional Development | Collaborative software development within a municipal government context. |
 
-All project modules were developed collaboratively.
-
-No exclusive individual authorship of specific modules
-is claimed in this portfolio.
+All software modules were developed collaboratively,
+without claiming exclusive individual authorship of
+shared components.
 
 ## Main Features
 
 ### Public Municipal Website
 
-The public website provides institutional information
-and access to municipal content.
-
-Its principal sections include:
+The public website provides access to the following
+institutional information and municipal services:
 
 - Municipal government information.
 - Historical information.
@@ -177,9 +154,6 @@ Its principal sections include:
 - Municipal events.
 - Redirection to external payment services.
 
-The website facilitates access to public municipal
-information through a renewed visual interface.
-
 ### Administrative Management Panel
 
 The administrative panel provides authorized personnel
@@ -188,34 +162,26 @@ website content and visual settings.
 
 #### News Management
 
-- Administrative management of municipal news.
-- Maintenance of news content displayed on the public website.
+- Management of municipal news displayed on the public website.
 
 #### Announcement Management
 
-- Administrative management of institutional announcements.
-- Maintenance of announcements displayed on the public website.
+- Management of institutional announcements displayed on the public website.
 
 #### Event Management
 
-- Administrative management of municipal events.
-- Maintenance of event information displayed on the public website.
+- Management of municipal event information displayed on the public website.
 
 #### Website Appearance Management
 
 - Administrative management of website colors.
 - Dynamic configuration of selected visual properties.
-- Customization of the institutional website appearance.
-
-The appearance management functionality provides
-administrators with control over selected visual settings
-without requiring direct modification of the frontend
-source code.
+- Customization of the institutional website appearance without requiring direct modification of the frontend source code.
 
 ## User Roles & Access
 
-The website provides public access and a dedicated
-administrative role.
+The platform separates public access from authenticated
+administrative functionality.
 
 | Access Type | Responsibilities |
 | :--- | :--- |
@@ -225,17 +191,11 @@ administrative role.
 Public visitors are not considered an authenticated
 administrative role.
 
-Administrative functionality is separated from the
-public-facing website.
-
 ## Content Management System
 
-The project incorporates content management functionality
-designed to support the maintenance of institutional
-website information.
-
-The administrative interface allows authorized personnel
-to manage selected categories of website content.
+The platform incorporates a content management system
+that allows authorized personnel to maintain selected
+categories of institutional website content.
 
 ### Managed Content
 
@@ -281,30 +241,20 @@ workflow rather than the exact internal implementation.
 
 ## Visual Modernization & Dynamic Customization
 
-One of the main objectives of the project was the visual
-modernization of the municipal government website.
+The municipal website was visually modernized through
+a renewed frontend implementation using React,
+JavaScript and CSS.
 
-The development involved a renewed frontend implementation
-using React, JavaScript and CSS.
-
-In addition to the public-facing visual redesign,
-the platform incorporates administrative functionality
-for managing website colors.
-
-This feature demonstrates the integration of configurable
-visual properties within an institutional content
-management environment.
+The platform integrates configurable website colors
+within its institutional content management environment,
+allowing authorized administrators to customize selected
+visual properties without modifying the frontend source code.
 
 ## Database Development
 
-The project addressed the absence of a functional database
-following a previous database failure.
-
-A MySQL database was established and integrated into
-the new application.
-
-The database supports the persistence requirements
-of the municipal website and its administrative
+A new MySQL database was established and integrated
+into the application to support the persistence requirements
+of the public municipal website and its administrative
 functionality.
 
 ### Conceptual Information Model
@@ -320,11 +270,9 @@ following business domains:
 | Events | Municipal event information. |
 | Website Settings | Configurable website appearance information. |
 
-These domains represent a conceptual information model.
-
-They do not constitute a reproduction of the actual
-MySQL database schema, table structure or internal
-institutional data.
+These domains represent a conceptual information model
+rather than a reproduction of the actual MySQL database
+schema, table structure or internal institutional data.
 
 ## Authentication & Application Security
 
@@ -379,11 +327,8 @@ certification is claimed.
 
 ## External Payment Service Integration
 
-The public municipal website provides redirection
-to external payment services.
-
-The application facilitates access to the corresponding
-external platforms through institutional navigation.
+The public municipal website facilitates access to external
+payment services through institutional navigation links.
 
 ```mermaid
 flowchart LR
@@ -397,11 +342,10 @@ flowchart LR
     PAYMENTS --> EXTERNAL
 ```
 
-The portfolio documents payment service redirection.
-
-It does not claim that the municipal website directly
-processes financial transactions, stores payment card
-information or implements an independent payment gateway.
+The documented functionality is limited to external
+payment service redirection and does not include direct
+financial transaction processing, payment card information
+storage or an independent payment gateway.
 
 ## Technical Stack
 
@@ -472,13 +416,10 @@ flowchart TD
     WEBSITE --> EXTERNAL
 ```
 
-The diagram represents a high-level conceptual overview
-based on the project technologies and documented
-functionalities.
-
-Internal endpoints, source code, database configurations
-and private infrastructure details are intentionally
-excluded.
+This conceptual diagram represents the documented system
+architecture without exposing internal endpoints, source
+code, database configurations or private infrastructure
+details.
 
 ## Deployment Infrastructure
 
@@ -519,80 +460,49 @@ flowchart TD
 
 **Development status:** Completed.
 
-**Deployment status:** Previously deployed.
-
-The version developed by the team is no longer deployed,
-according to the available project information.
+**Deployment status:** Previously deployed — The version developed by the team is no longer active, according to the available project information.
 
 ### Institutional Website
 
 [Visit the official Comala municipal website](http://www.comala.gob.mx/)
 
-The link is provided as an institutional reference.
-
-The currently available municipal website should not
-be interpreted as a live demonstration of the software
-version developed by the project team.
+This link is provided exclusively as an institutional
+reference and does not represent a live demonstration
+of the software version developed by the project team.
 
 ## Development & Project Credits
 
 | Contributor | Responsibility |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Collaborative full stack development of the municipal government website. |
+| **Ramón Torres Barajas** | Collaborative full-stack development of the municipal government website. |
 | Gabriela Huezo Vargas | Collaborative software development. |
 | Liliana Vargas Higareda | Collaborative software development. |
 | Adán Cortés Contreras | Collaborative software development. |
 
-The entire source code implementation was developed
-by the project team.
-
-The development team did not receive the previous
-municipal website source code as a development reference.
-
-This portfolio recognizes the collaborative authorship
-of the software implementation without claiming exclusive
-ownership of institutional software assets.
-
 ## Source Code
 
-The project source code is available as part of the
-completed development work.
+The original source code remains available as part of
+the completed development work. No GitHub repositories
+were created for this project; therefore, no public
+GitHub contribution history is available.
 
-However, no GitHub repositories were created for
-the project.
-
-The original source code is not publicly distributed
-through this professional portfolio.
-
-Any publication or redistribution of institutional
-source code would be subject to the corresponding
-authorization and intellectual property conditions.
+The source code is not publicly distributed through
+this portfolio. Any publication or redistribution
+remains subject to applicable institutional authorization
+and intellectual property conditions.
 
 ## Institutional & Professional Participation
 
-The project was developed within a municipal government
-context to support the modernization of the official
-website of the H. Ayuntamiento de Comala.
+Participation in the municipal website redevelopment
+project provided practical experience in collaborative
+software engineering, full-stack web development and
+government-oriented institutional systems.
 
-Participation in this project provided practical
-experience in:
-
-- Collaborative software engineering.
-- Full stack web development.
-- Government-oriented software development.
-- Software redevelopment from scratch.
-- PHP backend development.
-- React frontend development.
-- Relational database integration.
-- MySQL database development.
-- Institutional content management.
-- Visual interface modernization.
-- Dynamic website appearance management.
-- Authentication-related security technologies.
-- Anti-spam protection.
-- IP-based access attempt detection.
-- External service redirection.
-- Municipal hosting infrastructure.
+The project strengthened my experience in developing
+software from scratch, integrating relational databases,
+implementing content management functionality and
+modernizing institutional web platforms within a
+municipal government environment.
 
 ## Institutional Recognition & Performance Evaluation
 
@@ -605,12 +515,9 @@ institution.
 
 **Issuing institution:** H. Ayuntamiento de Comala.
 
-This document acknowledges my participation in the
-institutional website development project.
-
-It provides formal evidence of my involvement in a
-software development project within the municipal
-government sector.
+This document provides formal recognition of my
+participation in the municipal government website
+redevelopment project.
 
 <details>
 <summary><strong>View Municipal Government Recognition</strong></summary>
@@ -635,13 +542,11 @@ government sector.
 
 My performance during the project was formally evaluated
 by my educational institution based on the assessment
-of my activity reports.
+of my activity reports, resulting in an Excellent
+performance evaluation.
 
-The resulting evaluation recognized my performance
-as "Excellent".
-
-This document provides formal evidence of my evaluated
-performance throughout the institutional project.
+This evaluation does not constitute an independent
+technical certification of the software.
 
 <details>
 <summary><strong>View Academic Performance Recognition</strong></summary>
@@ -656,41 +561,26 @@ performance throughout the institutional project.
 
 [![View Certificate](https://img.shields.io/badge/View_Certificate-PDF-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/academic-performance-recognition.pdf)
 
-### Professional & Academic Recognition Summary
-
-| Recognition | Issuing Authority | Result | Document |
-| :--- | :--- | :--- | :---: |
-| Municipal Government Recognition | H. Ayuntamiento de Comala | Project participation acknowledged | [View PDF](./assets/documentation/municipal-government-recognition.pdf) |
-| Academic Performance Recognition | Educational institution | Excellent performance evaluation | [View PDF](./assets/documentation/academic-performance-recognition.pdf) |
-
-These documents provide complementary evidence of my
-participation in an institutional software development
-project and my evaluated professional and academic
-performance.
-
-The Excellent performance evaluation corresponds to
-the institutional assessment of my activity reports
-and does not constitute an independent technical
-certification of the software.
-
-
 ## Project Documentation & Evidence
 
-This portfolio entry documents the general scope,
-functional characteristics, technical architecture
-and collaborative development of the municipal
-government website.
+The following documentation supports my technical contributions
+and institutional participation in the municipal government
+website redevelopment project.
 
-### Available Portfolio Documentation
+### Available Evidence
 
 - [System architecture](#system-architecture).
 - [Content management system](#content-management-system).
+- [Visual modernization and dynamic customization](#visual-modernization--dynamic-customization).
+- [Database development](#database-development).
 - [Authentication and application security](#authentication--application-security).
 - [External payment service integration](#external-payment-service-integration).
 - [Deployment infrastructure](#deployment-infrastructure).
-- Original source code availability reference.
-- Official municipal website reference.
-- Two institutional recognition documents.
+- [Institutional and professional participation](#institutional--professional-participation).
+- [Municipal government recognition](#municipal-government-recognition).
+- [Academic recognition and performance evaluation](#academic-recognition--performance-evaluation).
+- [Source code availability](#source-code).
+- [Official municipal website reference](#institutional-website).
 
 ### Institutional Recognition Documents
 
@@ -716,30 +606,23 @@ the completed development status of the project.
 
 ## Intellectual Property & Institutional Confidentiality
 
-The Comala Municipal Government Website was developed
-as a collaborative institutional software project.
+The Comala Municipal Government Website is a collaborative
+institutional software project developed by Ramón Torres
+Barajas, Gabriela Huezo Vargas, Liliana Vargas Higareda
+and Adán Cortés Contreras.
 
-This portfolio acknowledges the contributions of
-Ramón Torres Barajas, Gabriela Huezo Vargas,
-Liliana Vargas Higareda and Adán Cortés Contreras.
-
-The software implementation was developed from scratch
-by the project team without access to the previous
-website source code.
-
-Institutional ownership, software distribution and
-publication conditions remain subject to the corresponding
-agreements and authorizations.
+This portfolio documents individual technical participation
+without claiming exclusive authorship of shared components
+or unrestricted ownership of institutional software assets.
 
 Confidential source code, personal information,
 administrative credentials, database contents,
 private infrastructure details and internal security
 configurations are intentionally excluded.
 
-The purpose of this portfolio entry is to document
-professional software development experience while
-respecting institutional confidentiality and
-collaborative authorship.
+All published materials remain subject to applicable
+institutional ownership, confidentiality requirements
+and corresponding publication authorizations.
 
 ---
 
