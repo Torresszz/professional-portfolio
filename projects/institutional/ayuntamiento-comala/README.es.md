@@ -619,9 +619,9 @@ experiencia práctica en:
 
 ## Reconocimientos institucionales y evaluación del desempeño
 
-Mi participación en el proyecto de reconstrucción
-del sitio web municipal se encuentra respaldada por
-dos constancias institucionales emitidas por el
+Mi participación en el proyecto de reconstrucción del
+sitio web municipal se encuentra respaldada por dos
+documentos institucionales oficiales emitidos por el
 Ayuntamiento y mi institución educativa.
 
 ### Reconocimiento del gobierno municipal
@@ -635,11 +635,26 @@ El documento proporciona evidencia formal de mi
 participación en un proyecto de desarrollo de software
 dentro del sector gubernamental municipal.
 
+<details>
+<summary><strong>Ver constancia del H. Ayuntamiento de Comala</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/documentation/municipal-government-recognition.jpeg" alt="Constancia del H. Ayuntamiento de Comala" width="800"/>
+</p>
+
+</details>
+
+[![Consultar constancia](https://img.shields.io/badge/Consultar_Constancia-PDF-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/municipal-government-recognition.pdf)
+
 ### Reconocimiento académico y evaluación del desempeño
 
 **Institución emisora:** Mi institución educativa.
 
 **Evaluación del desempeño:** Excelente.
+
+![Desempeño](https://img.shields.io/badge/Desempeño-Excelente-D4AF37?style=flat-square)
 
 Mi desempeño durante el proyecto fue evaluado
 formalmente por mi institución educativa a partir
@@ -648,24 +663,37 @@ de la revisión de mis reportes de actividades.
 Como resultado de dicha evaluación, mi desempeño
 obtuvo la calificación de "Excelente".
 
-Este reconocimiento respalda mi desempeño durante
-la realización del proyecto institucional.
+Este documento proporciona evidencia formal de mi
+desempeño evaluado durante el proyecto institucional.
+
+<details>
+<summary><strong>Ver constancia académica de desempeño Excelente</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/documentation/academic-performance-recognition.jpeg" alt="Constancia académica de desempeño Excelente" width="800"/>
+</p>
+
+</details>
+
+[![Consultar constancia](https://img.shields.io/badge/Consultar_Constancia-PDF-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/academic-performance-recognition.pdf)
 
 ### Resumen de reconocimientos profesionales y académicos
 
-| Reconocimiento | Institución emisora | Resultado |
-| :--- | :--- | :--- |
-| Reconocimiento gubernamental municipal | H. Ayuntamiento de Comala | Acreditación de participación en el proyecto. |
-| Reconocimiento académico | Institución educativa | Evaluación de desempeño Excelente. |
+| Reconocimiento | Institución emisora | Resultado | Documento |
+| :--- | :--- | :--- | :---: |
+| Reconocimiento gubernamental municipal | H. Ayuntamiento de Comala | Acreditación de participación en el proyecto | [Consultar PDF](./assets/documentation/municipal-government-recognition.pdf) |
+| Reconocimiento académico | Institución educativa | Evaluación de desempeño Excelente | [Consultar PDF](./assets/documentation/academic-performance-recognition.pdf) |
 
 Ambos documentos proporcionan evidencia complementaria
 de mi participación en un proyecto institucional de
-desarrollo de software y de mi desempeño evaluado
-durante el periodo correspondiente.
+desarrollo de software y de mi desempeño profesional
+y académico evaluado.
 
-La evaluación de desempeño corresponde a la revisión
-institucional de los reportes de actividades y no
-representa una certificación técnica independiente
+La evaluación de desempeño Excelente corresponde a
+la revisión institucional de mis reportes de actividades
+y no representa una certificación técnica independiente
 del software desarrollado.
 
 ## Documentación y evidencias

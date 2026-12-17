@@ -597,9 +597,9 @@ experience in:
 ## Institutional Recognition & Performance Evaluation
 
 My participation in the municipal website redevelopment
-project is supported by two institutional recognition
-documents issued by the municipal government and my
-educational institution.
+project is supported by two official institutional documents
+issued by the municipal government and my educational
+institution.
 
 ### Municipal Government Recognition
 
@@ -608,15 +608,30 @@ educational institution.
 This document acknowledges my participation in the
 institutional website development project.
 
-It provides formal evidence of my involvement in
-a software development project within the municipal
+It provides formal evidence of my involvement in a
+software development project within the municipal
 government sector.
+
+<details>
+<summary><strong>View Municipal Government Recognition</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/documentation/municipal-government-recognition.jpeg" alt="Municipal Government Recognition" width="800"/>
+</p>
+
+</details>
+
+[![View Certificate](https://img.shields.io/badge/View_Certificate-PDF-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/municipal-government-recognition.pdf)
 
 ### Academic Recognition & Performance Evaluation
 
 **Issuing institution:** My educational institution.
 
 **Performance evaluation:** Excellent.
+
+![Performance](https://img.shields.io/badge/Performance-Excellent-D4AF37?style=flat-square)
 
 My performance during the project was formally evaluated
 by my educational institution based on the assessment
@@ -625,17 +640,39 @@ of my activity reports.
 The resulting evaluation recognized my performance
 as "Excellent".
 
+This document provides formal evidence of my evaluated
+performance throughout the institutional project.
+
+<details>
+<summary><strong>View Academic Performance Recognition</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/documentation/academic-performance-recognition.jpeg" alt="Academic Performance Recognition - Excellent" width="800"/>
+</p>
+
+</details>
+
+[![View Certificate](https://img.shields.io/badge/View_Certificate-PDF-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/academic-performance-recognition.pdf)
+
 ### Professional & Academic Recognition Summary
 
-| Recognition | Issuing Authority | Result |
-| :--- | :--- | :--- |
-| Municipal Government Recognition | H. Ayuntamiento de Comala | Project participation acknowledged |
-| Academic Recognition | Educational institution | Excellent performance evaluation |
+| Recognition | Issuing Authority | Result | Document |
+| :--- | :--- | :--- | :---: |
+| Municipal Government Recognition | H. Ayuntamiento de Comala | Project participation acknowledged | [View PDF](./assets/documentation/municipal-government-recognition.pdf) |
+| Academic Performance Recognition | Educational institution | Excellent performance evaluation | [View PDF](./assets/documentation/academic-performance-recognition.pdf) |
 
 These documents provide complementary evidence of my
 participation in an institutional software development
-project and my evaluated academic and professional
+project and my evaluated professional and academic
 performance.
+
+The Excellent performance evaluation corresponds to
+the institutional assessment of my activity reports
+and does not constitute an independent technical
+certification of the software.
+
 
 ## Project Documentation & Evidence
 
@@ -646,28 +683,25 @@ government website.
 
 ### Available Portfolio Documentation
 
-- High-level conceptual system architecture.
-- Content management workflow diagram.
-- Conceptual security architecture.
-- External payment redirection workflow.
-- Conceptual deployment infrastructure diagram.
-- Original project source code availability reference.
+- [System architecture](#system-architecture).
+- [Content management system](#content-management-system).
+- [Authentication and application security](#authentication--application-security).
+- [External payment service integration](#external-payment-service-integration).
+- [Deployment infrastructure](#deployment-infrastructure).
+- Original source code availability reference.
 - Official municipal website reference.
+- Two institutional recognition documents.
 
 ### Institutional Recognition Documents
 
-Two institutional recognition documents are available:
+| Document | Access |
+| :--- | :---: |
+| Municipal Government Recognition | [View PDF](./assets/documentation/municipal-government-recognition.pdf) |
+| Academic Performance Recognition — Excellent | [View PDF](./assets/documentation/academic-performance-recognition.pdf) |
 
-- Municipal government recognition issued by the
-  H. Ayuntamiento de Comala.
-
-- Academic recognition issued by my educational
-  institution, acknowledging an Excellent performance
-  evaluation based on my activity reports.
-
-These documents provide formal evidence of my
-participation and evaluated performance during
-the institutional project.
+Both documents are also available for visual consultation
+in the [Institutional Recognition & Performance Evaluation](#institutional-recognition--performance-evaluation)
+section.
 
 ### Source Code Evidence
 
