@@ -704,26 +704,25 @@ y el desarrollo colaborativo del sitio web municipal.
 
 ### Documentación disponible en el portafolio
 
-- Arquitectura conceptual de alto nivel del sistema.
-- Diagrama de flujo de gestión de contenidos.
-- Arquitectura conceptual de seguridad.
-- Flujo de redireccionamiento a servicios externos de pago.
-- Diagrama conceptual de infraestructura de despliegue.
+- [Arquitectura del sistema](#arquitectura-del-sistema).
+- [Sistema de gestión de contenidos](#sistema-de-gestión-de-contenidos).
+- [Autenticación y seguridad de aplicaciones](#autenticación-y-seguridad-de-aplicaciones).
+- [Integración de servicios externos de pago](#integración-de-servicios-externos-de-pago).
+- [Infraestructura de despliegue](#infraestructura-de-despliegue).
 - Referencia a la disponibilidad del código fuente original.
 - Referencia al sitio web oficial del Ayuntamiento.
+- Dos constancias institucionales.
 
 ### Constancias institucionales
 
-Se cuenta con dos constancias institucionales:
+| Documento | Acceso |
+| :--- | :---: |
+| Constancia del H. Ayuntamiento de Comala | [Consultar PDF](./assets/documentation/municipal-government-recognition.pdf) |
+| Constancia académica — Desempeño Excelente | [Consultar PDF](./assets/documentation/academic-performance-recognition.pdf) |
 
-- Constancia emitida por el H. Ayuntamiento de Comala.
-- Constancia emitida por mi institución educativa,
-  en la que se reconoce mi desempeño como Excelente
-  a partir de la evaluación de mis reportes de actividades.
-
-Estos documentos proporcionan evidencia formal
-de mi participación y desempeño evaluado durante
-el proyecto institucional.
+Ambos documentos también se encuentran disponibles
+para su visualización en el apartado de
+[Reconocimientos institucionales y evaluación del desempeño](#reconocimientos-institucionales-y-evaluación-del-desempeño).
 
 ### Evidencia de código fuente
 
