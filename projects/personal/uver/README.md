@@ -15,7 +15,7 @@
 
 **English** | [Español](./README.es.md)
 
-[Back to Portfolio](../../README.md)
+[Back to Portfolio](../../../README.md)
 
 </div>
 
@@ -609,6 +609,6 @@ The application is presented as an academic shared mobility solution rather than
 
 Documented by Ramón Torres Barajas
 
-[Professional Portfolio](../../README.md)
+[Professional Portfolio](../../../README.md)
 
 </div>

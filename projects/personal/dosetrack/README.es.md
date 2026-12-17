@@ -15,7 +15,7 @@
 
 [English](./README.md) | **Español**
 
-[Volver al portafolio](../../README.es.md)
+[Volver al portafolio](../../../README.es.md)
 
 </div>
 
@@ -358,6 +358,6 @@ DoseTrack es un proyecto de software destinado a apoyar la gestión de medicamen
 
 Documentado por Ramón Torres Barajas
 
-[Portafolio profesional](../../README.es.md)
+[Portafolio profesional](../../../README.es.md)
 
 </div>

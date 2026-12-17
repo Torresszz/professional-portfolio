@@ -15,7 +15,7 @@
 
 [English](./README.md) | **Español**
 
-[Regresar al portafolio](../../README.es.md)
+[Regresar al portafolio](../../../README.es.md)
 
 </div>
 
@@ -353,6 +353,6 @@ No se reproduce información confidencial ni código fuente de acceso restringid
 
 Documentado por Ramón Torres Barajas
 
-[Portafolio profesional](../../README.es.md)
+[Portafolio profesional](../../../README.es.md)
 
 </div>

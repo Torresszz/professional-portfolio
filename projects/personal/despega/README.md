@@ -16,7 +16,7 @@
 
 **English** | [Español](./README.es.md)
 
-[Back to Portfolio](../../README.md)
+[Back to Portfolio](../../../README.md)
 
 </div>
 
@@ -534,6 +534,6 @@ API credentials, confidential information and sensitive candidate data are not r
 
 Documented by Ramón Torres Barajas
 
-[Professional Portfolio](../../README.md)
+[Professional Portfolio](../../../README.md)
 
 </div>

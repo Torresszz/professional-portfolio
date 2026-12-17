@@ -16,7 +16,7 @@
 
 [English](./README.md) | **Español**
 
-[Volver al portafolio](../../README.es.md)
+[Volver al portafolio](../../../README.es.md)
 
 </div>
 
@@ -535,6 +535,6 @@ Las credenciales de API, información confidencial y datos sensibles de los cand
 
 Documentado por Ramón Torres Barajas
 
-[Portafolio profesional](../../README.es.md)
+[Portafolio profesional](../../../README.es.md)
 
 </div>

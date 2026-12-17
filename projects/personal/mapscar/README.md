@@ -15,7 +15,7 @@
 
 **English** | [Español](./README.es.md)
 
-[Back to Portfolio](../../README.md)
+[Back to Portfolio](../../../README.md)
 
 </div>
 
@@ -351,6 +351,6 @@ Confidential information and restricted source code are not reproduced in this r
 
 Documented by Ramón Torres Barajas
 
-[Professional Portfolio](../../README.md)
+[Professional Portfolio](../../../README.md)
 
 </div>

@@ -15,7 +15,7 @@
 
 [English](./README.md) | **Español**
 
-[Volver al portafolio](../../README.es.md)
+[Volver al portafolio](../../../README.es.md)
 
 </div>
 
@@ -610,6 +610,6 @@ La aplicación se presenta como una solución académica de movilidad compartida
 
 Documentado por Ramón Torres Barajas
 
-[Portafolio profesional](../../README.es.md)
+[Portafolio profesional](../../../README.es.md)
 
 </div>

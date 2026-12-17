@@ -15,7 +15,7 @@
 
 **English** | [Español](./README.es.md)
 
-[Back to Portfolio](../../README.md)
+[Back to Portfolio](../../../README.md)
 
 </div>
 
@@ -357,6 +357,6 @@ DoseTrack is a software project intended to support medication management and do
 
 Documented by Ramón Torres Barajas
 
-[Professional Portfolio](../../README.md)
+[Professional Portfolio](../../../README.md)
 
 </div>
