@@ -29,13 +29,7 @@ The platform centralizes medical incident information across participating insti
 
 It integrates administrative dashboards, emergency reporting, hospital transfer follow-up, personnel coordination, shift management, medical resource inventory control, interactive hospital maps and automated PDF report generation.
 
-The application provides five differentiated user roles and incorporates Progressive Web App (PWA) technologies, including Service Workers and offline functionality, to facilitate access from mobile devices.
-
-The platform also integrates WebSocket-based real-time communication and SMTP email services to support operational notifications and user onboarding through the distribution of role-specific manuals and access information.
-
-The complete software implementation was developed collaboratively by Ramón Torres Barajas and Mariana Alejandra Anguiano Tirado.
-
-Development took place between June 4 and October 16, 2026.
+The application provides five differentiated user roles and integrates Progressive Web App (PWA) technologies, offline functionality, WebSocket-based real-time communication and SMTP email services.
 
 ## Project Information
 
@@ -91,9 +85,7 @@ The platform supports medical incident information management and operational co
 
 **Ramón Torres Barajas — Full Stack & PWA Developer**
 
-I participated in the complete collaborative development of the institutional platform alongside Mariana Alejandra Anguiano Tirado.
-
-The project involved frontend development, backend services, database integration, differentiated user interfaces, operational workflows, geographic services and institutional deployment.
+I participated in the collaborative full-stack development of the institutional platform alongside Mariana Alejandra Anguiano Tirado, from system design to institutional deployment.
 
 ### Collaborative Technical Contributions
 
@@ -122,17 +114,13 @@ The project involved frontend development, backend services, database integratio
 | Institutional Deployment | Participation in deployment within institutional infrastructure. |
 | Version Control | Collaborative source code management using Git and GitHub. |
 
-All project modules were developed collaboratively.
-
-No exclusive individual authorship of specific modules is claimed in this portfolio.
-
-Individual GitHub contributions may be presented as evidence of my participation in the collaborative development process.
+All software modules were developed collaboratively, without claiming exclusive individual authorship of shared components.
 
 ### Additional Responsibilities — Email Services & User Onboarding
 
-As part of my responsibilities within the collaborative project, I also worked on the configuration and use of SMTP email services and the management of user communications.
+Within the collaborative development process, I was also responsible for managing institutional email communications and supporting user onboarding.
 
-These responsibilities included:
+My responsibilities included:
 
 - SMTP email service configuration and integration.
 - Management of email communications for authorized users.
@@ -140,8 +128,6 @@ These responsibilities included:
 - Distribution of application access information.
 - Coordination of email recipients according to their assigned operational roles.
 - Support for institutional user onboarding.
-
-These activities complemented the collaborative software development process and supported the operational adoption of the platform during the national sports event.
 
 ## Main Features
 
@@ -234,11 +220,9 @@ The dashboard also includes recent incident records and an in-application real-t
 
 ### Doctor Module
 
-The Doctor role provides a dedicated interface for consulting medical incidents.
+The Doctor role provides medical personnel with a dedicated interface for consulting medical incidents.
 
-The role is intended for medical personnel involved in the event.
-
-Detailed role-specific permissions are not enumerated in this portfolio because a dedicated Doctor user manual was not included in the available documentation.
+Detailed role-specific permissions are not enumerated because a dedicated Doctor user manual was not included in the available documentation.
 
 ### Emergency Response Brigade Member
 
@@ -264,9 +248,7 @@ Main capabilities include:
 - Consultation of emergency protocols.
 - Personal profile and password management.
 
-Brigade members cannot directly modify previously registered incidents.
-
-Corrections are submitted through a dedicated request workflow for administrative review.
+Brigade members cannot directly modify registered incidents and must submit correction requests for administrative review.
 
 ### Venue Coordinator
 
@@ -310,9 +292,7 @@ Main capabilities include:
 - Attachment of photographic discharge documentation.
 - Consultation of chronological case history.
 
-The delegation coordinator cannot directly close a medical case.
-
-Final case closure is performed through the administrative review workflow.
+Medical case closure requires administrative review and cannot be performed directly by delegation coordinators.
 
 ## User Roles & Responsibilities
 
@@ -324,15 +304,11 @@ Final case closure is performed through the administrative review workflow.
 | Delegation Coordinator | Delegation incident consultation, off-venue emergency registration, hospital maps and hospital transfer follow-up. |
 | Emergency Response Brigade Member | Emergency reporting, correction requests, shift management and operational information consultation. |
 
-The platform provides differentiated functionality according to the operational responsibilities of each user role.
-
 ## Medical Incident Management
 
 ### Structured Emergency Registration
 
-The platform provides structured forms for registering medical incidents.
-
-The information model includes:
+Medical incidents are registered through structured forms containing the following information:
 
 - Sports venue or off-venue context.
 - Participating institution or delegation.
@@ -473,8 +449,6 @@ flowchart TD
     EVIDENCE -->|No| FOLLOW
 ```
 
-The diagram represents the conceptual hospital transfer follow-up workflow.
-
 ## Shift Management
 
 The brigade member module incorporates an operational shift lifecycle.
@@ -565,9 +539,7 @@ The closed inventory becomes part of the venue's daily operational reporting inf
 
 ## Real-Time Operational Communication
 
-The platform integrates WebSocket-based real-time communication to support dynamic information updates between operational and administrative interfaces.
-
-This functionality facilitates communication between venue coordinators, brigade members and administrative personnel without requiring manual page refresh.
+The platform integrates WebSocket-based real-time communication to support dynamic updates between venue coordinators, brigade members and administrative personnel without requiring manual page refresh.
 
 ### Venue Announcements
 
@@ -586,13 +558,9 @@ Supported priority levels include:
 
 Active announcements are displayed in the corresponding brigade member interfaces.
 
-The user manual documents real-time updates without requiring manual page refresh.
-
 ### Administrative Alerts
 
 The administrative dashboard includes an in-application real-time alert panel for newly registered incidents.
-
-Real-time communication is implemented using WebSockets, enabling dynamic updates within the application interfaces.
 
 ### Real-Time Communication Architecture
 
@@ -650,38 +618,21 @@ The installation documentation explains how users can access the web application
 
 ### Offline Functionality
 
-The Progressive Web App supports offline operation, allowing users to access supported application functionality when internet connectivity is unavailable.
+The Progressive Web App supports access to compatible application functionality when internet connectivity is unavailable.
 
 This capability is particularly relevant in distributed sports venues where network connectivity may be limited or intermittent.
 
-The application combines traditional web accessibility with installable mobile functionality and offline support.
-
 ## Email Services & User Onboarding
 
-The project incorporated SMTP email services to support institutional communications and the onboarding of authorized application users.
-
-Email communication was used to distribute the information required for users to access and operate the platform according to their assigned responsibilities.
+The project incorporated SMTP email services to support institutional user onboarding through the distribution of application access information and operational documentation.
 
 ### Email Management
 
-- SMTP service configuration.
-- Email service integration.
-- Management of authorized recipients.
-- Distribution of role-specific user manuals.
-- Distribution of application access information.
-- User communication management.
+Email communications were organized according to authorized recipients, assigned operational roles, available user documentation and application access requirements.
 
 ### Role-Specific Documentation Distribution
 
-The email distribution process considered the five operational roles of the platform:
-
-- General Administrator.
-- Doctor.
-- Venue Coordinator.
-- Delegation Coordinator.
-- Emergency Response Brigade Member.
-
-The corresponding documentation and access information were distributed to authorized recipients according to their assigned roles.
+Available user manuals and application access information were distributed to authorized recipients according to their assigned operational roles.
 
 ### Conceptual Email Distribution Workflow
 
@@ -752,7 +703,7 @@ If inventory closure remains pending, the generated document indicates that cond
 ### Backend
 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ### Database
 
@@ -846,9 +797,7 @@ flowchart TD
     SMTP --> RECIPIENT
 ```
 
-This diagram represents a high-level architectural overview based on the documented project technologies.
-
-Internal endpoints, database configurations and institutional infrastructure details are intentionally excluded.
+This conceptual diagram represents the documented system architecture without exposing internal endpoints, database configurations or confidential institutional infrastructure details.
 
 ## Conceptual Data Model
 
@@ -896,13 +845,12 @@ The application was deployed using institutional infrastructure provided by TecN
 | Component | Technology |
 | :--- | :--- |
 | Web frontend | Next.js |
-| Progressive web capabilities | PWA / Service Workers |
+| Progressive web and offline capabilities | PWA / Service Workers |
 | Backend services | NestJS |
 | Database | MongoDB |
 | Geographic visualization | Leaflet |
 | Geographic data | OpenStreetMap |
 | Hosting infrastructure | TecNM Colima institutional server |
-| Offline functionality | PWA / Service Workers |
 | Real-time communication | WebSockets |
 | Email communication | SMTP |
 
@@ -924,9 +872,7 @@ flowchart TD
     WEB --> MAP
 ```
 
-**Deployment status:** Previously deployed — Event concluded.
-
-The institutional deployment is currently inactive following the conclusion of the national sports event.
+**Deployment status:** Previously deployed — Currently inactive following the conclusion of the event.
 
 Private infrastructure addresses, network configurations, database credentials and institutional access details are intentionally excluded from this documentation.
 
@@ -934,12 +880,8 @@ Private infrastructure addresses, network configurations, database credentials a
 
 | Contributor | Responsibility |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Collaborative full stack development of the institutional medical incident management platform. |
-| Mariana Alejandra Anguiano Tirado | Collaborative full stack development of the institutional medical incident management platform. |
-
-The entire software implementation represents collaborative development work.
-
-Individual contribution evidence documents personal participation without attributing exclusive authorship of shared modules.
+| **Ramón Torres Barajas** | Collaborative full-stack development of the institutional medical incident management platform, SMTP service configuration and institutional user communications. |
+| Mariana Alejandra Anguiano Tirado | Collaborative full-stack development of the institutional medical incident management platform. |
 
 ## Source Code
 
@@ -994,23 +936,6 @@ Medical Incident Management System.
 
 [View backend commit history](https://github.com/tecnm-colima/www-deportivo-salud-back/commits?author=Torresszz)
 
-### Evidence Scope & Institutional Access
-
-The contribution history documents my individual participation
-in the collaborative software development process.
-
-The complete platform was developed jointly by Ramón Torres Barajas
-and Mariana Alejandra Anguiano Tirado.
-
-These contributions do not imply exclusive authorship of shared
-modules or ownership of the institutional software.
-
-Access to the original repositories is subject to institutional
-permissions.
-
-No confidential source code, medical records, personal information
-or private system configurations are reproduced in this section.
-
 ## Project Validation & User Documentation
 
 The application functionality was documented through institutional user manuals prepared during the development period.
@@ -1026,65 +951,45 @@ The available documentation reviewed for this portfolio includes:
 | Application Installation Manual | 1.0 | October 9, 2026 | 11 |
 | **Total** | | | **104** |
 
-The available documentation describes application workflows, user interfaces, operational restrictions, reporting functionality and role-specific responsibilities.
+The reviewed documentation supports the description of application workflows, user interfaces, operational restrictions, reporting functionality and role-specific responsibilities.
 
 The installation manual uses transportation tracking application images to illustrate the equivalent installation procedure for the health module.
 
 A dedicated Doctor user manual was not included in the documentation reviewed for this portfolio.
 
-The documentation is used to support the technical description of the implemented functionality.
+The original institutional manuals and application screenshots are intentionally excluded from this portfolio to respect institutional confidentiality and collaborative authorship.
 
 No formal performance benchmarks, independent security audits or clinical validation results are claimed.
 
 ## Institutional & Academic Participation
 
-The project was developed within an institutional and academic context to support medical incident management during the Nacional Deportivo TecNM 2026 hosted in Colima, Mexico.
+Participation in the Nacional Deportivo TecNM 2026 Medical Incident Management System provided practical experience in collaborative software engineering, institutional healthcare information systems and the development of digital solutions supporting operational coordination during a national sports event.
 
-The project provided practical experience in:
-
-- Collaborative software engineering.
-- Institutional software development.
-- Healthcare-related information management.
-- Role-based application workflows.
-- Operational coordination systems.
-- Progressive Web App development.
-- Geographic information integration.
-- Statistical dashboards.
-- Automated document generation.
-- Institutional infrastructure deployment.
-- Offline-capable web application development.
-- WebSocket-based real-time communication.
-- SMTP email service integration.
-- Institutional email management.
-- User onboarding and role-specific documentation distribution.
-
-Formal institutional recognition is pending and may be incorporated into the portfolio when available.
+The project also strengthened my experience in Progressive Web App development, real-time communication, institutional infrastructure integration and user onboarding.
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the general scope, functional
-architecture, technology stack and collaborative development of
-the institutional medical incident management platform.
+The following documentation supports my technical contributions
+and institutional participation in the Nacional Deportivo TecNM
+2026 Medical Incident Management System.
 
 ### Available Evidence
 
 - [GitHub contribution evidence](#github-contribution-evidence).
-- Three frontend contribution history screenshots.
-- Three backend contribution history screenshots.
+- [Medical incident management](#medical-incident-management).
+- [Medical follow-up and case lifecycle](#medical-follow-up--case-lifecycle).
+- [Shift management](#shift-management).
+- [Inventory and resource management](#inventory--resource-management).
+- [Real-time operational communication](#real-time-operational-communication).
+- [Progressive Web Application](#progressive-web-application).
+- [Email services and user onboarding](#email-services--user-onboarding).
+- [Reporting and statistical analysis](#reporting--statistical-analysis).
 - [System architecture](#system-architecture).
 - [Conceptual data model](#conceptual-data-model).
-- Application workflow diagrams.
+- [Deployment infrastructure](#deployment-infrastructure).
 - [Project validation and user documentation](#project-validation--user-documentation).
-- Original institutional source code repository references.
-
-### Institutional User Documentation
-
-Five institutional documents comprising 104 pages were consulted
-to prepare the functional description of the system.
-
-The original user manuals and application screenshots are
-intentionally excluded from this portfolio to respect institutional
-confidentiality and collaborative authorship.
+- [Institutional and academic participation](#institutional--academic-participation).
+- [Original institutional source code repositories](#source-code).
 
 ### Institutional Recognition
 
@@ -1093,25 +998,35 @@ into this portfolio when available.
 
 ### Evidence Scope
 
-The published GitHub contribution evidence documents my individual
-participation in the collaborative development of the platform.
+Published visual and documentary evidence is limited to my
+GitHub contribution history. The institutional user manuals
+and application screenshots are not publicly reproduced in
+this portfolio.
 
-No confidential institutional information or medical records are
-reproduced in this portfolio.
+All published materials remain subject to applicable
+institutional permissions.
 
 ## Intellectual Property & Institutional Confidentiality
 
-The Nacional Deportivo TecNM Medical Incident Management System was developed as a collaborative institutional and academic project.
+The Nacional Deportivo TecNM Medical Incident Management System
+is a collaborative institutional software project developed by
+Ramón Torres Barajas and Mariana Alejandra Anguiano Tirado.
 
-This portfolio entry acknowledges the contributions of Ramón Torres Barajas and Mariana Alejandra Anguiano Tirado.
+This portfolio documents individual technical participation without
+claiming exclusive authorship of shared modules or unrestricted
+ownership of institutional software assets.
 
-The original source code repositories remain subject to institutional ownership and access conditions.
+Medical records, participant information, discharge documentation,
+personal data, credentials, confidential source code and private
+institutional infrastructure configurations are not reproduced
+in this portfolio.
 
-Medical records, participant information, discharge documentation, personal data, credentials, confidential source code and private institutional infrastructure configurations are not reproduced in this portfolio.
+The documentation does not claim independent clinical certification,
+regulatory compliance certification or medical decision-making
+capabilities.
 
-The documentation does not claim independent clinical certification, regulatory compliance certification or medical decision-making capabilities.
-
-The purpose of this portfolio entry is to document professional software development experience without compromising institutional confidentiality or the privacy of individuals.
+All published materials remain subject to institutional ownership,
+confidentiality requirements and applicable access permissions.
 
 ---
 
