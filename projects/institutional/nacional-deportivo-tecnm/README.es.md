@@ -393,18 +393,55 @@ El reconocimiento formal de participación se encuentra pendiente y podrá incor
 
 ## Documentación y evidencias
 
-Esta sección del portafolio documenta el alcance general de la plataforma institucional, su arquitectura tecnológica y mis contribuciones técnicas individuales y colaborativas.
+Esta sección del portafolio documenta el alcance general
+de la plataforma institucional, su arquitectura tecnológica
+y mis contribuciones técnicas individuales y colaborativas.
 
-Las evidencias seleccionadas podrán incluir:
+### Evidencias disponibles
 
-- Historial individual de contribuciones en GitHub.
+- [Evidencia de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
 - Manual de usuario del módulo de localización y rastreo de transporte.
-- Interfaces seleccionadas del módulo de localización y rastreo de transporte, cuando su publicación esté autorizada.
-- Reconocimiento institucional de participación, cuando esté disponible.
+- Diagramas de arquitectura del sistema.
+- Diagrama de arquitectura del módulo de localización.
+- Repositorios institucionales originales de código fuente.
 
-Las evidencias visuales y documentales de la plataforma institucional general se excluyen intencionalmente.
+### Módulo de localización y rastreo de transporte — Manual de usuario
 
-Únicamente se considerará la publicación de evidencias relacionadas con mis contribuciones individuales de desarrollo, sujetas a los permisos institucionales correspondientes.
+El siguiente documento proporciona información orientada
+al usuario del módulo de localización y rastreo de transporte,
+diseñado y desarrollado individualmente por Ramón Torres Barajas.
+
+| Documento | Autoría | Formato | Acceso |
+| :--- | :--- | :---: | :---: |
+| Manual de usuario del módulo de localización | Ramón Torres Barajas | PDF | [Consultar documento](./assets/documentation/transportation-tracking-user-manual.pdf) |
+
+[![Consultar manual](https://img.shields.io/badge/Consultar-Manual_de_usuario-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/transportation-tracking-user-manual.pdf)
+
+El manual constituye una evidencia documental de mi
+contribución individual de desarrollo dentro de la
+plataforma institucional.
+
+### Reconocimiento institucional
+
+El reconocimiento institucional formal se encuentra pendiente
+y será incorporado al portafolio cuando esté disponible.
+
+### Alcance de las evidencias
+
+Las evidencias visuales y documentales de la plataforma
+institucional general desarrollada colaborativamente
+se excluyen intencionalmente.
+
+El manual de usuario publicado corresponde exclusivamente
+al módulo de localización y rastreo de transporte que
+desarrollé individualmente.
+
+Las evidencias de contribuciones en GitHub documentan
+mi participación en las actividades de desarrollo
+colaborativo e individual.
+
+Todos los materiales publicados están sujetos a los
+permisos institucionales correspondientes.
 
 ## Propiedad intelectual y confidencialidad institucional
 

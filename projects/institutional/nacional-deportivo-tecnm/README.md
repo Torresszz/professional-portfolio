@@ -391,18 +391,52 @@ Formal participation recognition is pending and may be incorporated into this po
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the general scope of the institutional platform, its technological architecture and my individual and collaborative technical contributions.
+This portfolio entry documents the general scope of the
+institutional platform, its technological architecture,
+and my individual and collaborative technical contributions.
 
-Selected evidence may include:
+### Available Evidence
 
-- Individual GitHub contribution history.
+- [GitHub contribution evidence](#github-contribution-evidence).
 - Transportation tracking module user manual.
-- Selected transportation tracking module interfaces, where authorized.
-- Institutional participation recognition, when available.
+- System architecture diagrams.
+- Transportation tracking architecture diagram.
+- Original institutional source code repositories.
 
-Visual and documentary evidence of the general institutional platform is intentionally excluded.
+### Transportation Tracking Module — User Manual
 
-Only evidence associated with my individual development contributions will be considered for publication, subject to applicable institutional permissions.
+The following document provides user-oriented documentation
+for the transportation tracking module, which was independently
+designed and developed by Ramón Torres Barajas.
+
+| Document | Authorship | Format | Access |
+| :--- | :--- | :---: | :---: |
+| Transportation Tracking User Manual | Ramón Torres Barajas | PDF | [View document](./assets/documentation/transportation-tracking-user-manual.pdf) |
+
+[![View User Manual](https://img.shields.io/badge/View-User_Manual-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/transportation-tracking-user-manual.pdf)
+
+The manual serves as documentary evidence of my individual
+development contribution to the institutional platform.
+
+### Institutional Recognition
+
+Formal institutional recognition is pending and will be
+incorporated into this portfolio when available.
+
+### Evidence Scope
+
+Visual and documentary evidence of the collaboratively
+developed general institutional platform is intentionally
+excluded.
+
+The published user manual corresponds exclusively to my
+independently developed transportation tracking module.
+
+GitHub contribution evidence documents my participation
+in both collaborative and individual development activities.
+
+All published materials remain subject to applicable
+institutional permissions.
 
 ## Intellectual Property & Institutional Confidentiality
 
