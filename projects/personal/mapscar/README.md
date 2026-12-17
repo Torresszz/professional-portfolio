@@ -27,8 +27,6 @@ MapsCar is a collaborative software platform designed to help drivers in Colima,
 
 The platform combines geographic information, vehicle characteristics, community reviews and fuel consumption records to provide structured information about gas stations and reported fuel performance.
 
-The project was developed as part of a Digital Innovation initiative at the Instituto Tecnológico de Colima, Tecnológico Nacional de México.
-
 ## Project Information
 
 | Field | Details |
@@ -69,8 +67,6 @@ I contributed to the design, development, integration, security and deployment o
 | Database | Development and management of the relational database and its integration with the backend. |
 | Frontend | Development and integration of functional user interfaces. |
 | Deployment | Configuration and deployment of the frontend and backend on Railway. |
-
-My responsibilities involved multiple layers of the application, from data persistence and business logic to user interfaces and deployment.
 
 My assigned responsibility for the functional architecture is documented in section 3.4.3 of the official academic project report.
 
@@ -287,15 +283,11 @@ Repository access is managed by the original project team.
 
 ## Project Documentation & Evidence
 
-My participation is documented in the official academic report:
+The following evidence supports my technical contributions and academic participation in the MapsCar project.
 
-**MapsCar — Proyecto Final (2026)**
-
-Instituto Tecnológico de Colima.
-
-The report contains the project definition, assigned team responsibilities, requirements, software architecture, implementation, testing and technical results.
-
-Application screenshots are available in the [Application Screenshots](#application-screenshots) section. Additional authorized technical and documentary evidence will be included in this portfolio.
+- [Application Screenshots](#application-screenshots)
+- [GitHub Contribution Evidence](#github-contribution-evidence)
+- [Academic Project Participation](#academic-project-participation)
 
 ### GitHub Contribution Evidence
 
@@ -325,9 +317,15 @@ MapsCar was developed as part of the Digital Innovation
 Project course within the Computer Systems Engineering
 program at Instituto Tecnológico de Colima (TecNM).
 
+**Official academic report:** MapsCar — Proyecto Final (2026).
+
+The report documents the project definition, assigned team
+responsibilities, functional requirements, software architecture,
+implementation, testing and technical results.
+
 The following document contains selected excerpts from
 the original academic project report, including the
-institutional cover page, project abstract, and individual
+institutional cover page, project abstract and individual
 development responsibilities.
 
 - [View academic project participation evidence (PDF)](./assets/documentation/mapscar-project-participation.pdf)
@@ -337,11 +335,11 @@ to protect the intellectual property of the development team.
 
 ## Intellectual Property
 
-MapsCar was developed collaboratively.
+MapsCar is a collaborative software project.
 
-This portfolio entry documents my professional and technical participation without claiming exclusive ownership of the project or its source code.
+This portfolio documents my technical contributions without claiming exclusive ownership of the project or its source code.
 
-Confidential information and restricted source code are not reproduced in this repository.
+Confidential information and restricted source code are not reproduced without authorization.
 
 ---
 

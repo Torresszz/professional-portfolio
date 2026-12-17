@@ -5,29 +5,27 @@
 
 # MapsCar
 
-### Plataforma Colaborativa de Rendimiento de Combustible y Movilidad Inteligente
+### Plataforma colaborativa de rendimiento de combustible y movilidad inteligente
 
 ![Estado](https://img.shields.io/badge/Estado-Desplegado-2EA44F?style=flat-square)
 ![Tipo](https://img.shields.io/badge/Proyecto-Colaborativo-2563EB?style=flat-square)
-![Año](https://img.shields.io/badge/Año-2026-64748B?style=flat-square)
+![Año](https://img.shields.io/badge/A%C3%B1o-2026-64748B?style=flat-square)
 
-[![Demostración](https://img.shields.io/badge/Demostración-Visitar_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
+[![Demostración en vivo](https://img.shields.io/badge/Demo_en_vivo-Visitar_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
 
 [English](./README.md) | **Español**
 
-[Regresar al portafolio](../../../README.es.md)
+[Volver al portafolio](../../../README.es.md)
 
 </div>
 
 ---
 
-## Descripción general
+## Descripción general del proyecto
 
-MapsCar es una plataforma colaborativa de software diseñada para ayudar a los conductores del estado de Colima, México, a tomar decisiones más informadas al momento de seleccionar una estación de servicio.
+MapsCar es una plataforma de software colaborativa diseñada para ayudar a los conductores de Colima, México, a tomar decisiones más informadas sobre dónde abastecerse de combustible.
 
-La plataforma integra información geográfica, características de los vehículos, evaluaciones de la comunidad y registros de consumo para proporcionar información organizada sobre gasolineras y rendimiento de combustible reportado por los usuarios.
-
-El proyecto fue desarrollado como parte de una iniciativa de Innovación Digital en el Instituto Tecnológico de Colima, perteneciente al Tecnológico Nacional de México.
+La plataforma combina información geográfica, características de los vehículos, reseñas de la comunidad y registros de consumo de combustible para proporcionar información estructurada sobre las gasolineras y el rendimiento de combustible reportado.
 
 ## Información del proyecto
 
@@ -36,88 +34,86 @@ El proyecto fue desarrollado como parte de una iniciativa de Innovación Digital
 | Tipo de proyecto | Proyecto académico colaborativo |
 | Año de desarrollo | 2026 |
 | Estado | Desplegado |
-| Equipo | 3 desarrolladores |
+| Tamaño del equipo | 3 desarrolladores |
 | Rol principal | Desarrollador Full Stack y responsable de arquitectura funcional |
-| Alojamiento frontend | Railway |
-| Alojamiento backend | Railway |
-| Plataformas | Web y empaquetado Android e iOS |
+| Alojamiento del frontend | Railway |
+| Alojamiento del backend | Railway |
+| Plataformas | Web y empaquetado para Android e iOS |
 | Institución | Instituto Tecnológico de Colima |
-| Propiedad del repositorio | Administrado por una integrante del equipo |
+| Titularidad del repositorio | Administrado por un integrante del equipo |
 
 ## Problemática y solución propuesta
 
-Los conductores suelen seleccionar gasolineras considerando su ubicación, los precios anunciados o recomendaciones informales.
+Los conductores suelen elegir gasolineras en función de su ubicación, los precios anunciados del combustible o recomendaciones informales.
 
 Sin embargo, estos factores no necesariamente proporcionan información suficiente sobre el rendimiento real del combustible.
 
-MapsCar busca atender esta problemática mediante la centralización de información generada por los usuarios, considerando las características de sus vehículos, los registros de consumo y las evaluaciones de las estaciones de servicio.
+MapsCar aborda esta problemática centralizando la información generada por los usuarios y organizándola según las características de los vehículos, los registros de consumo de combustible y las evaluaciones de las gasolineras.
 
 
 ## Mi rol y responsabilidades
 
-**Ramón Torres Barajas — Desarrollador Full Stack y Responsable de Arquitectura Funcional**
+**Ramón Torres Barajas — Desarrollador Full Stack y responsable de arquitectura funcional**
 
-Participé en el diseño, desarrollo, integración, seguridad y despliegue de MapsCar, teniendo como responsabilidad principal la arquitectura funcional del sistema.
+Contribuí al diseño, desarrollo, integración, seguridad y despliegue de MapsCar, siendo mi responsabilidad principal la arquitectura funcional del sistema.
 
 ### Contribuciones técnicas individuales
 
 | Área | Contribuciones |
 | :--- | :--- |
 | Arquitectura de software | Arquitectura funcional, organización de componentes e integración de módulos. |
-| Autenticación | Desarrollo e integración de mecanismos de autenticación y control de acceso. |
-| Seguridad informática | Implementación de mecanismos de seguridad para proteger los servicios y datos de la aplicación. |
-| Base de datos | Desarrollo y gestión de la base de datos relacional e integración con el backend. |
+| Autenticación | Desarrollo e integración de mecanismos de autenticación de usuarios y control de acceso. |
+| Seguridad de software | Implementación de mecanismos de seguridad para proteger los servicios y datos de la aplicación. |
+| Base de datos | Desarrollo y gestión de la base de datos relacional y su integración con el backend. |
 | Frontend | Desarrollo e integración de interfaces de usuario funcionales. |
-| Despliegue | Configuración y despliegue del frontend y backend mediante Railway. |
+| Despliegue | Configuración y despliegue del frontend y backend en Railway. |
 
-Mis responsabilidades abarcaron diferentes capas de la aplicación, desde la persistencia de datos y la lógica de negocio hasta las interfaces de usuario y el despliegue.
-
-Mi responsabilidad asignada sobre la arquitectura funcional se encuentra documentada en la sección 3.4.3 del reporte académico oficial del proyecto.
+Mi responsabilidad asignada sobre la arquitectura funcional está documentada en el apartado 3.4.3 del reporte académico oficial del proyecto.
 
 ## Funcionalidades principales
 
 ### Autenticación y gestión de usuarios
 
-- Registro e inicio de sesión.
-- Inicio de sesión mediante Google.
+- Registro y autenticación de usuarios.
+- Inicio de sesión con Google.
 - Autenticación de dos factores.
 - Recuperación de contraseña.
-- Verificación contra bots.
-- Control de acceso mediante roles.
+- Verificación antibots.
+- Control de acceso basado en roles.
 
 ### Gestión de vehículos
 
 - Registro, edición y eliminación de vehículos.
-- Catálogos de tipos, marcas, modelos y años.
-- Registro de rendimiento estimado de combustible.
+- Catálogos de tipos, marcas, modelos y años de vehículos.
+- Registros de rendimiento estimado de combustible.
 
 ### Gestión de gasolineras
 
 - Mapa geográfico interactivo.
-- Búsqueda y consulta de estaciones.
-- Calificaciones y reseñas de usuarios.
+- Búsqueda e información de gasolineras.
+- Calificaciones de gasolineras y reseñas de la comunidad.
 - Evaluaciones asociadas a vehículos.
 
 ### Gestión del consumo de combustible
 
-- Registro de cargas de combustible.
-- Seguimiento de gastos mensuales.
-- Análisis del rendimiento.
-- Modo Conductor.
-- Ranking de gasolineras según el costo y rendimiento reportados.
+- Registros de cargas de combustible.
+- Seguimiento mensual de gastos de combustible.
+- Análisis del rendimiento de combustible.
+- Modo conductor.
+- Clasificación de gasolineras según la eficiencia económica reportada.
 
 ### Administración
 
 - Gestión de usuarios.
-- Administración de gasolineras.
+- Gestión de gasolineras.
 - Moderación de reseñas.
-- Administración de catálogos vehiculares.
-- Funcionalidades exclusivas para administradores.
+- Administración del catálogo vehicular.
+- Funcionalidades exclusivas del administrador.
 
 ## Capturas de la aplicación
 
-Las siguientes capturas presentan las principales interfaces
-y capacidades funcionales de MapsCar.
+Las siguientes capturas muestran las principales interfaces
+y funcionalidades de MapsCar.
 
 ### Autenticación y gestión de usuarios
 
@@ -129,21 +125,21 @@ y capacidades funcionales de MapsCar.
 
 </div>
 
-### Exploración de gasolineras y reseñas
+### Exploración de gasolineras y reseñas de la comunidad
 
 <div align="center">
 
-| Mapa interactivo | Detalles de gasolineras | Reseñas de usuarios |
+| Mapa interactivo | Detalles de gasolineras | Reseñas de la comunidad |
 | :---: | :---: | :---: |
 | <img src="./assets/screenshots/04-gas-stations-map.jpeg" width="220"/> | <img src="./assets/screenshots/05-gas-station-details.jpeg" width="220"/> | <img src="./assets/screenshots/06-reviews.jpeg" width="220"/> |
 
 </div>
 
-### Gestión vehicular y rendimiento de combustible
+### Gestión de vehículos y rendimiento de combustible
 
 <div align="center">
 
-| Gestión de vehículos | Rendimiento de combustible |
+| Gestión de vehículos | Eficiencia de combustible |
 | :---: | :---: |
 | <img src="./assets/screenshots/07-vehicles.jpeg" width="220"/> | <img src="./assets/screenshots/08-fuel-efficiency.jpeg" width="220"/> |
 
@@ -153,7 +149,7 @@ y capacidades funcionales de MapsCar.
 
 <div align="center">
 
-| Panel de administración | Interfaz del bot |
+| Panel administrativo | Interfaz del bot |
 | :---: | :---: |
 | <img src="./assets/screenshots/09-admin-dashboard.jpeg" width="220"/> | <img src="./assets/screenshots/10-bot-interface.jpeg" width="220"/> |
 
@@ -179,7 +175,7 @@ y capacidades funcionales de MapsCar.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-### Seguridad y herramientas
+### Seguridad y herramientas de desarrollo
 
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-Turnstile-F38020?style=flat-square&logo=cloudflare&logoColor=white)
@@ -188,19 +184,19 @@ y capacidades funcionales de MapsCar.
 
 ## Arquitectura del sistema
 
-La plataforma utiliza una arquitectura modular cliente-servidor, separando las capas de presentación, lógica de negocio y persistencia de datos.
+La plataforma sigue una arquitectura modular cliente-servidor con capas independientes de presentación, lógica de negocio y persistencia de datos.
 
 ```mermaid
 flowchart TD
-    WEB[Aplicacion Web - React]
-    MOBILE[Aplicacion Movil - Capacitor]
+    WEB[Aplicación web - React]
+    MOBILE[Aplicación móvil - Capacitor]
     API[API REST - Node.js y Express]
-    AUTH[Autenticacion y Autorizacion]
-    MODULES[Modulos de Negocio]
-    ORM[Prisma ORM]
-    DB[(Base de Datos MySQL)]
-    MAPS[Leaflet / Mosaicos Cartograficos]
-    SERVICES[Google Identity / SMTP / Turnstile]
+    AUTH[Autenticación y autorización]
+    MODULES[Módulos de lógica de negocio]
+    ORM[ORM Prisma]
+    DB[(Base de datos MySQL)]
+    MAPS[Leaflet / Teselas de mapas]
+    SERVICES[Identidad de Google / SMTP / Turnstile]
 
     WEB --> API
     MOBILE --> API
@@ -216,23 +212,23 @@ flowchart TD
 
 ## Implementación de seguridad
 
-El sistema incorpora diferentes mecanismos de seguridad:
+El sistema incorpora múltiples mecanismos de seguridad:
 
-- Autenticación mediante JWT.
+- Autenticación basada en JWT.
 - Autorización basada en roles.
-- Hash de contraseñas mediante bcrypt.
+- Generación de hashes de contraseñas con bcrypt.
 - Autenticación de dos factores.
-- Cifrado AES de información sensible seleccionada.
+- Cifrado AES de determinados datos sensibles.
 - Verificación de integridad de reseñas mediante HMAC.
 - Encabezados de seguridad HTTP mediante Helmet.
-- Restricciones de CORS.
-- Limitación de solicitudes en endpoints sensibles.
-- Protección contra bots mediante Cloudflare Turnstile.
-- Advertencia de seguridad contra Self-XSS.
+- Restricciones de intercambio de recursos de origen cruzado (CORS).
+- Limitación de solicitudes en endpoints sensibles de autenticación.
+- Protección antibots mediante Cloudflare Turnstile.
+- Advertencia de concientización sobre Self-XSS.
 
-## Pruebas y validación del software
+## Pruebas y validación de software
 
-El desarrollo se realizó mediante una metodología iterativa e incremental.
+El proceso de desarrollo siguió una metodología iterativa e incremental.
 
 La validación interna incluyó:
 
@@ -241,12 +237,12 @@ La validación interna incluyó:
 - Validación del esquema de base de datos.
 - Pruebas de autenticación y autorización.
 - Pruebas de regresión de seguridad.
-- Recorridos funcionales de extremo a extremo.
+- Flujos funcionales de extremo a extremo.
 - Pruebas de compatibilidad móvil.
 
-La línea base documentada incluye 21 requisitos funcionales implementados y una base de datos relacional compuesta por 16 tablas.
+La línea base de desarrollo documentada incluye 21 requerimientos funcionales implementados y una base de datos relacional compuesta por 16 tablas.
 
-La validación con usuarios externos permanece como un área de evaluación futura.
+La validación con usuarios externos permanece como un área pendiente de evaluación adicional.
 
 ## Equipo de desarrollo
 
@@ -254,14 +250,14 @@ La validación con usuarios externos permanece como un área de evaluación futu
 | :--- | :--- |
 | **Ramón Torres Barajas** | Arquitectura funcional y organización del sistema |
 | Gabriela Huezo Vargas | Frontend, backend e integración de interfaces |
-| Liliana Vargas Higareda | Frontend, backend, UI/UX y validación de campos |
+| Liliana Vargas Higareda | Frontend, backend, UI/UX y validación en campo |
 
 
-## Demostración en producción y despliegue
+## Demostración en vivo y despliegue
 
-MapsCar se encuentra desplegado y disponible en línea.
+MapsCar se encuentra desplegado y accesible en línea.
 
-[![Demostración](https://img.shields.io/badge/Demostración-Visitar_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
+[![Demostración en vivo](https://img.shields.io/badge/Demo_en_vivo-Visitar_MapsCar-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mapscar.up.railway.app/)
 
 ### Infraestructura de despliegue
 
@@ -278,34 +274,29 @@ MapsCar se encuentra desplegado y disponible en línea.
 
 - [MapsCar — Repositorio original](https://github.com/LilianaVH/MapsCar)
 
-El repositorio original contiene los siguientes componentes:
+El repositorio original contiene los siguientes componentes de la aplicación:
 
 - `mapscar-web`: Cliente web y móvil.
 - `mapscar-api`: API REST del backend.
 
 El acceso al repositorio es administrado por el equipo original del proyecto.
 
-## Documentación y evidencias
+## Documentación y evidencias del proyecto
 
-Mi participación se encuentra documentada en el reporte académico oficial:
+Las siguientes evidencias respaldan mis contribuciones técnicas y participación académica en el proyecto MapsCar.
 
-**MapsCar — Proyecto Final (2026)**
-
-Instituto Tecnológico de Colima.
-
-El reporte contiene la definición del proyecto, responsabilidades del equipo, requisitos, arquitectura, implementación, pruebas y resultados técnicos.
-
-Las capturas de las interfaces se encuentran disponibles en la sección [Capturas de la aplicación](#capturas-de-la-aplicación). Posteriormente se incorporarán evidencias técnicas y documentales adicionales autorizadas.
+- [Capturas de la aplicación](#capturas-de-la-aplicación)
+- [Evidencia de contribuciones en GitHub](#evidencia-de-contribuciones-en-github)
+- [Participación en el proyecto académico](#participación-en-el-proyecto-académico)
 
 ### Evidencia de contribuciones en GitHub
 
-Las siguientes evidencias documentan mis contribuciones
-individuales a MapsCar mediante el historial de commits
-del repositorio del proyecto.
+Las siguientes evidencias documentan mis contribuciones individuales
+a MapsCar mediante el historial de commits del proyecto en GitHub.
 
-Estas contribuciones incluyen mejoras de seguridad,
-compatibilidad móvil, diseño adaptable, ajustes de
-despliegue e integración colaborativa de código.
+Estas contribuciones incluyen mejoras de seguridad, compatibilidad
+móvil, diseño responsivo, ajustes de despliegue
+e integración colaborativa de código.
 
 <details>
 <summary><strong>Ver historial de contribuciones en GitHub</strong></summary>
@@ -320,30 +311,35 @@ despliegue e integración colaborativa de código.
 
 </details>
 
-### Evidencia de participación académica
+### Participación en el proyecto académico
 
-MapsCar fue desarrollado como parte de la asignatura
-Proyecto de Innovación Digital de la carrera de Ingeniería
-en Sistemas Computacionales del Instituto Tecnológico
-de Colima (TecNM).
+MapsCar fue desarrollado como parte de la asignatura de Proyecto
+de Innovación Digital de la carrera de Ingeniería en Sistemas Computacionales
+del Instituto Tecnológico de Colima (TecNM).
 
-El siguiente documento contiene extractos seleccionados
-del proyecto académico original, incluyendo la portada
-institucional, el resumen en inglés y las responsabilidades
-individuales dentro del desarrollo.
+**Reporte académico oficial:** MapsCar — Proyecto Final (2026).
 
-- [Consultar evidencia de participación académica (PDF)](./assets/documentation/mapscar-project-participation.pdf)
+El reporte documenta la definición del proyecto, las responsabilidades
+asignadas al equipo, los requerimientos funcionales, la arquitectura de software,
+la implementación, las pruebas y los resultados técnicos.
 
-La documentación académica completa se mantiene privada
+El siguiente documento contiene extractos seleccionados del
+reporte académico original del proyecto, incluyendo la
+portada institucional, el resumen del proyecto y las responsabilidades
+individuales de desarrollo.
+
+- [Consultar evidencia de participación en el proyecto académico (PDF)](./assets/documentation/mapscar-project-participation.pdf)
+
+La documentación académica completa permanece privada
 para proteger la propiedad intelectual del equipo de desarrollo.
 
 ## Propiedad intelectual
 
-MapsCar fue desarrollado de manera colaborativa.
+MapsCar es un proyecto de software colaborativo.
 
-Esta sección del portafolio documenta mi participación profesional y técnica sin atribuirme la propiedad exclusiva del proyecto o de su código fuente.
+Este portafolio documenta mis contribuciones técnicas sin atribuirme la propiedad exclusiva del proyecto ni de su código fuente.
 
-No se reproduce información confidencial ni código fuente de acceso restringido.
+La información confidencial y el código fuente de acceso restringido no se reproducen sin autorización.
 
 ---
 
