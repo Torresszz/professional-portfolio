@@ -27,7 +27,6 @@ DoseTrack is a digital healthcare platform designed to simplify medication manag
 
 The system connects healthcare professionals and patients through two complementary applications: a web portal for physicians and a mobile application for patients.
 
-DoseTrack was developed between February and June 2026 as part of the InnovaTec academic innovation initiative and was presented during the event.
 
 ## Project Information
 
@@ -60,7 +59,7 @@ The platform integrates QR-based digital prescriptions, medication reminders, ad
 
 **Ramón Torres Barajas — Full Stack & Mobile Developer**
 
-I was responsible for the complete software development lifecycle of DoseTrack, including system architecture, frontend development, backend development, mobile development, component integration and cloud deployment.
+I was responsible for the complete software development lifecycle of DoseTrack, from initial system design to cloud deployment.
 
 ### Individual Technical Contributions
 
@@ -78,8 +77,6 @@ I was responsible for the complete software development lifecycle of DoseTrack, 
 | System Integration | Integration of the web portal, mobile application and backend services. |
 | Cloud Deployment | Configuration and deployment using Vercel, Render and MongoDB Atlas. |
 | Version Control | Source code management using Git and GitHub. |
-
-All software components were developed individually. Visual identity and logo design were provided by a collaborator, credited in the Development & Design Credits section.
 
 ## Main Features
 
@@ -108,9 +105,7 @@ All software components were developed individually. Visual identity and logo de
 
 ### Dosy — Virtual Assistant
 
-Dosy is the virtual assistant integrated into the DoseTrack mobile application.
-
-Its purpose is to help patients access information about their registered prescriptions and medication schedules.
+Dosy is an integrated virtual assistant that provides personalized information based on the patient's registered prescriptions and medication schedules.
 
 Main capabilities include:
 
@@ -155,8 +150,6 @@ Dosy is designed as an informational support tool and does not replace professio
 ## System Architecture
 
 DoseTrack follows a modular client-server architecture that separates the presentation layer, application logic and data persistence.
-
-The system consists of three independently organized software components: the physician web portal, the patient mobile application and the backend REST API.
 
 ```mermaid
 flowchart TD
@@ -220,14 +213,14 @@ This structure supports maintainability and separation of responsibilities withi
 
 | Contributor | Responsibility |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Complete software development, system architecture, web frontend, backend, mobile application, system integration and cloud deployment. |
+| **Ramón Torres Barajas** | Complete software development and technical authorship. |
 | Gabriela Huezo Vargas | DoseTrack logo and Dosy virtual assistant logo design. |
 
 ## Deployment Infrastructure
 
 DoseTrack was previously deployed using cloud-based infrastructure with independent hosting services for the web portal, backend API and database.
 
-| Component | Hosting Platform |
+| Component | Hosting Platform / Technology |
 | :--- | :--- |
 | Physician Web Portal | Vercel |
 | Backend REST API | Render |
@@ -248,7 +241,7 @@ flowchart TD
 
 **Deployment status:** Previously deployed — Currently offline.
 
-The original online deployment is no longer active. The source code remains preserved in its respective GitHub repositories.
+The source code remains preserved in its respective GitHub repositories.
 
 ## Source Code
 
@@ -299,9 +292,7 @@ to GitHub for source code preservation.
 
 ## Academic Participation & Recognition
 
-DoseTrack was developed and presented as part of the InnovaTec 2026 academic innovation initiative.
-
-The project received a recognition documenting its academic participation.
+DoseTrack was developed between February and June 2026 and presented at InnovaTec 2026, receiving institutional recognition for its academic participation.
 
 <details>
 <summary><strong>View InnovaTec 2026 recognition</strong></summary>
@@ -316,20 +307,21 @@ The project received a recognition documenting its academic participation.
 
 [View recognition in full resolution](./assets/documentation/innovatec-2026-recognition.jpeg)
 
+
 ## Project Documentation & Evidence
 
-This portfolio entry documents the software architecture,
-implemented functionality, technological infrastructure
-and individual technical contributions associated with
-DoseTrack.
+The following documentation supports the technical development
+and academic participation of DoseTrack.
 
 ### Available Evidence
 
 - Official DoseTrack logo.
 - [GitHub contribution history](#github-contribution-evidence).
 - [InnovaTec 2026 recognition](#academic-participation--recognition).
-- Software architecture and deployment diagrams.
-- Source code repositories.
+- [System architecture](#system-architecture).
+- [Mobile application architecture](#mobile-application-architecture).
+- [Deployment infrastructure](#deployment-infrastructure).
+- [Source code repositories](#source-code).
 
 ### Pending Evidence
 
@@ -341,9 +333,7 @@ the original deployment infrastructure is inactive.
 
 ## Intellectual Property
 
-DoseTrack was developed through individual software engineering work, with external collaboration in visual identity design.
-
-This portfolio entry documents my technical contributions while acknowledging the original authorship of the project logos.
+DoseTrack is an individually developed software project, with collaborative contributions to its visual identity.
 
 Confidential information, credentials and sensitive patient information are not reproduced in this portfolio.
 

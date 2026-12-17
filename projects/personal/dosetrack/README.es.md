@@ -1,17 +1,16 @@
-
 <div align="center">
 
-<img src="./assets/logo.png" alt="DoseTrack Logo" width="350"/>
+<img src="./assets/logo.png" alt="Logotipo de DoseTrack" width="350"/>
 
 # DoseTrack
 
-### Plataforma digital de gestión de medicamentos y adherencia a tratamientos
+### Plataforma digital de gestión de medicamentos y adherencia al tratamiento
 
 ![Estado](https://img.shields.io/badge/Estado-Finalizado-2EA44F?style=flat-square)
 ![Tipo](https://img.shields.io/badge/Proyecto-Individual-2563EB?style=flat-square)
-![Año](https://img.shields.io/badge/Año-2026-64748B?style=flat-square)
-![Categoría](https://img.shields.io/badge/Categoría-HealthTech-0891B2?style=flat-square)
-![Despliegue](https://img.shields.io/badge/Despliegue-Actualmente_inactivo-64748B?style=flat-square)
+![Año](https://img.shields.io/badge/A%C3%B1o-2026-64748B?style=flat-square)
+![Categoría](https://img.shields.io/badge/Categor%C3%ADa-HealthTech-0891B2?style=flat-square)
+![Despliegue](https://img.shields.io/badge/Despliegue-Actualmente_Inactivo-64748B?style=flat-square)
 
 [English](./README.md) | **Español**
 
@@ -23,22 +22,21 @@
 
 ## Descripción general del proyecto
 
-DoseTrack es una plataforma de salud digital diseñada para simplificar la gestión de medicamentos, la generación de recetas digitales y el seguimiento de la adherencia a tratamientos médicos.
+DoseTrack es una plataforma digital de salud diseñada para simplificar la gestión de medicamentos, las recetas digitales y el seguimiento de la adherencia al tratamiento.
 
 El sistema conecta a profesionales de la salud y pacientes mediante dos aplicaciones complementarias: un portal web para médicos y una aplicación móvil para pacientes.
 
-DoseTrack fue desarrollado entre febrero y junio de 2026 como parte de la iniciativa académica de innovación InnovaTec y fue presentado durante dicho evento.
 
 ## Información del proyecto
 
 | Campo | Detalles |
 | :--- | :--- |
 | Tipo de proyecto | Desarrollo individual de software |
-| Categoría | HealthTech / Salud digital |
-| Periodo de desarrollo | Febrero – Junio de 2026 |
+| Categoría | HealthTech |
+| Periodo de desarrollo | Febrero – junio de 2026 |
 | Iniciativa académica | InnovaTec 2026 |
 | Estado del desarrollo | Finalizado |
-| Estado del despliegue | Anteriormente publicado, actualmente inactivo |
+| Estado del despliegue | Anteriormente desplegado, actualmente inactivo |
 | Rol principal | Desarrollador Full Stack y móvil |
 | Plataformas | Web y móvil |
 | Alojamiento del frontend | Vercel |
@@ -48,75 +46,71 @@ DoseTrack fue desarrollado entre febrero y junio de 2026 como parte de la inicia
 
 ## Problemática y solución propuesta
 
-La gestión de recetas médicas y horarios de medicamentos puede representar una dificultad para los pacientes, particularmente cuando los tratamientos incluyen múltiples medicamentos con diferentes horarios de administración.
+La gestión de recetas médicas y horarios de medicación puede resultar complicada para los pacientes, especialmente cuando los tratamientos incluyen varios medicamentos y diferentes horarios de administración.
 
-Los profesionales de la salud también pueden enfrentar dificultades para monitorear el cumplimiento de los tratamientos prescritos.
+Los profesionales de la salud también pueden enfrentar dificultades para supervisar si los pacientes cumplen con los tratamientos prescritos.
 
-DoseTrack aborda estas problemáticas mediante un ecosistema digital conectado que permite a los médicos gestionar recetas y a los pacientes organizar sus tratamientos desde una aplicación móvil.
+DoseTrack aborda estas dificultades mediante un ecosistema digital conectado que permite a los médicos gestionar recetas y a los pacientes organizar sus tratamientos a través de una aplicación móvil.
 
-La plataforma integra recetas digitales mediante códigos QR, recordatorios de medicamentos, registros de adherencia y un asistente virtual para apoyar la gestión de tratamientos.
+La plataforma integra recetas digitales mediante códigos QR, recordatorios de medicación, registros de adherencia y un asistente virtual para apoyar la gestión del tratamiento.
 
 ## Mi rol y responsabilidades
 
 **Ramón Torres Barajas — Desarrollador Full Stack y móvil**
 
-Fui responsable del ciclo completo de desarrollo de software de DoseTrack, incluyendo la arquitectura del sistema, desarrollo frontend, backend, aplicación móvil, integración de componentes y despliegue en la nube.
+Fui responsable del ciclo de vida completo del desarrollo de software de DoseTrack, desde el diseño inicial del sistema hasta su despliegue en la nube.
 
 ### Contribuciones técnicas individuales
 
 | Área | Contribuciones |
 | :--- | :--- |
 | Arquitectura de software | Diseño y organización de la arquitectura completa del sistema. |
-| Desarrollo web | Desarrollo del portal médico mediante Next.js y TypeScript. |
-| Desarrollo móvil | Desarrollo de la aplicación para pacientes mediante Flutter y Dart. |
-| Desarrollo backend | Diseño e implementación de la API REST mediante NestJS. |
-| Base de datos | Diseño e integración de los modelos de datos en MongoDB. |
-| Recetas digitales | Implementación de la generación de recetas e intercambio de información mediante códigos QR. |
-| Gestión de medicamentos | Desarrollo de horarios, recordatorios y seguimiento de tratamientos. |
-| Adherencia al tratamiento | Implementación de la confirmación de medicamentos y el historial de adherencia. |
-| Asistente virtual | Desarrollo del asistente virtual Dosy y sus respuestas basadas en las recetas registradas. |
-| Integración del sistema | Integración del portal web, aplicación móvil y servicios backend. |
-| Despliegue en la nube | Configuración y despliegue mediante Vercel, Render y MongoDB Atlas. |
-| Control de versiones | Gestión del código fuente mediante Git y GitHub. |
-
-Todos los componentes de software fueron desarrollados individualmente. El diseño de la identidad visual y los logotipos fue realizado por una colaboradora, reconocida en el apartado de créditos de desarrollo y diseño.
+| Desarrollo web | Desarrollo del portal médico utilizando Next.js y TypeScript. |
+| Desarrollo móvil | Desarrollo de la aplicación para pacientes utilizando Flutter y Dart. |
+| Desarrollo backend | Diseño e implementación de la API REST utilizando NestJS. |
+| Base de datos | Diseño e integración de modelos de datos en MongoDB. |
+| Recetas digitales | Implementación de la generación de recetas y el intercambio de datos mediante códigos QR. |
+| Gestión de medicamentos | Desarrollo de la programación de horarios de medicación, recordatorios y seguimiento del tratamiento. |
+| Adherencia al tratamiento | Implementación de la confirmación de toma de medicamentos y el historial de adherencia. |
+| Asistente virtual | Desarrollo del asistente virtual Dosy y de respuestas basadas en las recetas. |
+| Integración del sistema | Integración del portal web, la aplicación móvil y los servicios backend. |
+| Despliegue en la nube | Configuración y despliegue utilizando Vercel, Render y MongoDB Atlas. |
+| Control de versiones | Gestión del código fuente utilizando Git y GitHub. |
 
 ## Funcionalidades principales
 
-### Portal web médico
+### Portal web para médicos
 
 - Registro y gestión de pacientes.
-- Consulta del historial médico.
+- Historial clínico de pacientes.
 - Generación de recetas digitales.
-- Configuración de dosis y frecuencias de medicamentos.
-- Gestión de horarios de administración.
+- Configuración de dosis y frecuencia de los medicamentos.
+- Gestión de horarios de medicación.
 - Generación de códigos QR para recetas digitales.
-- Seguimiento de la adherencia a tratamientos.
+- Seguimiento de la adherencia al tratamiento.
 - Gestión de resultados de laboratorio.
-- Seguimiento de la finalización de tratamientos.
+- Seguimiento de la finalización del tratamiento.
 
 ### Aplicación móvil para pacientes
 
 - Escaneo de recetas digitales mediante códigos QR.
 - Gestión de tratamientos activos.
-- Visualización de horarios de medicamentos.
-- Recordatorios y notificaciones locales.
-- Confirmación de la toma de medicamentos.
-- Registro de medicamentos tomados y no tomados.
+- Visualización de horarios de medicación.
+- Recordatorios y notificaciones locales de medicación.
+- Confirmación de toma de medicamentos.
+- Registro de medicamentos tomados y dosis omitidas.
 - Historial de adherencia al tratamiento.
-- Notificaciones de finalización de tratamientos.
+- Notificaciones de finalización del tratamiento.
 
 ### Dosy — Asistente virtual
 
-Dosy es el asistente virtual integrado en la aplicación móvil de DoseTrack.
-
-Su propósito es ayudar a los pacientes a consultar información relacionada con sus recetas registradas y horarios de medicamentos.
+Dosy es un asistente virtual integrado que proporciona información personalizada basada en las recetas registradas del paciente y sus horarios de medicación.
 
 Sus principales capacidades incluyen:
 
 - Interacción personalizada con el paciente.
-- Información basada en las recetas registradas.
-- Asistencia con los horarios de medicamentos.
+- Información basada en las recetas.
+- Asistencia con los horarios de medicación.
 - Orientación relacionada con el tratamiento a partir de los datos registrados.
 
 Dosy está diseñado como una herramienta de apoyo informativo y no sustituye el asesoramiento médico profesional.
@@ -154,24 +148,22 @@ Dosy está diseñado como una herramienta de apoyo informativo y no sustituye el
 
 ## Arquitectura del sistema
 
-DoseTrack sigue una arquitectura cliente-servidor modular que separa la capa de presentación, la lógica de aplicación y la persistencia de datos.
-
-El sistema está conformado por tres componentes de software organizados de manera independiente: el portal web médico, la aplicación móvil para pacientes y la API REST del backend.
+DoseTrack sigue una arquitectura modular cliente-servidor que separa la capa de presentación, la lógica de la aplicación y la persistencia de datos.
 
 ```mermaid
 flowchart TD
     DOCTOR[Profesional de la salud]
     PATIENT[Paciente]
 
-    WEB[Portal medico - Next.js]
-    MOBILE[Aplicacion movil - Flutter]
+    WEB[Portal médico - Next.js]
+    MOBILE[Aplicación para pacientes - Flutter]
 
-    QR[Receta digital QR]
+    QR[Código QR de receta digital]
     API[API REST - NestJS]
     DB[(MongoDB Atlas)]
 
     NOTIFICATIONS[Notificaciones locales]
-    STORAGE[Almacenamiento local]
+    STORAGE[Almacenamiento local móvil]
     DOSY[Asistente virtual Dosy]
 
     DOCTOR --> WEB
@@ -189,19 +181,19 @@ flowchart TD
     MOBILE --> DOSY
 ```
 
-## Flujo de funcionamiento
+## Flujo de funcionamiento de la aplicación
 
-1. El médico registra y gestiona al paciente mediante el portal web.
-2. Se genera una receta digital con la información de los medicamentos y horarios del tratamiento.
+1. El médico registra y gestiona a un paciente mediante el portal web.
+2. Se crea una receta digital con información de los medicamentos y los horarios del tratamiento.
 3. El sistema genera un código QR que contiene la información de la receta.
 4. El paciente escanea el código QR utilizando la aplicación móvil.
-5. La aplicación procesa la receta y programa los recordatorios de medicamentos.
+5. La aplicación procesa la receta y programa los recordatorios de medicación.
 6. El paciente registra la toma de medicamentos o las dosis omitidas.
 7. La información de adherencia permite apoyar el seguimiento del tratamiento y la consulta del historial.
 
 ## Arquitectura de la aplicación móvil
 
-La aplicación Flutter está organizada en módulos independientes que permiten separar la presentación, los modelos de datos, las notificaciones, los servicios y la persistencia local.
+La aplicación Flutter está organizada en módulos independientes para separar la presentación, los modelos de datos, las notificaciones, los servicios y la persistencia local.
 
 ```text
 lib/
@@ -220,24 +212,24 @@ Esta estructura favorece la mantenibilidad y la separación de responsabilidades
 
 | Colaborador | Responsabilidad |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Desarrollo completo del software, arquitectura del sistema, frontend web, backend, aplicación móvil, integración de componentes y despliegue en la nube. |
+| **Ramón Torres Barajas** | Desarrollo completo del software y autoría técnica. |
 | Gabriela Huezo Vargas | Diseño del logotipo de DoseTrack y del logotipo del asistente virtual Dosy. |
 
 ## Infraestructura de despliegue
 
-DoseTrack fue desplegado anteriormente mediante una infraestructura basada en servicios independientes en la nube para el portal web, la API backend y la base de datos.
+DoseTrack fue desplegado anteriormente mediante infraestructura en la nube con servicios de alojamiento independientes para el portal web, la API backend y la base de datos.
 
-| Componente | Plataforma de alojamiento |
+| Componente | Plataforma de alojamiento / Tecnología |
 | :--- | :--- |
-| Portal web médico | Vercel |
-| API REST del backend | Render |
+| Portal web para médicos | Vercel |
+| API REST backend | Render |
 | Base de datos en la nube | MongoDB Atlas |
-| Aplicación móvil para pacientes | Aplicación Flutter |
+| Aplicación móvil para pacientes | Aplicación móvil desarrollada con Flutter |
 
 ```mermaid
 flowchart TD
     WEB[Vercel - Portal web]
-    MOBILE[Flutter - Aplicacion movil]
+    MOBILE[Flutter - Aplicación móvil]
     API[Render - API REST NestJS]
     DB[(MongoDB Atlas)]
 
@@ -246,9 +238,9 @@ flowchart TD
     API --> DB
 ```
 
-**Estado del despliegue:** Anteriormente publicado — Actualmente inactivo.
+**Estado del despliegue:** Anteriormente desplegado — Actualmente inactivo.
 
-El despliegue original ya no se encuentra activo. El código fuente permanece respaldado en sus respectivos repositorios de GitHub.
+El código fuente permanece conservado en sus respectivos repositorios de GitHub.
 
 ## Código fuente
 
@@ -256,17 +248,17 @@ DoseTrack está organizado en tres repositorios independientes.
 
 | Repositorio | Descripción |
 | :--- | :--- |
-| [DoseTrack Frontend](https://github.com/Torresszz/dosetrack-frontend) | Portal web médico desarrollado con Next.js y TypeScript. |
+| [DoseTrack Frontend](https://github.com/Torresszz/dosetrack-frontend) | Portal web para médicos desarrollado con Next.js y TypeScript. |
 | [DoseTrack Backend](https://github.com/Torresszz/dosetrack-backend) | API REST desarrollada con NestJS y MongoDB. |
 | [DoseTrack Mobile](https://github.com/Torresszz/dosetrack-mobile) | Aplicación móvil para pacientes desarrollada con Flutter y Dart. |
 
-El acceso a los repositorios es administrado por el desarrollador del proyecto.
+El acceso a los repositorios es gestionado por el desarrollador del proyecto.
 
 ## Evidencia de contribuciones en GitHub
 
-Las siguientes evidencias documentan mis contribuciones
-individuales al desarrollo de software en los repositorios
-web, backend y móvil de DoseTrack.
+Las siguientes evidencias documentan mis contribuciones individuales
+al desarrollo de software en los repositorios web,
+backend y móvil de DoseTrack.
 
 <details>
 <summary><strong>Ver historial de contribuciones en GitHub</strong></summary>
@@ -279,7 +271,7 @@ web, backend y móvil de DoseTrack.
   <img src="./assets/contributions/01-frontend-commits.png" width="900"/>
 </p>
 
-### API REST del backend
+### API REST backend
 
 <p align="center">
   <img src="./assets/contributions/02-backend-commits.png" width="900"/>
@@ -291,64 +283,60 @@ web, backend y móvil de DoseTrack.
   <img src="./assets/contributions/03-mobile-commits.png" width="900"/>
 </p>
 
-La aplicación móvil fue desarrollada originalmente de
-manera local entre febrero y junio de 2026 y posteriormente
-se incorporó a GitHub para preservar el código fuente.
+La aplicación móvil fue desarrollada originalmente de manera local
+entre febrero y junio de 2026 y posteriormente subida
+a GitHub para conservar el código fuente.
 
 </details>
 
 ## Participación académica y reconocimiento
 
-DoseTrack fue desarrollado y presentado como parte de la iniciativa académica de innovación InnovaTec 2026.
-
-El proyecto cuenta con un reconocimiento que documenta su participación académica.
+DoseTrack fue desarrollado entre febrero y junio de 2026 y presentado en InnovaTec 2026, recibiendo un reconocimiento institucional por su participación académica.
 
 <details>
-<summary><strong>Ver reconocimiento InnovaTec 2026</strong></summary>
+<summary><strong>Ver reconocimiento de InnovaTec 2026</strong></summary>
 
 <br>
 
 <p align="center">
-  <img src="./assets/documentation/innovatec-2026-recognition.jpeg" alt="Reconocimiento InnovaTec 2026" width="800"/>
+  <img src="./assets/documentation/innovatec-2026-recognition.jpeg" alt="Reconocimiento de InnovaTec 2026" width="800"/>
 </p>
 
 </details>
 
-[Consultar reconocimiento en resolución completa](./assets/documentation/innovatec-2026-recognition.jpeg)
+[Ver reconocimiento en resolución completa](./assets/documentation/innovatec-2026-recognition.jpeg)
 
-## Documentación y evidencias
 
-Esta sección del portafolio documenta la arquitectura del
-software, las funcionalidades implementadas, la
-infraestructura tecnológica y las contribuciones técnicas
-individuales relacionadas con DoseTrack.
+## Documentación y evidencias del proyecto
+
+La siguiente documentación respalda el desarrollo técnico
+y la participación académica de DoseTrack.
 
 ### Evidencias disponibles
 
 - Logotipo oficial de DoseTrack.
 - [Historial de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
-- [Reconocimiento InnovaTec 2026](#participación-académica-y-reconocimiento).
-- Diagramas de arquitectura y despliegue.
-- Repositorios de código fuente.
+- [Reconocimiento de InnovaTec 2026](#participación-académica-y-reconocimiento).
+- [Arquitectura del sistema](#arquitectura-del-sistema).
+- [Arquitectura de la aplicación móvil](#arquitectura-de-la-aplicación-móvil).
+- [Infraestructura de despliegue](#infraestructura-de-despliegue).
+- [Repositorios de código fuente](#código-fuente).
 
 ### Evidencias pendientes
 
-- Capturas del portal web médico.
+- Capturas del portal web para médicos.
 - Capturas de la aplicación móvil para pacientes.
 
-Las capturas de las interfaces no se encuentran disponibles
-actualmente debido a que la infraestructura original de
-despliegue permanece inactiva.
+Las capturas de las aplicaciones no están disponibles actualmente debido a que
+la infraestructura de despliegue original se encuentra inactiva.
 
 ## Propiedad intelectual
 
-DoseTrack fue desarrollado mediante trabajo individual de ingeniería de software, con colaboración externa en el diseño de la identidad visual.
+DoseTrack es un proyecto de software desarrollado individualmente, con contribuciones colaborativas a su identidad visual.
 
-Esta sección del portafolio documenta mis contribuciones técnicas y reconoce la autoría original de los logotipos del proyecto.
+La información confidencial, las credenciales y los datos sensibles de los pacientes no se reproducen en este portafolio.
 
-La información confidencial, credenciales e información sensible de los pacientes no se reproduce en este portafolio.
-
-DoseTrack es un proyecto de software destinado a apoyar la gestión de medicamentos y no constituye un dispositivo médico certificado ni sustituye los servicios profesionales de atención médica.
+DoseTrack es un proyecto de software destinado a apoyar la gestión de medicamentos y no constituye un dispositivo médico certificado ni un sustituto de los servicios profesionales de salud.
 
 ---
 
