@@ -3,14 +3,14 @@
 
 # Nacional Deportivo TecNM 2026
 
-### Plataforma de gestión de eventos deportivos y rastreo de transporte
+### Plataforma de Gestión de Eventos Deportivos Nacionales y Seguimiento de Transporte
 
 ![Estado](https://img.shields.io/badge/Estado-Finalizado-2EA44F?style=flat-square)
 ![Tipo](https://img.shields.io/badge/Proyecto-Colaborativo-2563EB?style=flat-square)
-![Año](https://img.shields.io/badge/Año-2026-64748B?style=flat-square)
-![Categoría](https://img.shields.io/badge/Categoría-EventTech-0891B2?style=flat-square)
-![Institución](https://img.shields.io/badge/Institución-TecNM-1B396A?style=flat-square)
-![Despliegue](https://img.shields.io/badge/Despliegue-Evento_finalizado-64748B?style=flat-square)
+![Año](https://img.shields.io/badge/A%C3%B1o-2026-64748B?style=flat-square)
+![Categoría](https://img.shields.io/badge/Categor%C3%ADa-EventTech-0891B2?style=flat-square)
+![Institución](https://img.shields.io/badge/Instituci%C3%B3n-TecNM-1B396A?style=flat-square)
+![Despliegue](https://img.shields.io/badge/Despliegue-Evento_Concluido-64748B?style=flat-square)
 
 [English](./README.md) | **Español**
 
@@ -20,21 +20,15 @@
 
 ---
 
-## Descripción general del proyecto
+## Descripción General del Proyecto
 
-Nacional Deportivo TecNM 2026 es una plataforma web institucional desarrollada para apoyar la organización, comunicación y gestión de información de un evento deportivo de alcance nacional, realizado en Colima, México, por el Tecnológico Nacional de México (TecNM).
+Nacional Deportivo TecNM 2026 es una plataforma web institucional desarrollada para apoyar la organización, la comunicación y la gestión de información de un evento deportivo nacional celebrado en Colima, México, por el Tecnológico Nacional de México (TecNM).
 
-La plataforma fue diseñada para proporcionar a participantes, visitantes y organizadores acceso centralizado a información turística, opciones de alojamiento, restaurantes, patrocinadores, sedes deportivas, disciplinas deportivas y transmisiones en vivo de los encuentros.
+La plataforma fue diseñada para proporcionar a participantes, visitantes y organizadores del evento acceso centralizado a información turística, opciones de alojamiento, restaurantes, patrocinadores, sedes deportivas, disciplinas deportivas y transmisiones de encuentros deportivos en vivo.
 
-El sistema incorporó también un módulo especializado de rastreo de transporte, diseñado para visualizar la ubicación geográfica y el desplazamiento de los vehículos utilizados durante el evento.
+El sistema también incorporó un módulo especializado de seguimiento de transporte, diseñado para visualizar la ubicación geográfica y el desplazamiento de los vehículos utilizados durante el evento.
 
-La plataforma general fue desarrollada de manera colaborativa por Ramón Torres Barajas y Mariana Alejandra Anguiano Tirado.
-
-El módulo de localización y rastreo de transporte fue diseñado y desarrollado individualmente por Ramón Torres Barajas.
-
-El desarrollo se realizó entre el 10 de marzo y el 16 de octubre de 2026.
-
-## Información del proyecto
+## Información del Proyecto
 
 | Campo | Detalles |
 | :--- | :--- |
@@ -45,147 +39,130 @@ El desarrollo se realizó entre el 10 de marzo y el 16 de octubre de 2026.
 | Sede | Colima, México |
 | Inicio del desarrollo | 10 de marzo de 2026 |
 | Finalización del desarrollo | 16 de octubre de 2026 |
-| Rol principal | Desarrollador Full Stack y de geolocalización |
+| Rol principal | Desarrollador Full Stack y de Geolocalización |
 | Desarrollo de la plataforma general | Colaborativo |
-| Módulo de rastreo de transporte | Desarrollo individual |
+| Módulo de seguimiento de transporte | Desarrollo individual |
 | Estado del desarrollo | Finalizado |
-| Estado del despliegue | Anteriormente desplegado, actualmente inactivo tras la conclusión del evento |
+| Estado del despliegue | Desplegado anteriormente, actualmente inactivo tras el evento |
 | Frontend | Next.js |
 | Backend | NestJS |
 | Base de datos | MongoDB |
 | Servicios cartográficos | Google Maps API |
 | Infraestructura | Servidor institucional del TecNM Colima |
 
-## Problemática y solución propuesta
+## Problemática y Solución Propuesta
 
-La organización de un evento deportivo de alcance nacional requiere la coordinación de múltiples fuentes de información, canales de comunicación, sedes deportivas, opciones de alojamiento y servicios de transporte.
+La organización de un evento deportivo nacional requiere la coordinación de múltiples fuentes de información, canales de comunicación, sedes deportivas, opciones de alojamiento y servicios de transporte.
 
-El proyecto atendió la necesidad de contar con una plataforma digital centralizada que permitiera mejorar el acceso a la información relacionada con el evento y apoyar su coordinación operativa.
+El proyecto atendió la necesidad de contar con una plataforma digital centralizada que permitiera mejorar el acceso a la información del evento y apoyar la coordinación operativa.
 
-De acuerdo con el contexto de desarrollo del proyecto, las ediciones anteriores no habían incorporado una plataforma integrada de características comparables.
+De acuerdo con el contexto de desarrollo del proyecto, las ediciones anteriores no habían incorporado una plataforma integrada comparable.
 
-La solución propuesta combinó un portal público de información, funcionalidades administrativas, gestión de transmisiones deportivas en vivo y rastreo de transporte dentro de un ecosistema digital unificado.
+La solución propuesta combinó un portal público de información, funcionalidades administrativas, gestión de transmisiones deportivas en vivo y seguimiento de la ubicación del transporte dentro de un ecosistema digital unificado.
 
 Los principales objetivos fueron:
 
 - Centralizar la información relevante del evento deportivo nacional.
-- Mejorar el acceso a información turística, hoteles y restaurantes.
+- Mejorar el acceso a información turística, de alojamiento y restaurantes.
 - Facilitar la consulta de sedes y disciplinas deportivas.
-- Proporcionar acceso a opciones de reservación de alojamiento.
-- Facilitar la publicación y visualización de transmisiones deportivas en vivo.
-- Proporcionar herramientas administrativas para gestionar la información del evento.
-- Apoyar la coordinación del transporte mediante el rastreo geográfico de los vehículos.
+- Proporcionar acceso a opciones de reservación de hoteles.
+- Apoyar la publicación y visualización de transmisiones deportivas en vivo.
+- Proporcionar herramientas administrativas para la gestión de información del evento.
+- Mejorar la coordinación del transporte mediante el seguimiento geográfico de vehículos.
 
-## Mi rol y responsabilidades
+## Mi Rol y Responsabilidades
 
-**Ramón Torres Barajas — Desarrollador Full Stack y de geolocalización**
+**Ramón Torres Barajas — Desarrollador Full Stack y de Geolocalización**
 
-Participé en el desarrollo colaborativo de la plataforma institucional junto con Mariana Alejandra Anguiano Tirado.
+Participé en el desarrollo Full Stack colaborativo de la plataforma institucional junto con Mariana Alejandra Anguiano Tirado.
 
-Mis responsabilidades incluyeron el desarrollo frontend, desarrollo backend, integración del sistema e implementación de funcionalidades relacionadas con el evento.
+Adicionalmente, fui responsable individualmente del diseño y desarrollo completo del módulo de seguimiento de transporte.
 
-Además de mis contribuciones colaborativas, fui responsable individualmente del desarrollo completo del módulo de localización y rastreo de transporte.
-
-### Contribuciones técnicas colaborativas
+### Contribuciones Técnicas Colaborativas
 
 | Área | Contribuciones |
 | :--- | :--- |
-| Desarrollo frontend | Desarrollo colaborativo del portal público y las interfaces administrativas mediante Next.js. |
-| Desarrollo backend | Implementación colaborativa de los servicios backend mediante NestJS. |
-| Integración de base de datos | Integración de MongoDB para la persistencia de datos de la aplicación. |
+| Desarrollo Frontend | Desarrollo colaborativo del portal público y las interfaces administrativas utilizando Next.js. |
+| Desarrollo Backend | Implementación colaborativa de los servicios backend utilizando NestJS. |
+| Integración de Base de Datos | Integración de MongoDB para la persistencia de datos de la aplicación. |
 | Autenticación | Participación en las funcionalidades de autenticación y gestión de usuarios. |
-| Funcionalidades basadas en roles | Implementación de flujos diferenciados para administración, comunicaciones y localización. |
-| Información del evento | Desarrollo de funcionalidades relacionadas con turismo, alojamiento, restaurantes y patrocinadores. |
-| Información deportiva | Desarrollo de funcionalidades relacionadas con sedes y disciplinas deportivas. |
-| Gestión de transmisiones en vivo | Integración de funcionalidades para transmisiones deportivas en vivo. |
-| Integración del sistema | Integración de los componentes generales de la plataforma. |
+| Funcionalidades por Rol | Implementación de flujos de trabajo diferenciados para administración, comunicaciones y localización. |
+| Información del Evento | Desarrollo de funcionalidades de turismo, alojamiento, restaurantes y patrocinadores. |
+| Información Deportiva | Desarrollo de funcionalidades relacionadas con sedes y disciplinas deportivas. |
+| Gestión de Transmisiones en Vivo | Integración de funcionalidades de transmisión deportiva en vivo. |
+| Integración del Sistema | Integración de los componentes de la plataforma general. |
 
-### Contribuciones técnicas individuales
+### Contribuciones Técnicas Individuales
 
-Las siguientes contribuciones corresponden exclusivamente al módulo de localización y rastreo de transporte.
+Las siguientes contribuciones corresponden exclusivamente al módulo de seguimiento de transporte.
 
-| Área | Contribuciones individuales |
+| Área | Contribuciones Individuales |
 | :--- | :--- |
-| Arquitectura del módulo | Diseño y desarrollo independiente del módulo de localización y rastreo de transporte. |
-| Integración de geolocalización | Implementación de funcionalidades de ubicación geográfica de los vehículos. |
-| Google Maps API | Integración y configuración de los servicios de Google Maps mediante credenciales de API administradas personalmente. |
-| Rastreo vehicular | Visualización de la ubicación de los vehículos durante las actividades de transporte relacionadas con el evento. |
-| Visualización de recorridos | Implementación de la visualización geográfica de rutas y desplazamientos. |
-| Interfaz de localización | Desarrollo de la interfaz cartográfica destinada a los usuarios autorizados del módulo de localización. |
+| Arquitectura del Módulo | Diseño y desarrollo independiente del módulo de seguimiento de transporte. |
+| Integración de Geolocalización | Implementación de funcionalidades de ubicación geográfica de vehículos. |
+| Google Maps API | Integración y configuración de los servicios de Google Maps utilizando credenciales de API gestionadas personalmente. |
+| Seguimiento de Vehículos | Visualización de la ubicación de los vehículos durante las actividades de transporte del evento. |
+| Visualización de Rutas | Implementación de la visualización geográfica de rutas y desplazamientos. |
+| Interfaz de Localización | Desarrollo de la interfaz basada en mapas para usuarios autorizados de localización. |
 
-El módulo de localización y rastreo de transporte representa mi principal contribución técnica independiente dentro de este proyecto.
+## Funcionalidades Principales
 
-## Funcionalidades principales
+### Portal Público de Información del Evento
 
-### Portal público de información del evento
+El portal público proporciona acceso a la siguiente información relacionada con el evento sin requerir autenticación de usuario:
 
-El portal público proporciona acceso a información relacionada con el evento sin requerir autenticación por parte de los visitantes.
-
-Sus principales capacidades incluyen:
-
-- Consulta de información turística y atractivos locales.
-- Consulta de hoteles y opciones de alojamiento.
+- Información turística y de atractivos locales.
+- Información de hoteles y alojamientos.
 - Acceso a opciones de reservación de alojamiento.
-- Consulta de información de restaurantes.
-- Visualización de patrocinadores del evento.
-- Consulta de sedes deportivas.
+- Información de restaurantes.
+- Información de patrocinadores del evento.
+- Información de sedes deportivas.
 - Consulta de disciplinas deportivas.
 - Acceso a las transmisiones deportivas en vivo disponibles.
 
-### Panel administrativo
+### Panel Administrativo
 
-El panel administrativo permite gestionar la información presentada a través de la plataforma institucional.
-
-Sus principales capacidades incluyen:
+El panel administrativo proporciona las siguientes funcionalidades de gestión del evento:
 
 - Acceso administrativo.
 - Gestión de información del evento.
 - Gestión de información turística.
-- Gestión de información de alojamiento y restaurantes.
-- Gestión de patrocinadores.
+- Gestión de información de alojamientos y restaurantes.
+- Gestión de información de patrocinadores.
 - Gestión de sedes y disciplinas deportivas.
-- Administración de usuarios autorizados de la plataforma.
+- Gestión de usuarios autorizados de la plataforma.
 
-### Transmisiones deportivas en vivo
+### Transmisiones Deportivas en Vivo
 
-La plataforma proporciona funcionalidades para que los usuarios autorizados del área de comunicaciones puedan gestionar las transmisiones en vivo asociadas con los encuentros deportivos en desarrollo.
+La plataforma proporciona funcionalidades para que los usuarios autorizados de comunicaciones gestionen las transmisiones en vivo asociadas con los encuentros deportivos en curso.
 
-Los visitantes pueden acceder a las transmisiones disponibles mediante el portal público del evento.
+Los visitantes públicos pueden acceder a las transmisiones disponibles a través del portal del evento.
 
-Esta funcionalidad fue integrada dentro del ecosistema general de información del evento.
 
-### Módulo de localización y rastreo de transporte
+### Módulo de Seguimiento de Transporte
 
 **Desarrollo individual de software — Ramón Torres Barajas**
 
-El módulo de localización y rastreo de transporte fue desarrollado para facilitar la visualización geográfica de los vehículos utilizados durante el evento deportivo nacional.
+El módulo de seguimiento de transporte integra los servicios de Google Maps para visualizar la ubicación geográfica y el desplazamiento de los vehículos utilizados durante el evento deportivo nacional.
 
-El módulo integra servicios de Google Maps para mostrar la ubicación de los vehículos y visualizar sus desplazamientos durante las actividades de transporte.
+Sus principales funcionalidades incluyen:
 
-Sus principales capacidades incluyen:
-
-- Visualización geográfica de los vehículos de transporte.
-- Consulta de la ubicación vehicular mediante mapas interactivos.
-- Visualización de desplazamientos y recorridos.
+- Visualización geográfica de vehículos de transporte.
+- Consulta de la ubicación de vehículos mediante mapas.
+- Visualización de desplazamientos y rutas de vehículos.
 - Procesamiento de coordenadas geográficas.
-- Acceso mediante una interfaz especializada para usuarios del rol de localización.
+- Acceso mediante una interfaz de usuario especializada en localización.
 
-El módulo fue desarrollado de manera independiente como parte de la plataforma institucional.
+## Roles de Usuario y Responsabilidades
 
-Las evidencias seleccionadas de este módulo podrán incorporarse al portafolio, sujetas a los requisitos institucionales de confidencialidad y publicación.
-
-## Roles y responsabilidades de usuario
-
-| Rol | Capacidades principales |
+| Rol | Funcionalidades Principales |
 | :--- | :--- |
 | Administrador | Gestionar la información del evento y las funcionalidades administrativas. |
-| Localización | Consultar la ubicación de los vehículos de transporte y sus recorridos geográficos. |
+| Localización | Consultar la ubicación de los vehículos de transporte y sus rutas geográficas. |
 | Comunicaciones | Gestionar las transmisiones en vivo asociadas con los encuentros deportivos. |
-| Visitante | Consultar la información pública del evento sin necesidad de autenticación. |
+| Visitante Público | Consultar la información pública del evento sin autenticación. |
 
-La plataforma proporciona funcionalidades diferenciadas de acuerdo con las responsabilidades asociadas a cada rol de usuario.
-
-## Tecnologías utilizadas
+## Stack Tecnológico
 
 ### Frontend
 
@@ -198,47 +175,45 @@ La plataforma proporciona funcionalidades diferenciadas de acuerdo con las respo
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square)
 
-### Base de datos
+### Base de Datos
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-### Tecnologías de autenticación y seguridad
+### Tecnologías de Autenticación y Seguridad
 
 ![bcrypt](https://img.shields.io/badge/bcrypt-475569?style=flat-square)
 ![Crypto](https://img.shields.io/badge/Crypto-475569?style=flat-square)
 
-### Geolocalización y servicios cartográficos
+### Geolocalización y Cartografía
 
 ![Google Maps](https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
-![Geolocalización](https://img.shields.io/badge/Geolocalización-0891B2?style=flat-square)
-![Rastreo vehicular](https://img.shields.io/badge/Rastreo_vehicular-2563EB?style=flat-square)
+![Geolocalización](https://img.shields.io/badge/Geolocalizaci%C3%B3n-0891B2?style=flat-square)
+![Seguimiento de vehículos](https://img.shields.io/badge/Seguimiento_de_Veh%C3%ADculos-2563EB?style=flat-square)
 
-### Infraestructura y herramientas de desarrollo
+### Infraestructura y Herramientas de Desarrollo
 
-![Servidor institucional](https://img.shields.io/badge/Servidor_institucional-TecNM_Colima-1B396A?style=flat-square)
+![Servidor institucional](https://img.shields.io/badge/Servidor_Institucional-TecNM_Colima-1B396A?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Arquitectura del sistema
+## Arquitectura del Sistema
 
-La plataforma sigue una arquitectura cliente-servidor que integra interfaces públicas de información, funcionalidades administrativas, servicios backend y persistencia de datos.
-
-El módulo de localización y rastreo de transporte complementa la plataforma institucional mediante la integración de servicios cartográficos externos.
+La plataforma sigue una arquitectura cliente-servidor que integra interfaces públicas y administrativas, servicios backend y persistencia en base de datos, complementada por un módulo de seguimiento de transporte que utiliza servicios cartográficos externos.
 
 El siguiente diagrama representa una visión conceptual de alto nivel del sistema.
 
 ```mermaid
 flowchart TD
-    PUBLIC["Visitantes"]
+    PUBLIC["Visitantes públicos"]
     ADMIN["Administradores"]
     COMM["Usuarios de comunicaciones"]
-    LOC["Usuarios de localizacion"]
+    LOC["Usuarios de localización"]
 
-    FRONT["Plataforma web - Next.js"]
-    BACK["Backend - NestJS"]
+    FRONT["Plataforma web Next.js"]
+    BACK["Backend NestJS"]
     DB[(MongoDB)]
 
-    TRACK["Modulo de localizacion y rastreo"]
+    TRACK["Módulo de seguimiento de transporte"]
     MAPS["Google Maps API"]
 
     PUBLIC --> FRONT
@@ -254,20 +229,20 @@ flowchart TD
     TRACK -.- FRONT
 ```
 
-Este diagrama excluye intencionalmente los detalles internos de infraestructura, endpoints privados y configuraciones institucionales confidenciales.
+Este diagrama excluye intencionalmente detalles de infraestructura interna, endpoints privados y configuraciones institucionales confidenciales.
 
-## Arquitectura del módulo de localización
+## Arquitectura de Seguimiento de Transporte
 
-El módulo de localización y rastreo de transporte integra información de ubicación geográfica con una interfaz de visualización cartográfica.
+El módulo de seguimiento de transporte integra información de ubicación geográfica con una interfaz de visualización basada en mapas.
 
 ```mermaid
 flowchart TD
-    VEHICLE["Vehiculo de transporte"]
-    LOCATION["Datos de ubicacion geografica"]
-    TRACKING["Modulo de localizacion y rastreo"]
+    VEHICLE["Vehículo de transporte"]
+    LOCATION["Datos de ubicación geográfica"]
+    TRACKING["Módulo de seguimiento de transporte"]
     MAPS["Servicios de Google Maps"]
-    VIEW["Visualizacion de mapa y recorridos"]
-    USER["Usuario autorizado de localizacion"]
+    VIEW["Visualización de mapas y rutas"]
+    USER["Usuario autorizado de localización"]
 
     VEHICLE --> LOCATION
     LOCATION --> TRACKING
@@ -276,9 +251,9 @@ flowchart TD
     USER --> VIEW
 ```
 
-El diagrama ilustra el flujo conceptual de información sin exponer detalles internos de implementación, endpoints de rastreo, credenciales de API ni configuraciones institucionales de seguridad.
+El diagrama ilustra el flujo conceptual de datos sin exponer detalles internos de implementación, endpoints de seguimiento, credenciales de API ni configuraciones de seguridad institucional.
 
-## Infraestructura de despliegue
+## Infraestructura de Despliegue
 
 La plataforma fue desplegada utilizando infraestructura institucional proporcionada por el TecNM Colima.
 
@@ -290,48 +265,38 @@ La plataforma fue desplegada utilizando infraestructura institucional proporcion
 | Servicios cartográficos | Google Maps API |
 | Infraestructura de despliegue | Servidor institucional del TecNM Colima |
 
-**Estado del despliegue:** Anteriormente desplegado — Evento finalizado.
+**Estado del despliegue:** Desplegado anteriormente — Actualmente inactivo tras la conclusión del evento.
 
-El despliegue original de la plataforma ya no se encuentra activo debido a la conclusión del evento deportivo nacional.
+Las direcciones de servidores institucionales, credenciales de acceso, configuraciones de red y otros detalles operativos de infraestructura se excluyen intencionalmente de esta documentación.
 
-Las direcciones de los servidores institucionales, credenciales de acceso, configuraciones de red y demás detalles operativos de infraestructura se excluyen intencionalmente de esta documentación.
-
-## Créditos de desarrollo y del proyecto
+## Créditos de Desarrollo y del Proyecto
 
 | Colaborador | Responsabilidad |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Desarrollo colaborativo de la plataforma institucional general y desarrollo independiente del módulo completo de localización y rastreo de transporte. |
+| **Ramón Torres Barajas** | Desarrollo colaborativo de la plataforma institucional general y desarrollo independiente del módulo completo de seguimiento de transporte. |
 | Mariana Alejandra Anguiano Tirado | Desarrollo colaborativo de la plataforma institucional general. |
 
-La plataforma general representa un trabajo colaborativo de ingeniería de software.
+## Código Fuente
 
-El módulo de localización y rastreo de transporte representa una contribución individual de desarrollo de software realizada por Ramón Torres Barajas.
-
-## Código fuente
-
-Los repositorios originales del código fuente se mantienen dentro de la organización de GitHub del TecNM Colima.
+Los repositorios originales del código fuente se mantienen dentro de la organización TecNM Colima en GitHub.
 
 | Repositorio | Descripción |
 | :--- | :--- |
-| [Frontend institucional](https://github.com/tecnm-colima/www-deportivo-2026-front) | Frontend de la plataforma del evento deportivo nacional desarrollado mediante Next.js. |
-| [Backend institucional](https://github.com/tecnm-colima/www-deportivo-2026-back) | Servicios backend de la plataforma del evento deportivo nacional desarrollados mediante NestJS. |
+| [Frontend Institucional](https://github.com/tecnm-colima/www-deportivo-2026-front) | Frontend en Next.js de la plataforma del evento deportivo nacional. |
+| [Backend Institucional](https://github.com/tecnm-colima/www-deportivo-2026-back) | Servicios backend en NestJS de la plataforma del evento deportivo nacional. |
 
-La propiedad de los repositorios y sus permisos de acceso son administrados por la institución.
+La propiedad de los repositorios y los permisos de acceso son gestionados por la institución.
 
-Este portafolio no reproduce ni redistribuye el código fuente institucional.
+Este portafolio no reproduce ni redistribuye código fuente institucional.
 
-## Evidencia de contribuciones en GitHub
+## Evidencia de Contribuciones en GitHub
 
-Las siguientes evidencias documentan mis contribuciones
-individuales de desarrollo de software en los repositorios
-institucionales del frontend y backend del Nacional
-Deportivo TecNM 2026.
+La siguiente evidencia documenta mis contribuciones a los
+repositorios institucionales de frontend y backend, incluyendo
+el desarrollo colaborativo de la plataforma y el desarrollo
+independiente del módulo de seguimiento de transporte.
 
-Estas contribuciones incluyen actividades de desarrollo
-colaborativo y desarrollo independiente relacionado con
-el módulo de localización y rastreo de transporte.
-
-### Contribuciones frontend — Next.js
+### Contribuciones Frontend — Next.js
 
 <details>
 <summary><strong>Ver historial de contribuciones frontend</strong></summary>
@@ -348,9 +313,9 @@ el módulo de localización y rastreo de transporte.
 
 </details>
 
-[Consultar historial de commits del frontend](https://github.com/tecnm-colima/www-deportivo-2026-front/commits?author=Torresszz)
+[Ver historial de commits frontend](https://github.com/tecnm-colima/www-deportivo-2026-front/commits?author=Torresszz)
 
-### Contribuciones backend — NestJS
+### Contribuciones Backend — NestJS
 
 <details>
 <summary><strong>Ver historial de contribuciones backend</strong></summary>
@@ -364,96 +329,78 @@ el módulo de localización y rastreo de transporte.
 
 </details>
 
-[Consultar historial de commits del backend](https://github.com/tecnm-colima/www-deportivo-2026-back/commits?author=Torresszz)
+[Ver historial de commits backend](https://github.com/tecnm-colima/www-deportivo-2026-back/commits?author=Torresszz)
 
-### Alcance de las evidencias y acceso institucional
+## Participación Institucional y Académica
 
-El historial de contribuciones se presenta exclusivamente
-para documentar mi participación profesional y técnica
-en el proyecto.
+El proyecto fue desarrollado dentro de un contexto institucional y académico para apoyar el Nacional Deportivo TecNM 2026 celebrado en Colima, México.
 
-La plataforma general fue desarrollada colaborativamente
-con Mariana Alejandra Anguiano Tirado, mientras que el
-módulo de localización y rastreo de transporte fue
-desarrollado individualmente por mí.
+La participación en el Nacional Deportivo TecNM 2026 proporcionó
+experiencia práctica en desarrollo de software institucional,
+ingeniería colaborativa e integración de soluciones digitales
+para apoyar la organización de un evento deportivo nacional.
 
-El acceso a los repositorios originales está sujeto
-a los permisos institucionales correspondientes.
+## Documentación y Evidencias del Proyecto
 
-En esta sección no se reproduce código fuente institucional
-confidencial ni configuraciones privadas del sistema.
+La siguiente documentación respalda mis contribuciones técnicas
+y mi participación institucional en el Nacional Deportivo TecNM 2026.
 
-## Participación institucional y académica
-
-El proyecto fue desarrollado dentro de un contexto institucional y académico para apoyar el Nacional Deportivo TecNM 2026, realizado en Colima, México.
-
-La participación en este proyecto proporcionó experiencia práctica en desarrollo colaborativo de software, sistemas institucionales, aplicaciones orientadas a eventos, servicios cartográficos en la nube y rastreo de transporte.
-
-El reconocimiento formal de participación se encuentra pendiente y podrá incorporarse a este portafolio cuando esté disponible.
-
-## Documentación y evidencias
-
-Esta sección del portafolio documenta el alcance general
-de la plataforma institucional, su arquitectura tecnológica
-y mis contribuciones técnicas individuales y colaborativas.
-
-### Evidencias disponibles
+### Evidencias Disponibles
 
 - [Evidencia de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
-- Manual de usuario del módulo de localización y rastreo de transporte.
-- Diagramas de arquitectura del sistema.
-- Diagrama de arquitectura del módulo de localización.
-- Repositorios institucionales originales de código fuente.
+- [Manual de usuario del módulo de seguimiento de transporte](#módulo-de-seguimiento-de-transporte--manual-de-usuario).
+- [Arquitectura del sistema](#arquitectura-del-sistema).
+- [Arquitectura de seguimiento de transporte](#arquitectura-de-seguimiento-de-transporte).
+- [Infraestructura de despliegue](#infraestructura-de-despliegue).
+- [Participación institucional y académica](#participación-institucional-y-académica).
+- [Repositorios originales de código fuente institucional](#código-fuente).
 
-### Módulo de localización y rastreo de transporte — Manual de usuario
+### Módulo de Seguimiento de Transporte — Manual de Usuario
 
-El siguiente documento proporciona información orientada
-al usuario del módulo de localización y rastreo de transporte,
-diseñado y desarrollado individualmente por Ramón Torres Barajas.
+El siguiente manual de usuario proporciona evidencia documental de
+mi desarrollo independiente del módulo de seguimiento de transporte.
 
 | Documento | Autoría | Formato | Acceso |
 | :--- | :--- | :---: | :---: |
-| Manual de usuario del módulo de localización | Ramón Torres Barajas | PDF | [Consultar documento](./assets/documentation/transportation-tracking-user-manual.pdf) |
+| Manual de Usuario de Seguimiento de Transporte | Ramón Torres Barajas | PDF | [Ver documento](./assets/documentation/transportation-tracking-user-manual.pdf) |
 
-[![Consultar manual](https://img.shields.io/badge/Consultar-Manual_de_usuario-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/transportation-tracking-user-manual.pdf)
+[![Ver Manual de Usuario](https://img.shields.io/badge/Ver-Manual_de_Usuario-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/transportation-tracking-user-manual.pdf)
 
-El manual constituye una evidencia documental de mi
-contribución individual de desarrollo dentro de la
-plataforma institucional.
+### Reconocimiento Institucional
 
-### Reconocimiento institucional
+El reconocimiento institucional formal está pendiente y se
+incorporará a este portafolio cuando esté disponible.
 
-El reconocimiento institucional formal se encuentra pendiente
-y será incorporado al portafolio cuando esté disponible.
-
-### Alcance de las evidencias
+### Alcance de las Evidencias
 
 Las evidencias visuales y documentales de la plataforma
-institucional general desarrollada colaborativamente
-se excluyen intencionalmente.
+institucional general desarrollada colaborativamente se
+excluyen intencionalmente.
 
-El manual de usuario publicado corresponde exclusivamente
-al módulo de localización y rastreo de transporte que
-desarrollé individualmente.
+Las evidencias publicadas se limitan a mi historial de contribuciones
+en GitHub y al manual de usuario de mi módulo de seguimiento de
+transporte desarrollado de manera independiente.
 
-Las evidencias de contribuciones en GitHub documentan
-mi participación en las actividades de desarrollo
-colaborativo e individual.
+Todos los materiales publicados permanecen sujetos a los permisos
+institucionales aplicables.
 
-Todos los materiales publicados están sujetos a los
-permisos institucionales correspondientes.
+## Propiedad Intelectual y Confidencialidad Institucional
 
-## Propiedad intelectual y confidencialidad institucional
+Nacional Deportivo TecNM 2026 es un proyecto de software institucional
+colaborativo con un módulo de seguimiento de transporte desarrollado
+de manera independiente.
 
-Nacional Deportivo TecNM 2026 fue desarrollado como un proyecto institucional y académico colaborativo.
+Este portafolio reconoce las respectivas contribuciones al desarrollo
+sin reivindicar la propiedad irrestricta de los activos de software
+institucional.
 
-Esta sección del portafolio reconoce la coautoría de la plataforma general y distingue el módulo de localización y rastreo de transporte que desarrollé individualmente.
+El código fuente confidencial, las interfaces administrativas, la información
+personal, las credenciales de API, las configuraciones privadas de infraestructura
+y otra información institucional sensible no se reproducen en este portafolio.
 
-Los repositorios institucionales originales permanecen bajo sus respectivas condiciones de propiedad y acceso.
-
-El código fuente confidencial, las interfaces administrativas, la información personal, las credenciales de API, las configuraciones privadas de infraestructura y demás información institucional sensible no se reproducen en este portafolio.
-
-La autoría individual del módulo de localización y rastreo de transporte no implica autorización para divulgar información institucional confidencial ni derechos de propiedad irrestrictos sobre el sistema institucional.
+La autoría individual no implica autorización para divulgar información
+institucional confidencial. Todos los materiales publicados permanecen
+sujetos a las condiciones de propiedad y acceso correspondientes.
 
 ---
 
@@ -463,6 +410,6 @@ La autoría individual del módulo de localización y rastreo de transporte no i
 
 Documentado por Ramón Torres Barajas
 
-[Portafolio profesional](../../../README.es.md)
+[Portafolio Profesional](../../../README.es.md)
 
 </div>

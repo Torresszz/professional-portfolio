@@ -28,12 +28,6 @@ The platform was designed to provide participants, visitors and event organizers
 
 The system also incorporated a dedicated transportation tracking module designed to visualize the geographic location and movement of vehicles used during the event.
 
-The general platform was developed collaboratively by Ramón Torres Barajas and Mariana Alejandra Anguiano Tirado.
-
-The transportation tracking module was independently designed and developed by Ramón Torres Barajas.
-
-Development took place between March 10 and October 16, 2026.
-
 ## Project Information
 
 | Field | Details |
@@ -80,11 +74,9 @@ The main objectives were:
 
 **Ramón Torres Barajas — Full Stack & Geolocation Developer**
 
-I participated in the collaborative development of the institutional platform alongside Mariana Alejandra Anguiano Tirado.
+I participated in the collaborative full-stack development of the institutional platform alongside Mariana Alejandra Anguiano Tirado.
 
-My responsibilities included frontend development, backend development, system integration and the implementation of event-related functionality.
-
-In addition to my collaborative contributions, I was individually responsible for the complete development of the transportation tracking module.
+Additionally, I was individually responsible for the complete design and development of the transportation tracking module.
 
 ### Collaborative Technical Contributions
 
@@ -113,15 +105,11 @@ The following contributions correspond exclusively to the transportation trackin
 | Route Visualization | Implementation of geographic route and movement visualization. |
 | Location Interface | Development of the map-based interface for authorized location users. |
 
-The transportation tracking module represents my primary independent technical contribution to this project.
-
 ## Main Features
 
 ### Public Event Information Portal
 
-The public portal provides access to event-related information without requiring user authentication.
-
-Main capabilities include:
+The public portal provides access to the following event-related information without requiring user authentication:
 
 - Tourism and local attraction information.
 - Hotel and accommodation information.
@@ -134,9 +122,7 @@ Main capabilities include:
 
 ### Administrative Dashboard
 
-The administrative dashboard supports the management of information displayed throughout the institutional platform.
-
-Its main capabilities include:
+The administrative dashboard provides the following event management capabilities:
 
 - Administrative access.
 - Event information management.
@@ -152,15 +138,12 @@ The platform provides functionality for authorized communications users to manag
 
 Public visitors can access available broadcasts through the event portal.
 
-This functionality was integrated into the general event information ecosystem.
 
 ### Transportation Tracking Module
 
 **Individual software development — Ramón Torres Barajas**
 
-The transportation tracking module was developed to support the geographic visualization of vehicles used during the national sports event.
-
-The module integrates Google Maps services to display vehicle locations and visualize their movement during transportation activities.
+The transportation tracking module integrates Google Maps services to visualize the geographic location and movement of vehicles used during the national sports event.
 
 Main capabilities include:
 
@@ -170,10 +153,6 @@ Main capabilities include:
 - Geographic coordinate processing.
 - Access through a dedicated location user interface.
 
-The module was developed independently as part of the institutional platform.
-
-Selected evidence of this module may be included in this portfolio, subject to institutional confidentiality and publication requirements.
-
 ## User Roles & Responsibilities
 
 | Role | Main Capabilities |
@@ -182,8 +161,6 @@ Selected evidence of this module may be included in this portfolio, subject to i
 | Location | Consult transportation vehicle locations and geographic routes. |
 | Communications | Manage live broadcasts associated with sports matches. |
 | Public Visitor | Consult publicly available event information without authentication. |
-
-The platform provides differentiated functionality according to the responsibilities associated with each user role.
 
 ## Technical Stack
 
@@ -221,9 +198,7 @@ The platform provides differentiated functionality according to the responsibili
 
 ## System Architecture
 
-The platform follows a client-server architecture integrating public information interfaces, administrative functionality, backend services and database persistence.
-
-The transportation tracking module complements the institutional platform through the integration of external mapping services.
+The platform follows a client-server architecture integrating public and administrative interfaces, backend services and database persistence, complemented by a transportation tracking module that uses external mapping services.
 
 The following diagram represents a high-level conceptual overview of the system.
 
@@ -290,9 +265,7 @@ The platform was deployed using institutional infrastructure provided by TecNM C
 | Mapping services | Google Maps API |
 | Deployment infrastructure | TecNM Colima institutional server |
 
-**Deployment status:** Previously deployed — Event concluded.
-
-The original event deployment is no longer active following the conclusion of the national sports event.
+**Deployment status:** Previously deployed — Currently inactive following the conclusion of the event.
 
 Institutional server addresses, access credentials, network configurations and other operational infrastructure details are intentionally excluded from this documentation.
 
@@ -302,10 +275,6 @@ Institutional server addresses, access credentials, network configurations and o
 | :--- | :--- |
 | **Ramón Torres Barajas** | Collaborative development of the general institutional platform and independent development of the complete transportation tracking module. |
 | Mariana Alejandra Anguiano Tirado | Collaborative development of the general institutional platform. |
-
-The general platform represents collaborative software engineering work.
-
-The transportation tracking module represents an individual software development contribution by Ramón Torres Barajas.
 
 ## Source Code
 
@@ -322,13 +291,10 @@ This portfolio does not reproduce or redistribute institutional source code.
 
 ## GitHub Contribution Evidence
 
-The following evidence documents my individual software
-development contributions to the institutional frontend
-and backend repositories of Nacional Deportivo TecNM 2026.
-
-These contributions include collaborative development
-activities and independent development associated with
-the transportation tracking module.
+The following evidence documents my contributions to the
+institutional frontend and backend repositories, including
+collaborative platform development and independent development
+of the transportation tracking module.
 
 ### Frontend Contributions — Next.js
 
@@ -365,58 +331,40 @@ the transportation tracking module.
 
 [View backend commit history](https://github.com/tecnm-colima/www-deportivo-2026-back/commits?author=Torresszz)
 
-### Evidence Scope & Institutional Access
-
-The contribution history is presented exclusively to
-document my professional and technical participation
-in the project.
-
-The general platform was developed collaboratively with
-Mariana Alejandra Anguiano Tirado, while the transportation
-tracking module was independently developed by me.
-
-Access to the original repositories is subject to
-institutional permissions.
-
-No confidential institutional source code or private
-system configurations are reproduced in this section.
-
 ## Institutional & Academic Participation
 
 The project was developed within an institutional and academic context to support the Nacional Deportivo TecNM 2026 hosted in Colima, Mexico.
 
-Participation in this project provided practical experience in collaborative software development, institutional systems, event-related applications, cloud-based mapping services and transportation tracking.
-
-Formal participation recognition is pending and may be incorporated into this portfolio when available.
+Participation in Nacional Deportivo TecNM 2026 provided
+practical experience in institutional software development,
+collaborative engineering and the integration of digital
+solutions to support the organization of a national sports event.
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the general scope of the
-institutional platform, its technological architecture,
-and my individual and collaborative technical contributions.
+The following documentation supports my technical contributions
+and institutional participation in Nacional Deportivo TecNM 2026.
 
 ### Available Evidence
 
 - [GitHub contribution evidence](#github-contribution-evidence).
-- Transportation tracking module user manual.
-- System architecture diagrams.
-- Transportation tracking architecture diagram.
-- Original institutional source code repositories.
+- [Transportation tracking module user manual](#transportation-tracking-module--user-manual).
+- [System architecture](#system-architecture).
+- [Transportation tracking architecture](#transportation-tracking-architecture).
+- [Deployment infrastructure](#deployment-infrastructure).
+- [Institutional and academic participation](#institutional--academic-participation).
+- [Original institutional source code repositories](#source-code).
 
 ### Transportation Tracking Module — User Manual
 
-The following document provides user-oriented documentation
-for the transportation tracking module, which was independently
-designed and developed by Ramón Torres Barajas.
+The following user manual provides documentary evidence of
+my independent development of the transportation tracking module.
 
 | Document | Authorship | Format | Access |
 | :--- | :--- | :---: | :---: |
 | Transportation Tracking User Manual | Ramón Torres Barajas | PDF | [View document](./assets/documentation/transportation-tracking-user-manual.pdf) |
 
 [![View User Manual](https://img.shields.io/badge/View-User_Manual-1B396A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/documentation/transportation-tracking-user-manual.pdf)
-
-The manual serves as documentary evidence of my individual
-development contribution to the institutional platform.
 
 ### Institutional Recognition
 
@@ -429,26 +377,31 @@ Visual and documentary evidence of the collaboratively
 developed general institutional platform is intentionally
 excluded.
 
-The published user manual corresponds exclusively to my
-independently developed transportation tracking module.
-
-GitHub contribution evidence documents my participation
-in both collaborative and individual development activities.
+Published evidence is limited to my GitHub contribution
+history and the user manual of my independently developed
+transportation tracking module.
 
 All published materials remain subject to applicable
 institutional permissions.
 
 ## Intellectual Property & Institutional Confidentiality
 
-Nacional Deportivo TecNM 2026 was developed as an institutional and collaborative academic project.
+Nacional Deportivo TecNM 2026 is a collaborative institutional
+software project with an independently developed transportation
+tracking module.
 
-This portfolio entry acknowledges the collaborative authorship of the general platform and distinguishes my independently developed transportation tracking module.
+This portfolio acknowledges the respective development
+contributions without claiming unrestricted ownership of
+institutional software assets.
 
-The original institutional repositories remain under their respective ownership and access conditions.
+Confidential source code, administrative interfaces, personal
+information, API credentials, private infrastructure
+configurations and other sensitive institutional information
+are not reproduced in this portfolio.
 
-Confidential source code, administrative interfaces, personal information, API credentials, private infrastructure configurations and other sensitive institutional information are not reproduced in this portfolio.
-
-Individual authorship of the transportation tracking module does not imply authorization to disclose confidential institutional information or unrestricted ownership of the institutional system.
+Individual authorship does not imply authorization to disclose
+confidential institutional information. All published materials
+remain subject to the corresponding ownership and access conditions.
 
 ---
 
