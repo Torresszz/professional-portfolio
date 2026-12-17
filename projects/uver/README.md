@@ -218,6 +218,71 @@ Main capabilities include:
 
 The platform provides differentiated interfaces and workflows according to the responsibilities associated with each user role.
 
+
+## Application Screenshots
+
+The following screenshots showcase the original application
+interfaces and implemented functionality of Uver (RouteMate)
+during its academic development.
+
+### Authentication & Registration
+
+| Login | Passenger Registration | Driver Registration |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/01-login.png" width="220"/> | <img src="./assets/screenshots/02-passenger-register.png" width="220"/> | <img src="./assets/screenshots/03-driver-register.png" width="220"/> |
+
+### Passenger Application
+
+| Home Screen | Available Rides | Ride Search |
+| :---: | :---: | :---: |
+| <img src="./assets/screenshots/04-home.png" width="220"/> | <img src="./assets/screenshots/05-available-rides.png" width="220"/> | <img src="./assets/screenshots/06-ride-search.png" width="220"/> |
+
+| Interactive Map | Seat Reservation |
+| :---: | :---: |
+| <img src="./assets/screenshots/07-map-exploration.png" width="220"/> | <img src="./assets/screenshots/08-seat-reservation.png" width="220"/> |
+
+### Driver Application
+
+| Ride Publication | Passenger Request Management |
+| :---: | :---: |
+| <img src="./assets/screenshots/09-publish-ride.png" width="220"/> | <img src="./assets/screenshots/10-ride-requests.png" width="220"/> |
+
+### Administrative Dashboard
+
+#### Administrative Login
+
+<p align="center">
+  <img src="./assets/screenshots/11-admin-login.png" width="800"/>
+</p>
+
+#### Platform Overview
+
+<p align="center">
+  <img src="./assets/screenshots/12-admin-dashboard.png" width="800"/>
+</p>
+
+#### Driver Management
+
+<p align="center">
+  <img src="./assets/screenshots/13-driver-management.png" width="800"/>
+</p>
+
+#### Passenger Management
+
+<p align="center">
+  <img src="./assets/screenshots/14-passenger-management.png" width="800"/>
+</p>
+
+#### Active Ride Monitoring
+
+<p align="center">
+  <img src="./assets/screenshots/15-active-rides.png" width="800"/>
+</p>
+
+The screenshots were extracted from the original academic
+project presentation. Visible personal information has
+been redacted to protect user privacy.
+
 ## Technical Stack
 
 ### Frontend & Mobile Development
@@ -464,6 +529,33 @@ The source code of Uver is maintained in the following public GitHub repository:
 
 The repository retains the original Uver project name, while the application interfaces use the RouteMate brand.
 
+## GitHub Contribution Evidence
+
+The complete software implementation of Uver (RouteMate)
+was developed individually by Ramón Torres Barajas.
+
+The following evidence documents my individual contributions
+through the GitHub commit history of the project.
+
+<details>
+<summary><strong>View GitHub contribution history</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-commit-history.png" width="900"/>
+  <img src="./assets/contributions/02-commit-history.png" width="900"/>
+  <img src="./assets/contributions/03-commit-history.png" width="900"/>
+</p>
+
+</details>
+
+The original repository is publicly available for source
+code and contribution history consultation.
+
+- [View source code repository](https://github.com/Torresszz/uver)
+- [View individual commit history](https://github.com/Torresszz/uver/commits/main/?author=Torresszz)
+
 ## Academic Participation
 
 Uver was developed between May and June 2026 as an academic software development project focused on mobility challenges in Colima, Mexico.
@@ -474,16 +566,30 @@ Available academic presentation materials document the proposed solution and imp
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the application architecture, implemented functionality, technological infrastructure and individual technical contributions associated with Uver.
+This portfolio entry documents the application architecture,
+implemented functionality, technological infrastructure
+and individual technical contributions associated with
+Uver (RouteMate).
 
-Additional project evidence will include:
+### Available Evidence
 
-- Application visual identity.
-- Passenger interface screenshots.
-- Driver interface screenshots.
-- Administrative dashboard screenshots.
-- GitHub contribution history.
-- Selected academic presentation evidence, where applicable.
+- Project visual identity.
+- [Application screenshots](#application-screenshots).
+- [GitHub contribution evidence](#github-contribution-evidence).
+- [Project validation](#project-validation).
+- System architecture and application workflow diagrams.
+- Conceptual data model.
+- Cloud deployment architecture.
+- Public source code repository.
+
+### Visual Identity Note
+
+The logo displayed in this portfolio was created with
+AI assistance after the original development period,
+as a new visual identity proposal for Uver (RouteMate).
+
+The application screenshots preserve the original
+interface design.
 
 ## Intellectual Property & Privacy
 
