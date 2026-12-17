@@ -1,17 +1,17 @@
 
 <div align="center">
 
-<img src="./assets/logo.png" alt="Despega Logo" width="220"/>
+<img src="./assets/logo.png" alt="Logotipo de Despega" width="220"/>
 
 # Despega
 
-### Plataforma de simulación de entrevistas laborales y preparación profesional mediante inteligencia artificial
+### Plataforma de simulación de entrevistas laborales y preparación profesional impulsada por IA
 
 ![Estado](https://img.shields.io/badge/Estado-Prototipo_funcional-2EA44F?style=flat-square)
 ![Tipo](https://img.shields.io/badge/Proyecto-Colaborativo-2563EB?style=flat-square)
-![Año](https://img.shields.io/badge/Año-2026-64748B?style=flat-square)
-![Categoría](https://img.shields.io/badge/Categoría-Inteligencia_Artificial-7C3AED?style=flat-square)
-![TRL](https://img.shields.io/badge/Madurez_tecnológica-TRL_4-0891B2?style=flat-square)
+![Año](https://img.shields.io/badge/A%C3%B1o-2026-64748B?style=flat-square)
+![Categoría](https://img.shields.io/badge/Categor%C3%ADa-Inteligencia_artificial-7C3AED?style=flat-square)
+![TRL](https://img.shields.io/badge/Madurez_tecnol%C3%B3gica-TRL_4-0891B2?style=flat-square)
 ![Despliegue](https://img.shields.io/badge/Despliegue-Local-64748B?style=flat-square)
 
 [English](./README.md) | **Español**
@@ -24,13 +24,9 @@
 
 ## Descripción general del proyecto
 
-Despega es una plataforma web basada en inteligencia artificial, diseñada para simular entrevistas laborales y ayudar a los candidatos a mejorar su comunicación profesional y desempeño durante los procesos de selección.
+Despega es una plataforma web impulsada por inteligencia artificial diseñada para simular entrevistas laborales y ayudar a los candidatos a mejorar su comunicación profesional y desempeño en entrevistas.
 
-La plataforma integra inteligencia artificial generativa, simulación contextual de entrevistas, interacción mediante voz, evaluación automatizada de respuestas y retroalimentación personalizada.
-
-Despega fue desarrollado en diciembre de 2026 como proyecto académico de la asignatura de Inteligencia Artificial del Instituto Tecnológico de Colima (TecNM).
-
-El proyecto fue desarrollado de manera colaborativa, con responsabilidad individual sobre la implementación completa del software.
+La plataforma integra inteligencia artificial generativa, simulación contextual de entrevistas, interacción por voz, evaluación automatizada de respuestas y retroalimentación personalizada.
 
 ## Información del proyecto
 
@@ -38,11 +34,11 @@ El proyecto fue desarrollado de manera colaborativa, con responsabilidad individ
 | :--- | :--- |
 | Tipo de proyecto | Proyecto académico colaborativo |
 | Desarrollo de software | Individual |
-| Categoría | Inteligencia Artificial / CareerTech |
+| Categoría | Inteligencia artificial / CareerTech |
 | Periodo de desarrollo | Diciembre de 2026 |
 | Institución | Instituto Tecnológico de Colima (TecNM) |
-| Asignatura | Inteligencia Artificial |
-| Rol principal | Desarrollador Full Stack e integración de IA |
+| Asignatura | Inteligencia artificial |
+| Rol principal | Desarrollador Full Stack e integrador de IA |
 | Estado del desarrollo | Prototipo funcional |
 | Madurez tecnológica | TRL 4 — Evaluación del equipo |
 | Plataforma | Aplicación web |
@@ -53,97 +49,95 @@ El proyecto fue desarrollado de manera colaborativa, con responsabilidad individ
 
 ## Problemática y solución propuesta
 
-Las personas que buscan empleo frecuentemente enfrentan dificultades durante los procesos de selección debido a la falta de experiencia en entrevistas, el nerviosismo y la insuficiente retroalimentación por parte de los empleadores.
+Las personas que buscan empleo suelen enfrentar dificultades durante los procesos de reclutamiento debido a su limitada experiencia en entrevistas, nerviosismo y retroalimentación insuficiente por parte de los empleadores.
 
-Los métodos tradicionales de preparación para entrevistas pueden requerir la asistencia de otras personas o el acceso a servicios especializados de asesoría.
+Los métodos tradicionales de preparación para entrevistas pueden requerir ayuda de otras personas o acceso a servicios especializados de asesoría.
 
-Despega aborda estas problemáticas mediante una plataforma de simulación interactiva que genera preguntas personalizadas, evalúa las respuestas de los candidatos y proporciona recomendaciones estructuradas.
+Despega aborda estos desafíos mediante una plataforma de simulación interactiva que genera preguntas personalizadas, evalúa las respuestas de los candidatos y proporciona recomendaciones estructuradas.
 
 La plataforma permite practicar repetidamente, adaptar las entrevistas a oportunidades laborales específicas y monitorear el progreso a lo largo del tiempo.
 
 ## Mi rol y responsabilidades
 
-**Ramón Torres Barajas — Desarrollador Full Stack e integración de IA**
+**Ramón Torres Barajas — Desarrollador Full Stack e integrador de IA**
 
-Fui responsable del desarrollo completo del software de Despega, incluyendo la arquitectura del sistema, desarrollo frontend, desarrollo backend, integración de inteligencia artificial, implementación de la base de datos y pruebas funcionales.
+Fui responsable de la implementación completa del software de Despega, desde el diseño inicial del sistema hasta la integración de inteligencia artificial y la validación funcional.
 
 ### Contribuciones técnicas individuales
 
 | Área | Contribuciones |
 | :--- | :--- |
 | Arquitectura de software | Diseño e implementación de una arquitectura cliente-servidor de tres capas. |
-| Desarrollo frontend | Desarrollo completo de la interfaz web mediante React y Vite. |
+| Desarrollo frontend | Desarrollo de la interfaz web completa mediante React y Vite. |
 | Desarrollo backend | Diseño e implementación de la API REST mediante Python y FastAPI. |
-| Integración de IA | Integración de Google Gemini para la simulación de entrevistas y evaluación automatizada. |
+| Integración de IA | Integración de Google Gemini para la simulación de entrevistas y la evaluación automatizada. |
 | Ingeniería de prompts | Diseño de instrucciones que definen el comportamiento del entrevistador, las reglas de conversación y los criterios de evaluación. |
-| Gestión del contexto | Integración de perfiles de candidatos, currículums, descripciones de vacantes e historial de conversación en las solicitudes de IA. |
-| Salidas estructuradas | Procesamiento y validación de respuestas JSON generadas por la inteligencia artificial. |
-| Interacción mediante voz | Implementación del reconocimiento y síntesis de voz mediante Web Speech API. |
-| Procesamiento de documentos | Implementación de la extracción de texto de currículums PDF mediante pypdf. |
+| Gestión del contexto | Integración de perfiles de candidatos, currículums, descripciones de vacantes e historial de conversación en las solicitudes a la IA. |
+| Salidas estructuradas | Procesamiento y validación de respuestas JSON generadas por IA. |
+| Interacción por voz | Implementación del reconocimiento y la síntesis de voz mediante Web Speech API. |
+| Procesamiento de documentos | Implementación de la extracción de texto de currículums en PDF mediante pypdf. |
 | Base de datos | Diseño e implementación de la persistencia de entrevistas y respuestas mediante SQLite y SQLAlchemy. |
 | Visualización de datos | Desarrollo de indicadores de puntuación, reportes de retroalimentación y gráficas históricas de progreso. |
-| Gamificación | Implementación de componentes animados de despegue y progreso durante las entrevistas. |
-| Optimización de API | Consolidación de la evaluación de respuestas y generación de la siguiente pregunta en una sola solicitud de IA. |
-| Integración del sistema | Integración del frontend, backend, base de datos y servicios externos de inteligencia artificial. |
+| Gamificación | Implementación de componentes animados de lanzamiento y progreso de la entrevista. |
+| Optimización de API | Consolidación de la evaluación de respuestas y la generación de la siguiente pregunta en una sola solicitud a la IA. |
+| Integración del sistema | Integración del frontend, backend, base de datos y servicios externos de IA. |
 | Pruebas | Pruebas funcionales, resolución de problemas y ajustes de compatibilidad. |
 | Control de versiones | Gestión del código fuente mediante Git y GitHub. |
 
-Todos los componentes de software fueron desarrollados individualmente. La identidad de marca y la planeación empresarial fueron realizadas por otras integrantes del equipo, reconocidas en el apartado de créditos de desarrollo y del proyecto.
-
 ## Funcionalidades principales
 
-### Entrevistador virtual basado en IA
+### Entrevistador virtual impulsado por IA
 
 - Generación personalizada de preguntas de entrevista.
-- Configuración del puesto laboral y nivel de experiencia.
-- Entrevistas generales, conductuales y técnicas.
+- Puesto de trabajo y nivel de experiencia configurables.
+- Categorías de entrevistas generales, conductuales y técnicas.
 - Sesiones configurables de 3 a 12 preguntas.
-- Generación de repreguntas basadas en el contexto.
+- Preguntas de seguimiento adaptadas al contexto.
 - Conservación del historial de conversación.
 
-### Práctica de entrevistas mediante voz
+### Práctica de entrevistas por voz
 
 - Lectura automática de preguntas mediante síntesis de voz.
-- Transcripción de respuestas habladas.
-- Interacción mediante voz en español de México.
-- Edición de la respuesta transcrita antes de enviarla.
+- Transcripción de voz a texto de las respuestas del candidato.
+- Interacción por voz en español de México.
+- Transcripción de respuestas editable antes del envío.
 - Interacción tradicional mediante texto.
 
 ### Evaluación automatizada de respuestas
 
-Cada respuesta del candidato es evaluada mediante tres criterios:
+Cada respuesta del candidato se evalúa mediante tres criterios:
 
 | Criterio | Descripción | Puntuación |
 | :--- | :--- | :---: |
-| Claridad | Qué tan claramente comunica una idea el candidato. | 1–10 |
+| Claridad | Claridad con la que el candidato comunica una idea. | 1–10 |
 | Estructura | Organización lógica y desarrollo de la respuesta. | 1–10 |
-| Relevancia | Correspondencia con la pregunta y los requisitos del puesto. | 1–10 |
+| Relevancia | Correspondencia con la pregunta de la entrevista y los requisitos del puesto. | 1–10 |
 
-La plataforma también proporciona un comentario individual de retroalimentación por cada respuesta.
+La plataforma también proporciona un comentario de retroalimentación individual para cada respuesta.
 
-### Reportes personalizados de retroalimentación
+### Reportes de retroalimentación personalizada
 
 Al finalizar cada entrevista, la plataforma genera:
 
 - Puntuación general de desempeño de 0 a 100.
-- Resumen del desempeño durante la entrevista.
+- Resumen del desempeño en la entrevista.
 - Tres fortalezas identificadas.
 - Tres áreas de mejora.
-- Tres recomendaciones concretas.
+- Tres recomendaciones prácticas.
 - Un ejemplo mejorado de la respuesta más débil.
-- Detalles de evaluación por pregunta.
+- Detalles de evaluación de cada pregunta.
 
-### Adaptación al currículum y a la vacante
+### Adaptación al currículum y descripción de la vacante
 
-- Carga de currículums en formato PDF con un tamaño máximo de 5 MB.
+- Carga de currículum en PDF con un tamaño máximo de 5 MB.
 - Extracción automática del texto del currículum.
-- Edición de la información extraída.
-- Incorporación opcional de la descripción de la vacante.
-- Personalización de entrevistas según la experiencia del candidato y los requisitos del puesto.
+- Información extraída editable.
+- Descripción opcional de la vacante.
+- Personalización de la entrevista según la experiencia del candidato y los requisitos del puesto.
 
 ### Seguimiento del progreso
 
-- Historial de entrevistas finalizadas.
+- Historial de entrevistas completadas.
 - Puntuación promedio de desempeño.
 - Comparación entre la primera y la última entrevista completada.
 - Gráficas históricas de desempeño.
@@ -152,28 +146,28 @@ Al finalizar cada entrevista, la plataforma genera:
 
 ### Experiencia de entrevista gamificada
 
-- Secuencia animada de inicio de entrevista.
-- Indicador de progreso representado mediante un cohete.
+- Secuencia animada de lanzamiento de la entrevista.
+- Indicador de progreso de la entrevista basado en un cohete.
 - Representación visual de la finalización de la entrevista.
 - Componentes interactivos alineados con la identidad de marca.
 
 ## Capturas de la aplicación
 
-Las siguientes capturas presentan las principales interfaces
+Las siguientes capturas muestran las principales interfaces
 y capacidades funcionales del prototipo de Despega,
-obtenidas durante su etapa de desarrollo y pruebas locales.
+obtenidas durante su fase de desarrollo y pruebas locales.
 
-### Inicio y configuración de entrevista
+### Inicio y configuración de la entrevista
 
-| Página principal | Configuración de entrevista |
+| Página de inicio | Configuración de la entrevista |
 | :---: | :---: |
-| <img src="./assets/screenshots/01-home.png" alt="Página principal" width="450"/> | <img src="./assets/screenshots/02-interview-setup.png" alt="Configuración de entrevista" width="450"/> |
+| <img src="./assets/screenshots/01-home.png" alt="Página de inicio" width="450"/> | <img src="./assets/screenshots/02-interview-setup.png" alt="Configuración de la entrevista" width="450"/> |
 
-### Simulación de entrevistas con IA y retroalimentación
+### Simulación de entrevista con IA y retroalimentación
 
-| Entrevista mediante inteligencia artificial | Reporte personalizado |
+| Entrevista impulsada por IA | Reporte de retroalimentación personalizada |
 | :---: | :---: |
-| <img src="./assets/screenshots/03-interview-simulation.png" alt="Simulación de entrevista" width="450"/> | <img src="./assets/screenshots/04-feedback-report.png" alt="Reporte de retroalimentación" width="450"/> |
+| <img src="./assets/screenshots/03-interview-simulation.png" alt="Simulación de entrevista con IA" width="450"/> | <img src="./assets/screenshots/04-feedback-report.png" alt="Reporte de retroalimentación" width="450"/> |
 
 ### Evaluación de respuestas y seguimiento del progreso
 
@@ -181,27 +175,24 @@ obtenidas durante su etapa de desarrollo y pruebas locales.
 | :---: | :---: |
 | <img src="./assets/screenshots/05-answer-evaluation.png" alt="Evaluación de respuestas" width="450"/> | <img src="./assets/screenshots/06-progress-dashboard.png" alt="Panel de progreso" width="450"/> |
 
-Todas las capturas corresponden al prototipo funcional
-ejecutado dentro de un entorno de desarrollo local.
-
 ## Técnicas de inteligencia artificial
 
 | Técnica | Aplicación |
 | :--- | :--- |
-| Modelos de lenguaje de gran tamaño (LLM) | Generación de preguntas, evaluación de respuestas y reportes de retroalimentación. |
+| Modelos de lenguaje de gran tamaño (LLM) | Generación de preguntas de entrevista, evaluaciones de respuestas y reportes de retroalimentación. |
 | Ingeniería de prompts | Definición del comportamiento del entrevistador e instrucciones de evaluación. |
-| Personalización contextual | Integración de información del currículum, descripción de vacantes y perfiles de candidatos. |
-| Memoria conversacional | Conservación del contexto durante los diferentes turnos de la entrevista. |
-| Evaluación basada en rúbricas | Puntuación automatizada mediante criterios de evaluación predefinidos. |
-| Salidas estructuradas | Respuestas JSON para su procesamiento y visualización en la aplicación. |
-| Speech-to-Text | Transcripción de respuestas habladas del candidato. |
-| Text-to-Speech | Lectura automática de las preguntas de entrevista. |
-| Procesamiento de documentos | Extracción y preparación de información del currículum. |
-| Optimización de solicitudes de API | Evaluación de respuestas y generación de la siguiente pregunta en una sola consulta. |
+| Personalización contextual | Integración de información del currículum, descripciones de vacantes y perfiles de candidatos. |
+| Memoria conversacional | Conservación del contexto de conversación entre los turnos de la entrevista. |
+| Evaluación basada en rúbricas | Asignación automatizada de puntuaciones mediante criterios de evaluación predefinidos. |
+| Salidas estructuradas | Respuestas basadas en JSON para su procesamiento y visualización en la aplicación. |
+| Conversión de voz a texto | Transcripción de las respuestas orales del candidato. |
+| Conversión de texto a voz | Lectura automática de preguntas de entrevista. |
+| Procesamiento de documentos | Extracción y preparación de la información del currículum. |
+| Optimización de solicitudes a la API | Evaluación de respuestas y generación de la siguiente pregunta de forma combinada. |
 
-Despega integra un modelo de lenguaje generativo existente, en lugar de entrenar un modelo de inteligencia artificial propio.
+Despega integra un modelo de lenguaje generativo existente en lugar de entrenar un modelo de IA propio.
 
-Su sistema de evaluación está diseñado para la preparación de entrevistas y no constituye una herramienta validada de selección de personal o evaluación de candidatos.
+Su sistema de evaluación está diseñado para la preparación de entrevistas y no constituye una herramienta validada de selección de personal o evaluación para el reclutamiento.
 
 ## Tecnologías utilizadas
 
@@ -228,7 +219,7 @@ Su sistema de evaluación está diseñado para la preparación de entrevistas y 
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat-square)
 ![Google GenAI SDK](https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=flat-square)
+![Ingeniería de prompts](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=flat-square)
 
 ### Base de datos y persistencia
 
@@ -244,7 +235,7 @@ Su sistema de evaluación está diseñado para la preparación de entrevistas y 
 
 ## Arquitectura del sistema
 
-Despega sigue una arquitectura cliente-servidor de tres capas que separa la capa de presentación, la lógica de aplicación, los servicios externos de inteligencia artificial y la persistencia de datos.
+Despega sigue una arquitectura cliente-servidor de tres capas que separa la presentación, la lógica de aplicación y la persistencia de datos, integrando servicios externos de inteligencia artificial mediante el backend.
 
 ```mermaid
 flowchart TD
@@ -257,9 +248,9 @@ flowchart TD
 
     BACKEND["API REST - FastAPI y Python"]
 
-    PROMPTS["Logica de entrevista e ingenieria de prompts"]
-    PDF["Procesamiento PDF - pypdf"]
-    VALIDATION["Validacion de datos - Pydantic"]
+    PROMPTS["Lógica de entrevista e ingeniería de prompts"]
+    PDF["Procesamiento de PDF - pypdf"]
+    VALIDATION["Validación de datos - Pydantic"]
 
     AI["Google Gemini API"]
     ORM["SQLAlchemy"]
@@ -280,30 +271,30 @@ flowchart TD
     ORM <--> DB
 ```
 
-## Flujo de funcionamiento
+## Flujo de funcionamiento de la aplicación
 
-1. El candidato configura el puesto laboral, nivel de experiencia, categoría de entrevista y número de preguntas.
-2. Opcionalmente, se proporciona un currículum y la descripción de la vacante.
-3. El backend prepara las instrucciones contextuales para el modelo de inteligencia artificial.
-4. Gemini genera la primera pregunta de la entrevista.
+1. El candidato configura el puesto de trabajo, nivel de experiencia, categoría de entrevista y número de preguntas.
+2. De manera opcional, se puede proporcionar un currículum y una descripción de la vacante.
+3. El backend prepara instrucciones contextuales para el modelo de IA.
+4. Gemini genera la pregunta inicial de la entrevista.
 5. El candidato responde mediante texto o voz.
 6. Gemini evalúa la respuesta y genera la siguiente pregunta.
-7. Los resultados de evaluación y turnos de conversación se almacenan en la base de datos.
+7. Los resultados de la evaluación y los turnos de conversación se almacenan en la base de datos.
 8. El proceso continúa hasta completar el número de preguntas configurado.
-9. Gemini genera un reporte final personalizado de retroalimentación.
-10. La entrevista finalizada se agrega al historial de progreso.
+9. Gemini genera un reporte final de retroalimentación personalizada.
+10. La entrevista completada se agrega al historial de progreso.
 
 ```mermaid
 flowchart TD
-    START["Configuracion de entrevista"]
-    CONTEXT["Contexto del candidato y CV"]
+    START["Configuración de la entrevista"]
+    CONTEXT["Contexto y currículum del candidato"]
     QUESTION["Pregunta generada por IA"]
     ANSWER["Respuesta del candidato"]
-    EVALUATION["Evaluacion mediante IA"]
+    EVALUATION["Evaluación de IA"]
     SAVE["Guardar turno de entrevista"]
-    CHECK{"Entrevista finalizada?"}
+    CHECK{"¿Entrevista completada?"}
     NEXT["Siguiente pregunta"]
-    REPORT["Reporte final de retroalimentacion"]
+    REPORT["Reporte final de retroalimentación"]
     PROGRESS["Panel de progreso"]
 
     START --> CONTEXT
@@ -314,7 +305,7 @@ flowchart TD
     SAVE --> CHECK
     CHECK -->|No| NEXT
     NEXT --> QUESTION
-    CHECK -->|Si| REPORT
+    CHECK -->|Sí| REPORT
     REPORT --> PROGRESS
 ```
 
@@ -357,29 +348,29 @@ Este diagrama representa la estructura conceptual de datos descrita en la docume
 
 ## Pruebas y validación
 
-El prototipo funcional fue probado localmente en dos computadoras con Windows mediante los navegadores Google Chrome y Microsoft Edge.
+El prototipo funcional fue probado localmente en dos computadoras con Windows mediante Google Chrome y Microsoft Edge.
 
 ### Resultados de pruebas funcionales
 
 | ID | Prueba | Resultado |
 | :--- | :--- | :---: |
 | PF-01 | Navegación entre interfaces de la aplicación | Aprobada |
-| PF-02 | Configuración e inicio de entrevista | Aprobada |
-| PF-03 | Carga y extracción de texto de currículums PDF | Aprobada |
+| PF-02 | Configuración e inicialización de la entrevista | Aprobada |
+| PF-03 | Carga de currículum en PDF y extracción de texto | Aprobada |
 | PF-04 | Lectura de preguntas mediante síntesis de voz | Aprobada |
-| PF-05 | Transcripción de respuestas mediante voz | Aprobada |
+| PF-05 | Transcripción de respuestas por voz | Aprobada |
 | PF-06 | Evaluación automatizada de respuestas | Aprobada |
-| PF-07 | Generación de repreguntas contextuales | Aprobada |
+| PF-07 | Preguntas de seguimiento adaptadas al contexto | Aprobada |
 | PF-08 | Visualización del progreso mediante un cohete | Aprobada |
 | PF-09 | Generación del reporte final de retroalimentación | Aprobada |
-| PF-10 | Múltiples entrevistas y seguimiento del progreso | Aprobada |
+| PF-10 | Múltiples sesiones de entrevista y seguimiento del progreso | Aprobada |
 | PF-11 | Instalación en una segunda computadora | Aprobada |
 
-**Resultado de pruebas funcionales: 11 de 11 casos de prueba documentados fueron aprobados.**
+**Resultado de pruebas funcionales: 11 de 11 casos de prueba documentados aprobados.**
 
-### Ejemplo de evaluación mediante inteligencia artificial
+### Ejemplo de evaluación con IA
 
-Una entrevista simulada de seis preguntas para el puesto de desarrollador web junior produjo los siguientes resultados:
+Una entrevista simulada de seis preguntas para un puesto de desarrollador web junior produjo los siguientes resultados:
 
 | Métrica de evaluación | Resultado |
 | :--- | :---: |
@@ -388,46 +379,44 @@ Una entrevista simulada de seis preguntas para el puesto de desarrollador web ju
 | Estructura | 5.0/10 |
 | Relevancia | 6.2/10 |
 
-La retroalimentación generada fue revisada por el equipo de desarrollo para verificar su coherencia con las respuestas del candidato, las repreguntas contextuales y las puntuaciones individuales.
+La retroalimentación generada fue revisada por el equipo de desarrollo para comprobar su coherencia con las respuestas del candidato, las preguntas de seguimiento contextuales y las puntuaciones individuales.
 
-Estos resultados demuestran el comportamiento del prototipo dentro de un entorno de pruebas controlado. No representan una validación independiente de la precisión de las evaluaciones de inteligencia artificial ni de los resultados de procesos de contratación reales.
+Estos resultados demuestran el comportamiento del prototipo en un entorno de pruebas controlado. No representan una validación independiente de la precisión de las evaluaciones de IA ni de resultados reales de reclutamiento.
 
 ## Desafíos técnicos y soluciones
 
 | Desafío | Solución implementada |
 | :--- | :--- |
-| Restricciones de acceso a la API de inteligencia artificial | Configuración de un proyecto de Google AI elegible y sus credenciales de API. |
-| Límites de solicitudes de inteligencia artificial | Selección configurable del modelo y combinación de evaluación y generación de preguntas. |
-| Compatibilidad con Windows | Ajustes en las versiones de dependencias de SQLAlchemy. |
-| Protección de credenciales de API | Configuración de variables de entorno, exclusiones mediante `.gitignore` y plantilla `.env.example`. |
-| Coherencia conversacional | Incorporación de los turnos anteriores de entrevista en las solicitudes de inteligencia artificial. |
-| Procesamiento de respuestas de IA | Salidas estructuradas en JSON y validación de datos en el backend. |
+| Restricciones de acceso a la API de IA | Configuración de un proyecto de Google AI elegible y de las credenciales de API. |
+| Límites de solicitudes a la IA | Selección configurable del modelo y combinación de la evaluación con la generación de preguntas. |
+| Compatibilidad con Windows | Ajustes de versiones de dependencias para SQLAlchemy. |
+| Protección de credenciales de API | Configuración de variables de entorno, exclusiones en `.gitignore` y plantilla `.env.example`. |
+| Coherencia conversacional | Inclusión de turnos anteriores de entrevista en las solicitudes a la IA. |
+| Procesamiento de respuestas de IA | Salida JSON estructurada y validación de datos en el backend. |
 
 ## Nivel de madurez tecnológica
 
-El equipo de desarrollo evaluó Despega en el nivel de madurez tecnológica 4 (TRL 4).
+El equipo de desarrollo evaluó a Despega en el nivel de madurez tecnológica 4 (TRL 4).
 
-La evaluación se realizó considerando:
+La evaluación se basó en:
 
 - Identificación e integración de los principales componentes de software.
-- Ejecución satisfactoria del flujo completo de entrevista.
+- Ejecución exitosa del flujo completo de entrevista.
 - Pruebas funcionales en un entorno local controlado.
 - Validación en dos computadoras.
 - Identificación de limitaciones que afectan la escalabilidad futura.
 
-Esta clasificación representa una evaluación académica del equipo y no una certificación externa.
+Esta clasificación representa la evaluación académica del equipo, no una certificación externa.
 
 ## Créditos de desarrollo y del proyecto
 
 | Colaborador | Responsabilidad |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Desarrollo completo del software, arquitectura, frontend, backend, integración de inteligencia artificial, base de datos e integración del sistema. |
+| **Ramón Torres Barajas** | Desarrollo completo del software y autoría técnica. |
 | Gabriela Huezo Vargas | Diseño del logotipo, identidad visual y desarrollo de marca. |
 | Liliana Vargas Higareda | Elaboración del plan de negocios. |
 
 ## Entorno de ejecución
-
-Despega opera actualmente en un entorno de desarrollo local.
 
 | Componente | Tecnología | Entorno |
 | :--- | :--- | :--- |
@@ -435,32 +424,32 @@ Despega opera actualmente en un entorno de desarrollo local.
 | API REST del backend | Python y FastAPI | Local — Puerto 8000 |
 | Base de datos | SQLite | Persistencia local |
 | Inteligencia artificial | Google Gemini API | Servicio externo en la nube |
-| Interacción mediante voz | Web Speech API | Navegador web |
+| Interacción por voz | Web Speech API | Basado en el navegador |
 
 **Estado del despliegue:** Prototipo funcional local — Sin despliegue público.
 
-La aplicación no ha sido sometida a pruebas dentro de un entorno desplegado públicamente.
+La aplicación no ha sido sometida a pruebas en un entorno de despliegue público.
 
 ## Limitaciones actuales y desarrollo futuro
 
 El prototipo actual presenta las siguientes limitaciones:
 
-- Ausencia de cuentas individuales de usuario y autenticación.
-- Historial de entrevistas compartido dentro de la instalación local.
-- Dependencia de la disponibilidad y los límites de uso del proveedor externo de inteligencia artificial.
+- Sin cuentas de usuario individuales ni autenticación.
+- El historial de entrevistas se comparte dentro de la instalación local.
+- Dependencia de la disponibilidad y los límites de uso del proveedor externo de IA.
 - Compatibilidad limitada de navegadores para el reconocimiento de voz.
-- Ausencia de análisis de comunicación no verbal mediante cámara.
-- Ausencia de un despliegue público en producción.
+- Sin análisis de comunicación no verbal mediante cámara.
+- Sin despliegue público en producción.
 
 Las posibles mejoras futuras incluyen:
 
 - Autenticación de usuarios e historiales individuales de entrevistas.
 - Despliegue en la nube.
-- Validación con personas externas al equipo que buscan empleo.
-- Compatibilidad con navegadores adicionales.
-- Mejoras en la interacción mediante voz.
+- Validación con personas externas que buscan empleo.
+- Mayor compatibilidad con navegadores.
+- Mejora de la interacción por voz.
 - Análisis de comunicación no verbal.
-- Mejoras en la confiabilidad de las evaluaciones mediante inteligencia artificial.
+- Mejoras en la confiabilidad de las evaluaciones de IA.
 
 ## Código fuente
 
@@ -472,22 +461,18 @@ El código fuente del proyecto se mantiene en el siguiente repositorio de GitHub
 
 El acceso al repositorio es administrado por el propietario del proyecto.
 
-## Evidencia de contribuciones en GitHub
+## Evidencias de contribuciones en GitHub
 
-La implementación completa del software de Despega fue
-desarrollada individualmente por Ramón Torres Barajas.
-
-La siguiente evidencia documenta el commit inicial del
-código fuente en el repositorio de GitHub del proyecto,
-realizado el 11 de diciembre de 2026.
+La siguiente evidencia documenta mi commit inicial de código fuente
+en el repositorio de GitHub de Despega el 11 de diciembre de 2026.
 
 <details>
-<summary><strong>Ver evidencia de contribuciones en GitHub</strong></summary>
+<summary><strong>Ver evidencias de contribuciones en GitHub</strong></summary>
 
 <br>
 
 <p align="center">
-  <img src="./assets/contributions/01-commit-history.png" alt="Historial de commits de Despega" width="900"/>
+  <img src="./assets/contributions/01-commit-history.png" alt="Historial de commits de Despega en GitHub" width="900"/>
 </p>
 
 </details>
@@ -498,34 +483,38 @@ Despega fue desarrollado como parte de la asignatura de Inteligencia Artificial 
 
 La documentación académica final está fechada el 13 de diciembre de 2026.
 
-El siguiente documento contiene extractos seleccionados del informe académico original, incluyendo la portada institucional, la arquitectura del sistema, los resultados de las pruebas funcionales, la evaluación de madurez tecnológica y las conclusiones del proyecto.
+El siguiente documento contiene extractos seleccionados del reporte académico original del proyecto, incluyendo la portada institucional, la arquitectura del sistema, los resultados de las pruebas funcionales, la evaluación de madurez tecnológica y las conclusiones del proyecto.
 
 - [Consultar evidencia de participación académica (PDF)](./assets/documentation/despega-project-participation.pdf)
 
-La documentación académica completa no se publica en este portafolio para proteger la propiedad intelectual del equipo del proyecto.
+La documentación académica completa permanece sin publicar en este portafolio para proteger la propiedad intelectual del equipo del proyecto.
 
-## Documentación y evidencias
+## Documentación y evidencias del proyecto
 
-Esta sección del portafolio documenta la arquitectura del sistema, las funcionalidades implementadas, las técnicas de inteligencia artificial, las pruebas funcionales y las contribuciones técnicas individuales relacionadas con Despega.
+La siguiente documentación respalda el desarrollo técnico
+y la participación académica de Despega.
 
 ### Evidencias disponibles
 
 - Logotipo oficial e identidad visual de Despega.
-- [Capturas de las interfaces](#capturas-de-la-aplicación).
-- [Evidencias de contribuciones en GitHub](#evidencia-de-contribuciones-en-github).
+- [Capturas de la aplicación](#capturas-de-la-aplicación).
+- [Evidencias de contribuciones en GitHub](#evidencias-de-contribuciones-en-github).
 - [Documentación de participación académica](#participación-académica).
+- [Técnicas de inteligencia artificial](#técnicas-de-inteligencia-artificial).
 - [Resultados de pruebas funcionales](#pruebas-y-validación).
-- Diagramas de arquitectura y flujo de funcionamiento.
-- Modelo conceptual de base de datos.
-- Repositorio de código fuente.
+- [Arquitectura del sistema](#arquitectura-del-sistema).
+- [Flujo de funcionamiento de la aplicación](#flujo-de-funcionamiento-de-la-aplicación).
+- [Modelo conceptual de datos](#modelo-de-datos).
+- [Evaluación de madurez tecnológica](#nivel-de-madurez-tecnológica).
+- [Repositorio de código fuente](#código-fuente).
 
 ## Propiedad intelectual
 
-Despega fue desarrollado como un proyecto académico colaborativo con responsabilidades asignadas de manera independiente.
+Despega es un proyecto académico colaborativo con responsabilidades asignadas individualmente en desarrollo de software, identidad visual y planificación de negocios.
 
-Esta sección del portafolio documenta mis contribuciones individuales de ingeniería de software y reconoce la autoría original de la identidad visual y del plan de negocios del proyecto.
+Este portafolio reconoce las contribuciones correspondientes de cada integrante del equipo.
 
-Las credenciales de API, información confidencial y datos sensibles de los candidatos no se reproducen en este portafolio.
+Las credenciales de API, la información confidencial y los datos sensibles de los candidatos no se reproducen en este portafolio.
 
 ---
 

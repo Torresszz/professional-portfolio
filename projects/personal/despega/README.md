@@ -28,10 +28,6 @@ Despega is an AI-powered web platform designed to simulate job interviews and he
 
 The platform integrates generative artificial intelligence, contextual interview simulation, voice interaction, automated answer evaluation and personalized feedback.
 
-Despega was developed in December 2026 as an academic project for the Artificial Intelligence course at Instituto Tecnológico de Colima (TecNM).
-
-The project was developed collaboratively, with individual responsibility for the complete software implementation.
-
 ## Project Information
 
 | Field | Details |
@@ -65,7 +61,7 @@ The platform allows candidates to practice repeatedly, adapt interviews to speci
 
 **Ramón Torres Barajas — Full Stack & AI Integration Developer**
 
-I was responsible for the complete software development of Despega, including system architecture, frontend development, backend development, artificial intelligence integration, database implementation and functional testing.
+I was responsible for the complete software implementation of Despega, from initial system design to artificial intelligence integration and functional validation.
 
 ### Individual Technical Contributions
 
@@ -87,8 +83,6 @@ I was responsible for the complete software development of Despega, including sy
 | System Integration | Integration of frontend, backend, database and external AI services. |
 | Testing | Functional testing, troubleshooting and compatibility adjustments. |
 | Version Control | Source code management using Git and GitHub. |
-
-All software components were developed individually. Brand identity and business planning were completed by other team members, credited in the Development & Project Credits section.
 
 ## Main Features
 
@@ -181,9 +175,6 @@ captured during its local development and testing phase.
 | :---: | :---: |
 | <img src="./assets/screenshots/05-answer-evaluation.png" alt="Answer Evaluation" width="450"/> | <img src="./assets/screenshots/06-progress-dashboard.png" alt="Progress Dashboard" width="450"/> |
 
-All screenshots correspond to the functional prototype
-executed in a local development environment.
-
 ## Artificial Intelligence Techniques
 
 | Technique | Application |
@@ -244,7 +235,7 @@ Its evaluation system is designed for interview preparation and does not constit
 
 ## System Architecture
 
-Despega follows a three-layer client-server architecture that separates the presentation layer, application logic, external artificial intelligence services and data persistence.
+Despega follows a three-layer client-server architecture that separates presentation, application logic and data persistence, integrating external artificial intelligence services through the backend.
 
 ```mermaid
 flowchart TD
@@ -421,13 +412,11 @@ This classification represents the team's academic assessment, not an external c
 
 | Contributor | Responsibility |
 | :--- | :--- |
-| **Ramón Torres Barajas** | Complete software development, architecture, frontend, backend, AI integration, database and system integration. |
+| **Ramón Torres Barajas** | Complete software development and technical authorship. |
 | Gabriela Huezo Vargas | Logo design, visual identity and brand development. |
 | Liliana Vargas Higareda | Business plan development. |
 
 ## Execution Environment
-
-Despega currently operates in a local development environment.
 
 | Component | Technology | Environment |
 | :--- | :--- | :--- |
@@ -474,11 +463,8 @@ Repository access is managed by the project owner.
 
 ## GitHub Contribution Evidence
 
-The complete software implementation of Despega was developed
-individually by Ramón Torres Barajas.
-
-The following evidence documents the initial source code
-commit to the project's GitHub repository on December 11, 2026.
+The following evidence documents my initial source code
+commit to the Despega GitHub repository on December 11, 2026.
 
 <details>
 <summary><strong>View GitHub contribution evidence</strong></summary>
@@ -505,7 +491,8 @@ The complete academic documentation remains unpublished in this portfolio to pro
 
 ## Project Documentation & Evidence
 
-This portfolio entry documents the system architecture, implemented functionality, artificial intelligence techniques, functional testing and individual technical contributions associated with Despega.
+The following documentation supports the technical development
+and academic participation of Despega.
 
 ### Available Evidence
 
@@ -513,16 +500,19 @@ This portfolio entry documents the system architecture, implemented functionalit
 - [Application screenshots](#application-screenshots).
 - [GitHub contribution evidence](#github-contribution-evidence).
 - [Academic participation documentation](#academic-participation).
+- [Artificial intelligence techniques](#artificial-intelligence-techniques).
 - [Functional testing results](#testing--validation).
-- System architecture and application workflow diagrams.
-- Conceptual database model.
-- Source code repository.
+- [System architecture](#system-architecture).
+- [Application workflow](#application-workflow).
+- [Conceptual data model](#data-model).
+- [Technology readiness assessment](#technology-readiness-level).
+- [Source code repository](#source-code).
 
 ## Intellectual Property
 
-Despega was developed as a collaborative academic project with independently assigned responsibilities.
+Despega is a collaborative academic project with individually assigned software development, visual identity and business planning responsibilities.
 
-This portfolio entry documents my individual software engineering contributions while acknowledging the original authorship of the project's visual identity and business plan.
+This portfolio acknowledges the respective contributions of each team member.
 
 API credentials, confidential information and sensitive candidate data are not reproduced in this portfolio.
 
