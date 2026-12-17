@@ -320,6 +320,69 @@ La propiedad de los repositorios y sus permisos de acceso son administrados por 
 
 Este portafolio no reproduce ni redistribuye el código fuente institucional.
 
+## Evidencia de contribuciones en GitHub
+
+Las siguientes evidencias documentan mis contribuciones
+individuales de desarrollo de software en los repositorios
+institucionales del frontend y backend del Nacional
+Deportivo TecNM 2026.
+
+Estas contribuciones incluyen actividades de desarrollo
+colaborativo y desarrollo independiente relacionado con
+el módulo de localización y rastreo de transporte.
+
+### Contribuciones frontend — Next.js
+
+<details>
+<summary><strong>Ver historial de contribuciones frontend</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/03-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/04-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/05-frontend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[Consultar historial de commits del frontend](https://github.com/tecnm-colima/www-deportivo-2026-front/commits?author=Torresszz)
+
+### Contribuciones backend — NestJS
+
+<details>
+<summary><strong>Ver historial de contribuciones backend</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-backend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-backend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[Consultar historial de commits del backend](https://github.com/tecnm-colima/www-deportivo-2026-back/commits?author=Torresszz)
+
+### Alcance de las evidencias y acceso institucional
+
+El historial de contribuciones se presenta exclusivamente
+para documentar mi participación profesional y técnica
+en el proyecto.
+
+La plataforma general fue desarrollada colaborativamente
+con Mariana Alejandra Anguiano Tirado, mientras que el
+módulo de localización y rastreo de transporte fue
+desarrollado individualmente por mí.
+
+El acceso a los repositorios originales está sujeto
+a los permisos institucionales correspondientes.
+
+En esta sección no se reproduce código fuente institucional
+confidencial ni configuraciones privadas del sistema.
+
 ## Participación institucional y académica
 
 El proyecto fue desarrollado dentro de un contexto institucional y académico para apoyar el Nacional Deportivo TecNM 2026, realizado en Colima, México.

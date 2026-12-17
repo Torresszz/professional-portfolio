@@ -320,6 +320,67 @@ Repository ownership and access permissions are managed by the institution.
 
 This portfolio does not reproduce or redistribute institutional source code.
 
+## GitHub Contribution Evidence
+
+The following evidence documents my individual software
+development contributions to the institutional frontend
+and backend repositories of Nacional Deportivo TecNM 2026.
+
+These contributions include collaborative development
+activities and independent development associated with
+the transportation tracking module.
+
+### Frontend Contributions — Next.js
+
+<details>
+<summary><strong>View frontend contribution history</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/03-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/04-frontend-commits.png" width="900"/>
+  <img src="./assets/contributions/05-frontend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[View frontend commit history](https://github.com/tecnm-colima/www-deportivo-2026-front/commits?author=Torresszz)
+
+### Backend Contributions — NestJS
+
+<details>
+<summary><strong>View backend contribution history</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="./assets/contributions/01-backend-commits.png" width="900"/>
+  <img src="./assets/contributions/02-backend-commits.png" width="900"/>
+</p>
+
+</details>
+
+[View backend commit history](https://github.com/tecnm-colima/www-deportivo-2026-back/commits?author=Torresszz)
+
+### Evidence Scope & Institutional Access
+
+The contribution history is presented exclusively to
+document my professional and technical participation
+in the project.
+
+The general platform was developed collaboratively with
+Mariana Alejandra Anguiano Tirado, while the transportation
+tracking module was independently developed by me.
+
+Access to the original repositories is subject to
+institutional permissions.
+
+No confidential institutional source code or private
+system configurations are reproduced in this section.
+
 ## Institutional & Academic Participation
 
 The project was developed within an institutional and academic context to support the Nacional Deportivo TecNM 2026 hosted in Colima, Mexico.
