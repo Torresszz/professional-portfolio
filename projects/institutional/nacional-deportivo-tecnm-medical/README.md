@@ -29,7 +29,9 @@ The platform centralizes medical incident information across participating insti
 
 It integrates administrative dashboards, emergency reporting, hospital transfer follow-up, personnel coordination, shift management, medical resource inventory control, interactive hospital maps and automated PDF report generation.
 
-The application provides five differentiated user roles and incorporates Progressive Web App (PWA) technologies to facilitate access from mobile devices.
+The application provides five differentiated user roles and incorporates Progressive Web App (PWA) technologies, including Service Workers and offline functionality, to facilitate access from mobile devices.
+
+The platform also integrates WebSocket-based real-time communication and SMTP email services to support operational notifications and user onboarding through the distribution of role-specific manuals and access information.
 
 The complete software implementation was developed collaboratively by Ramón Torres Barajas and Mariana Alejandra Anguiano Tirado.
 
@@ -54,6 +56,10 @@ Development took place between June 4 and October 16, 2026.
 | Backend | NestJS |
 | Database | MongoDB |
 | PWA technologies | Service Workers |
+| Offline functionality | Supported |
+| Real-time communication | WebSockets |
+| Email communication | SMTP |
+| User onboarding | Role-specific manuals and access information distribution |
 | Mapping technologies | Leaflet and OpenStreetMap |
 | Security technologies | bcrypt and Crypto |
 | Infrastructure | TecNM Colima institutional server |
@@ -109,7 +115,9 @@ The project involved frontend development, backend services, database integratio
 | Shift Management | Implementation of shift status and lifecycle management. |
 | Inventory Management | Development of daily opening and closing inventory workflows. |
 | Geographic Services | Integration of interactive hospital maps using Leaflet and OpenStreetMap. |
-| Progressive Web App | Integration of PWA technologies and Service Workers. |
+| Progressive Web App | Integration of PWA technologies, Service Workers and offline functionality. |
+| Real-Time Communication | Integration of WebSocket-based communication for real-time operational updates. |
+| Email Services | Integration and configuration of SMTP email services. |
 | PDF Generation | Development of administrative and operational report generation functionality. |
 | Institutional Deployment | Participation in deployment within institutional infrastructure. |
 | Version Control | Collaborative source code management using Git and GitHub. |
@@ -119,6 +127,21 @@ All project modules were developed collaboratively.
 No exclusive individual authorship of specific modules is claimed in this portfolio.
 
 Individual GitHub contributions may be presented as evidence of my participation in the collaborative development process.
+
+### Additional Responsibilities — Email Services & User Onboarding
+
+As part of my responsibilities within the collaborative project, I also worked on the configuration and use of SMTP email services and the management of user communications.
+
+These responsibilities included:
+
+- SMTP email service configuration and integration.
+- Management of email communications for authorized users.
+- Distribution of role-specific user manuals.
+- Distribution of application access information.
+- Coordination of email recipients according to their assigned operational roles.
+- Support for institutional user onboarding.
+
+These activities complemented the collaborative software development process and supported the operational adoption of the platform during the national sports event.
 
 ## Main Features
 
@@ -542,7 +565,9 @@ The closed inventory becomes part of the venue's daily operational reporting inf
 
 ## Real-Time Operational Communication
 
-The platform provides communication functionality between venue coordinators and brigade members.
+The platform integrates WebSocket-based real-time communication to support dynamic information updates between operational and administrative interfaces.
+
+This functionality facilitates communication between venue coordinators, brigade members and administrative personnel without requiring manual page refresh.
 
 ### Venue Announcements
 
@@ -567,7 +592,29 @@ The user manual documents real-time updates without requiring manual page refres
 
 The administrative dashboard includes an in-application real-time alert panel for newly registered incidents.
 
-The specific transport protocol used for real-time communication is not documented in this portfolio.
+Real-time communication is implemented using WebSockets, enabling dynamic updates within the application interfaces.
+
+### Real-Time Communication Architecture
+
+```mermaid
+flowchart LR
+    ADMIN["Administrator"]
+    COORD["Venue Coordinator"]
+    BRIGADE["Brigade Member"]
+
+    FRONT["Next.js Interfaces"]
+    WS["WebSocket Communication"]
+    BACK["NestJS Backend"]
+
+    ADMIN <--> FRONT
+    COORD <--> FRONT
+    BRIGADE <--> FRONT
+
+    FRONT <--> WS
+    WS <--> BACK
+```
+
+The diagram represents the conceptual bidirectional communication architecture used to support real-time application updates.
 
 ## Geographic Information & Hospital Mapping
 
@@ -589,7 +636,7 @@ The platform is not presented as an automated emergency dispatch or ambulance ro
 
 ## Progressive Web Application
 
-The application incorporates Progressive Web App technologies and Service Workers.
+The application incorporates Progressive Web App (PWA) technologies and Service Workers to provide an installable mobile web experience with offline functionality.
 
 The documented installation process supports:
 
@@ -601,9 +648,68 @@ The documented installation process supports:
 
 The installation documentation explains how users can access the web application through a home screen application icon.
 
-The available documentation does not establish complete offline emergency registration, background data synchronization or push notification functionality.
+### Offline Functionality
 
-These capabilities are therefore not claimed in this portfolio.
+The Progressive Web App supports offline operation, allowing users to access supported application functionality when internet connectivity is unavailable.
+
+This capability is particularly relevant in distributed sports venues where network connectivity may be limited or intermittent.
+
+The application combines traditional web accessibility with installable mobile functionality and offline support.
+
+## Email Services & User Onboarding
+
+The project incorporated SMTP email services to support institutional communications and the onboarding of authorized application users.
+
+Email communication was used to distribute the information required for users to access and operate the platform according to their assigned responsibilities.
+
+### Email Management
+
+- SMTP service configuration.
+- Email service integration.
+- Management of authorized recipients.
+- Distribution of role-specific user manuals.
+- Distribution of application access information.
+- User communication management.
+
+### Role-Specific Documentation Distribution
+
+The email distribution process considered the five operational roles of the platform:
+
+- General Administrator.
+- Doctor.
+- Venue Coordinator.
+- Delegation Coordinator.
+- Emergency Response Brigade Member.
+
+The corresponding documentation and access information were distributed to authorized recipients according to their assigned roles.
+
+### Conceptual Email Distribution Workflow
+
+```mermaid
+flowchart TD
+    USERS["Authorized Users"]
+    ROLES["Assigned User Roles"]
+    DOCS["Role-Specific User Manuals"]
+    ACCESS["Application Access Information"]
+
+    EMAIL["Email Management"]
+    SMTP["SMTP Email Service"]
+    RECIPIENT["Authorized Recipients"]
+
+    USERS --> ROLES
+    ROLES --> DOCS
+    USERS --> ACCESS
+
+    DOCS --> EMAIL
+    ACCESS --> EMAIL
+
+    EMAIL --> SMTP
+    SMTP --> RECIPIENT
+```
+
+The diagram represents the conceptual user communication and documentation distribution workflow.
+
+SMTP credentials, private email addresses and individual access information are intentionally excluded from this portfolio.
 
 ## Reporting & Statistical Analysis
 
@@ -656,6 +762,7 @@ If inventory closure remains pending, the generated document indicates that cond
 
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Service Workers](https://img.shields.io/badge/Service_Workers-2563EB?style=flat-square)
+![Offline Support](https://img.shields.io/badge/Offline_Support-2EA44F?style=flat-square)
 
 ### Geographic Technologies
 
@@ -667,6 +774,17 @@ If inventory closure remains pending, the generated document indicates that cond
 
 ![bcrypt](https://img.shields.io/badge/bcrypt-475569?style=flat-square)
 ![Crypto](https://img.shields.io/badge/Crypto-475569?style=flat-square)
+
+### Real-Time Communication
+
+![WebSockets](https://img.shields.io/badge/WebSockets-2563EB?style=flat-square)
+![Real Time](https://img.shields.io/badge/Communication-Real_Time-0891B2?style=flat-square)
+
+### Email Services
+
+![SMTP](https://img.shields.io/badge/SMTP-475569?style=flat-square)
+![Email Services](https://img.shields.io/badge/Email_Services-EA580C?style=flat-square)
+![User Onboarding](https://img.shields.io/badge/User_Onboarding-2563EB?style=flat-square)
 
 ### Reporting
 
@@ -693,12 +811,18 @@ flowchart TD
 
     FRONT["Next.js Web Application"]
     PWA["PWA and Service Workers"]
+    OFFLINE["Offline Functionality"]
 
     BACK["NestJS Backend"]
     DATABASE[("MongoDB")]
+    WS["WebSockets"]
 
     MAP["Leaflet"]
     OSM["OpenStreetMap"]
+
+    EMAIL["Email Management"]
+    SMTP["SMTP Email Service"]
+    RECIPIENT["Authorized Recipients"]
 
     ADMIN --> FRONT
     DOCTOR --> FRONT
@@ -707,11 +831,19 @@ flowchart TD
     BRIGADE --> FRONT
 
     FRONT --- PWA
+    PWA --- OFFLINE
+
     FRONT <--> BACK
     BACK <--> DATABASE
 
+    FRONT <--> WS
+    WS <--> BACK
+
     FRONT --> MAP
     MAP --> OSM
+
+    EMAIL --> SMTP
+    SMTP --> RECIPIENT
 ```
 
 This diagram represents a high-level architectural overview based on the documented project technologies.
@@ -770,6 +902,9 @@ The application was deployed using institutional infrastructure provided by TecN
 | Geographic visualization | Leaflet |
 | Geographic data | OpenStreetMap |
 | Hosting infrastructure | TecNM Colima institutional server |
+| Offline functionality | PWA / Service Workers |
+| Real-time communication | WebSockets |
+| Email communication | SMTP |
 
 ```mermaid
 flowchart TD
@@ -860,6 +995,11 @@ The project provided practical experience in:
 - Statistical dashboards.
 - Automated document generation.
 - Institutional infrastructure deployment.
+- Offline-capable web application development.
+- WebSocket-based real-time communication.
+- SMTP email service integration.
+- Institutional email management.
+- User onboarding and role-specific documentation distribution.
 
 Formal institutional recognition is pending and may be incorporated into the portfolio when available.
 
