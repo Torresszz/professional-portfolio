@@ -6,6 +6,8 @@
  
 México
 
+[![Sitio Web Personal](https://img.shields.io/badge/Sitio_Web_Personal-1B396A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ramontorres.up.railway.app/es)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ramontorresbarajas)
 [![GitHub](https://img.shields.io/badge/GitHub-Torresszz-181717?style=for-the-badge&logo=github)](https://github.com/Torresszz)
 [![Email](https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramontorresbarajas@gmail.com)
 
